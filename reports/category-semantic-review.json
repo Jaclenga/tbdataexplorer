@@ -5,7 +5,7 @@
   "minimumScore": 0.85,
   "minimumMargin": 0.2,
   "note": "Uncalibrated model scores; acceptance thresholds are heuristics, not accuracy guarantees.",
-  "attempted": 143,
+  "attempted": 146,
   "accepted": 2,
   "attempts": [
     {
@@ -1804,6 +1804,78 @@
         {
           "category": "Hazards",
           "score": 0.00039529618962666035
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "id": "arcgis:3312919fa21d4c8c9ab1979277e67f2d:10",
+      "title": "tbep_restoration_areas",
+      "cached": false,
+      "scores": [
+        {
+          "category": "Environment",
+          "score": 0.07705871064768757
+        },
+        {
+          "category": "Health",
+          "score": 0.04644045843116442
+        },
+        {
+          "category": "Recreation",
+          "score": 0.023494972322693212
+        },
+        {
+          "category": "Housing",
+          "score": 0.022322006244706687
+        },
+        {
+          "category": "Utilities",
+          "score": 0.02125971529414414
+        },
+        {
+          "category": "Planning",
+          "score": 0.01914438083335078
+        },
+        {
+          "category": "Transportation",
+          "score": 0.013805496009857825
+        },
+        {
+          "category": "Solid waste",
+          "score": 0.012143489186655265
+        },
+        {
+          "category": "Development",
+          "score": 0.010940420971454862
+        },
+        {
+          "category": "Infrastructure",
+          "score": 0.010846967214679731
+        },
+        {
+          "category": "Public facilities",
+          "score": 0.007266284122804546
+        },
+        {
+          "category": "Government",
+          "score": 0.0055170800273017994
+        },
+        {
+          "category": "Boundaries",
+          "score": 0.0048900354237467825
+        },
+        {
+          "category": "Demographics",
+          "score": 0.004007810879461052
+        },
+        {
+          "category": "Public safety",
+          "score": 0.003394623870002967
+        },
+        {
+          "category": "Hazards",
+          "score": 0.002077995531973356
         }
       ],
       "accepted": false
@@ -6489,6 +6561,78 @@
       "accepted": false
     },
     {
+      "id": "arcgis:8cf801e222cf4a14a34c0bfcafd3a20e:0",
+      "title": "survey",
+      "cached": false,
+      "scores": [
+        {
+          "category": "Health",
+          "score": 0.02977945949257557
+        },
+        {
+          "category": "Transportation",
+          "score": 0.019496306601483653
+        },
+        {
+          "category": "Development",
+          "score": 0.017385954947794602
+        },
+        {
+          "category": "Recreation",
+          "score": 0.015557997550199678
+        },
+        {
+          "category": "Public facilities",
+          "score": 0.012841790715706585
+        },
+        {
+          "category": "Housing",
+          "score": 0.011836745277384991
+        },
+        {
+          "category": "Utilities",
+          "score": 0.010921644234263783
+        },
+        {
+          "category": "Environment",
+          "score": 0.010653613183068898
+        },
+        {
+          "category": "Public safety",
+          "score": 0.009991811770522824
+        },
+        {
+          "category": "Boundaries",
+          "score": 0.009607575347015491
+        },
+        {
+          "category": "Demographics",
+          "score": 0.009530367254526472
+        },
+        {
+          "category": "Planning",
+          "score": 0.007910157776185495
+        },
+        {
+          "category": "Government",
+          "score": 0.0071618890324825525
+        },
+        {
+          "category": "Solid waste",
+          "score": 0.006809443312261096
+        },
+        {
+          "category": "Infrastructure",
+          "score": 0.004872392096057551
+        },
+        {
+          "category": "Hazards",
+          "score": 0.004401451198976248
+        }
+      ],
+      "accepted": false
+    },
+    {
       "id": "arcgis:922b26dd3dfa4de79e9c212f2cebbd5f:0",
       "title": "Study Area",
       "cached": true,
@@ -9220,6 +9364,78 @@
         {
           "category": "Hazards",
           "score": 0.00942646618812902
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "id": "arcgis:c62e5150599941e6bac41d45be01f14c:11",
+      "title": "S_FLD_HAZ_AR_TBRCP_1",
+      "cached": false,
+      "scores": [
+        {
+          "category": "Boundaries",
+          "score": 0.842545408864758
+        },
+        {
+          "category": "Health",
+          "score": 0.5458997949816279
+        },
+        {
+          "category": "Planning",
+          "score": 0.5035775825817466
+        },
+        {
+          "category": "Environment",
+          "score": 0.5028550302784482
+        },
+        {
+          "category": "Utilities",
+          "score": 0.4484968788427239
+        },
+        {
+          "category": "Development",
+          "score": 0.4380029125135723
+        },
+        {
+          "category": "Hazards",
+          "score": 0.39652768520969284
+        },
+        {
+          "category": "Infrastructure",
+          "score": 0.3852510308662187
+        },
+        {
+          "category": "Recreation",
+          "score": 0.3345197601737702
+        },
+        {
+          "category": "Housing",
+          "score": 0.2925474284229299
+        },
+        {
+          "category": "Public safety",
+          "score": 0.19362384187503642
+        },
+        {
+          "category": "Transportation",
+          "score": 0.19011807716051402
+        },
+        {
+          "category": "Solid waste",
+          "score": 0.11711423082964671
+        },
+        {
+          "category": "Government",
+          "score": 0.11487887391164245
+        },
+        {
+          "category": "Demographics",
+          "score": 0.08641414652260242
+        },
+        {
+          "category": "Public facilities",
+          "score": 0.028514189233165437
         }
       ],
       "accepted": false

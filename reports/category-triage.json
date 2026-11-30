@@ -1,5 +1,5 @@
 {
-  "total": 141,
+  "total": 144,
   "note": "Evidence queue for review, not additional automatic assignments. Inspect layer purpose before adding contextual rules or overrides; shared parent text can describe other layers.",
   "records": [
     {
@@ -2474,6 +2474,51 @@
         {
           "category": "Utilities",
           "score": 0.00998880330288391
+        }
+      ]
+    },
+    {
+      "id": "arcgis:3312919fa21d4c8c9ab1979277e67f2d:10",
+      "title": "tbep_restoration_areas",
+      "reason": "missing-layer-description",
+      "description": null,
+      "parentSummary": "tbep habitat restoration areas",
+      "layerUrl": "https://services3.arcgis.com/RgIBbQIF0Y6T3AX6/arcgis/rest/services/tbep_restoration_areas/FeatureServer/10",
+      "itemUrl": "https://www.arcgis.com/sharing/rest/content/items/3312919fa21d4c8c9ab1979277e67f2d",
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "alias": "OBJECTID"
+        },
+        {
+          "name": "Habitat",
+          "alias": "Habitat"
+        },
+        {
+          "name": "Shape__Area",
+          "alias": "Shape__Area"
+        },
+        {
+          "name": "Shape__Length",
+          "alias": "Shape__Length"
+        }
+      ],
+      "keywordSignals": [
+        "fields:habitat",
+        "parent_context:habitat"
+      ],
+      "semanticCandidates": [
+        {
+          "category": "Environment",
+          "score": 0.07705871064768757
+        },
+        {
+          "category": "Health",
+          "score": 0.04644045843116442
+        },
+        {
+          "category": "Recreation",
+          "score": 0.023494972322693212
         }
       ]
     },
@@ -8757,6 +8802,79 @@
       ]
     },
     {
+      "id": "arcgis:8cf801e222cf4a14a34c0bfcafd3a20e:0",
+      "title": "survey",
+      "reason": "missing-layer-description",
+      "description": null,
+      "parentSummary": "This feature service stores data collected by Hillsborough County Fire Rescue Logistics delivery drivers to document weekly deliveries made to fire stations.",
+      "layerUrl": "https://services.arcgis.com/apTfC6SUmnNfnxuF/arcgis/rest/services/survey123_586a6d04991449759ed3ccce761a3edc_form/FeatureServer/0",
+      "itemUrl": "https://hillsborough.maps.arcgis.com/sharing/rest/content/items/8cf801e222cf4a14a34c0bfcafd3a20e",
+      "fields": [
+        {
+          "name": "objectid",
+          "alias": "ObjectID"
+        },
+        {
+          "name": "globalid",
+          "alias": "GlobalID"
+        },
+        {
+          "name": "CreationDate",
+          "alias": "CreationDate"
+        },
+        {
+          "name": "Creator",
+          "alias": "Creator"
+        },
+        {
+          "name": "EditDate",
+          "alias": "EditDate"
+        },
+        {
+          "name": "Editor",
+          "alias": "Editor"
+        },
+        {
+          "name": "field_5",
+          "alias": "Station"
+        },
+        {
+          "name": "notes",
+          "alias": "Notes"
+        },
+        {
+          "name": "driver",
+          "alias": "Driver"
+        },
+        {
+          "name": "_date",
+          "alias": "Date"
+        },
+        {
+          "name": "time",
+          "alias": "Time"
+        }
+      ],
+      "keywordSignals": [
+        "parent_context:fire station",
+        "tags:fire"
+      ],
+      "semanticCandidates": [
+        {
+          "category": "Health",
+          "score": 0.02977945949257557
+        },
+        {
+          "category": "Transportation",
+          "score": 0.019496306601483653
+        },
+        {
+          "category": "Development",
+          "score": 0.017385954947794602
+        }
+      ]
+    },
+    {
       "id": "arcgis:922b26dd3dfa4de79e9c212f2cebbd5f:0",
       "title": "Study Area",
       "reason": "missing-layer-description",
@@ -11970,6 +12088,147 @@
         {
           "category": "Development",
           "score": 0.44478876791869865
+        }
+      ]
+    },
+    {
+      "id": "arcgis:c62e5150599941e6bac41d45be01f14c:11",
+      "title": "S_FLD_HAZ_AR_TBRCP_1",
+      "reason": "missing-layer-description",
+      "description": null,
+      "parentSummary": "merged fema flood map output",
+      "layerUrl": "https://services3.arcgis.com/RgIBbQIF0Y6T3AX6/arcgis/rest/services/S_FLD_HAZ_AR_TBRCP_1/FeatureServer/11",
+      "itemUrl": "https://www.arcgis.com/sharing/rest/content/items/c62e5150599941e6bac41d45be01f14c",
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "alias": "OBJECTID"
+        },
+        {
+          "name": "DFIRM_ID",
+          "alias": "DFIRM_ID"
+        },
+        {
+          "name": "VERSION_ID",
+          "alias": "VERSION_ID"
+        },
+        {
+          "name": "FLD_AR_ID",
+          "alias": "FLD_AR_ID"
+        },
+        {
+          "name": "STUDY_TYP",
+          "alias": "STUDY_TYP"
+        },
+        {
+          "name": "FLD_ZONE",
+          "alias": "FLD_ZONE"
+        },
+        {
+          "name": "ZONE_SUBTY",
+          "alias": "ZONE_SUBTY"
+        },
+        {
+          "name": "SFHA_TF",
+          "alias": "SFHA_TF"
+        },
+        {
+          "name": "STATIC_BFE",
+          "alias": "STATIC_BFE"
+        },
+        {
+          "name": "V_DATUM",
+          "alias": "V_DATUM"
+        },
+        {
+          "name": "DEPTH",
+          "alias": "DEPTH"
+        },
+        {
+          "name": "LEN_UNIT",
+          "alias": "LEN_UNIT"
+        },
+        {
+          "name": "VELOCITY",
+          "alias": "VELOCITY"
+        },
+        {
+          "name": "VEL_UNIT",
+          "alias": "VEL_UNIT"
+        },
+        {
+          "name": "AR_REVERT",
+          "alias": "AR_REVERT"
+        },
+        {
+          "name": "AR_SUBTRV",
+          "alias": "AR_SUBTRV"
+        },
+        {
+          "name": "BFE_REVERT",
+          "alias": "BFE_REVERT"
+        },
+        {
+          "name": "DEP_REVERT",
+          "alias": "DEP_REVERT"
+        },
+        {
+          "name": "DUAL_ZONE",
+          "alias": "DUAL_ZONE"
+        },
+        {
+          "name": "SOURCE_CIT",
+          "alias": "SOURCE_CIT"
+        },
+        {
+          "name": "RAS_field",
+          "alias": "RAS_field"
+        },
+        {
+          "name": "ZN_SBTP",
+          "alias": "ZN_SBTP"
+        },
+        {
+          "name": "CSTL_INLN",
+          "alias": "CSTL_INLN"
+        },
+        {
+          "name": "RAS_IN",
+          "alias": "RAS_IN"
+        },
+        {
+          "name": "RAS_CS",
+          "alias": "RAS_CS"
+        },
+        {
+          "name": "RAS_IC",
+          "alias": "RAS_IC"
+        },
+        {
+          "name": "Shape__Area",
+          "alias": "Shape__Area"
+        },
+        {
+          "name": "Shape__Length",
+          "alias": "Shape__Length"
+        }
+      ],
+      "keywordSignals": [
+        "fields:base flood elevation",
+        "parent_context:flood"
+      ],
+      "semanticCandidates": [
+        {
+          "category": "Boundaries",
+          "score": 0.842545408864758
+        },
+        {
+          "category": "Health",
+          "score": 0.5458997949816279
+        },
+        {
+          "category": "Planning",
+          "score": 0.5035775825817466
         }
       ]
     },

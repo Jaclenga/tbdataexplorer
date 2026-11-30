@@ -1,13 +1,13 @@
 {
   "version": "1.3",
-  "total": 546,
+  "total": 550,
   "sources": {
     "override": 2,
     "curated": 52,
     "publisher": 2,
-    "nlp": 347,
+    "nlp": 348,
     "semantic": 2,
-    "uncategorized": 141
+    "uncategorized": 144
   },
   "counts": {
     "Transportation": 61,
@@ -19,14 +19,14 @@
     "Utilities": 69,
     "Public safety": 12,
     "Recreation": 13,
-    "Hazards": 31,
+    "Hazards": 32,
     "Boundaries": 22,
     "Solid waste": 6,
     "Public facilities": 10,
     "Health": 6,
     "Demographics": 8,
     "Government": 8,
-    "Uncategorized": 141
+    "Uncategorized": 144
   },
   "distributionWarnings": [],
   "review": [
@@ -583,6 +583,29 @@
         },
         {
           "category": "Boundaries",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "arcgis:3312919fa21d4c8c9ab1979277e67f2d:10",
+      "title": "tbep_restoration_areas",
+      "reason": "insufficient",
+      "signals": [
+        "fields:habitat",
+        "parent_context:habitat"
+      ],
+      "candidates": [
+        {
+          "category": "Environment",
+          "score": 1.5
+        },
+        {
+          "category": "Boundaries",
+          "score": 0
+        },
+        {
+          "category": "Demographics",
           "score": 0
         }
       ]
@@ -2037,6 +2060,29 @@
       ]
     },
     {
+      "id": "arcgis:8cf801e222cf4a14a34c0bfcafd3a20e:0",
+      "title": "survey",
+      "reason": "insufficient",
+      "signals": [
+        "parent_context:fire station",
+        "tags:fire"
+      ],
+      "candidates": [
+        {
+          "category": "Public safety",
+          "score": 3.5
+        },
+        {
+          "category": "Boundaries",
+          "score": 0
+        },
+        {
+          "category": "Demographics",
+          "score": 0
+        }
+      ]
+    },
+    {
       "id": "arcgis:922b26dd3dfa4de79e9c212f2cebbd5f:0",
       "title": "Study Area",
       "reason": "insufficient",
@@ -2882,6 +2928,29 @@
       ]
     },
     {
+      "id": "arcgis:c62e5150599941e6bac41d45be01f14c:11",
+      "title": "S_FLD_HAZ_AR_TBRCP_1",
+      "reason": "insufficient",
+      "signals": [
+        "fields:base flood elevation",
+        "parent_context:flood"
+      ],
+      "candidates": [
+        {
+          "category": "Hazards",
+          "score": 1.5
+        },
+        {
+          "category": "Boundaries",
+          "score": 0
+        },
+        {
+          "category": "Demographics",
+          "score": 0
+        }
+      ]
+    },
+    {
       "id": "arcgis:c6798e224c214596ac26aedc4e1277fd:0",
       "title": "Youth Development and School Business",
       "reason": "ambiguous",
@@ -3233,5 +3302,34 @@
       ]
     }
   ],
-  "changes": []
+  "changes": [
+    {
+      "id": "arcgis:3312919fa21d4c8c9ab1979277e67f2d:10",
+      "title": "tbep_restoration_areas",
+      "previous": null,
+      "category": "Uncategorized",
+      "source": "uncategorized"
+    },
+    {
+      "id": "arcgis:6e81bb30cd0b4ea9b146438d6554f75b:0",
+      "title": "vulnerability_map",
+      "previous": null,
+      "category": "Hazards",
+      "source": "nlp"
+    },
+    {
+      "id": "arcgis:8cf801e222cf4a14a34c0bfcafd3a20e:0",
+      "title": "survey",
+      "previous": null,
+      "category": "Uncategorized",
+      "source": "uncategorized"
+    },
+    {
+      "id": "arcgis:c62e5150599941e6bac41d45be01f14c:11",
+      "title": "S_FLD_HAZ_AR_TBRCP_1",
+      "previous": null,
+      "category": "Uncategorized",
+      "source": "uncategorized"
+    }
+  ]
 }

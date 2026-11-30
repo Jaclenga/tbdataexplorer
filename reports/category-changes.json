@@ -1,3 +1,604 @@
 {
-  "events": []
+  "events": [
+    {
+      "eventId": "6a68765f73430adebac789d84a38bfdb43c2c04a9704fc9a666ae2184c7928b7",
+      "at": "2026-11-30T22:38:20.555Z",
+      "datasetId": "arcgis:3312919fa21d4c8c9ab1979277e67f2d:10",
+      "title": "tbep_restoration_areas",
+      "oldCategory": null,
+      "newCategory": "Uncategorized",
+      "oldSource": null,
+      "newSource": "uncategorized",
+      "oldVersion": null,
+      "newVersion": "1.3",
+      "reason": "new_dataset",
+      "oldInputHash": null,
+      "newInputHash": "d488ba16f0fcb8f71de89f72dd4d893ff6c00e38c6f65cd960b1748ed947ccdb",
+      "metadataChanges": [
+        {
+          "field": "title",
+          "before": null,
+          "after": "tbep_restoration_areas"
+        },
+        {
+          "field": "description",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "tags",
+          "before": null,
+          "after": [
+            "tbcmp"
+          ]
+        },
+        {
+          "field": "fields",
+          "before": null,
+          "after": [
+            {
+              "name": "Habitat",
+              "alias": "Habitat"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "Shape__Area",
+              "alias": "Shape__Area"
+            },
+            {
+              "name": "Shape__Length",
+              "alias": "Shape__Length"
+            }
+          ]
+        },
+        {
+          "field": "source_category",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "parent",
+          "before": null,
+          "after": {
+            "description": "",
+            "summary": "tbep habitat restoration areas",
+            "tags": [
+              "tbcmp"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "abd44d7c96f137a6dbd2cd251c6020db8eb20fd7204d15d0c49201c86d23f7ec",
+      "at": "2026-11-30T22:38:20.555Z",
+      "datasetId": "arcgis:6e81bb30cd0b4ea9b146438d6554f75b:0",
+      "title": "vulnerability_map",
+      "oldCategory": null,
+      "newCategory": "Hazards",
+      "oldSource": null,
+      "newSource": "nlp",
+      "oldVersion": null,
+      "newVersion": "1.3",
+      "reason": "new_dataset",
+      "oldInputHash": null,
+      "newInputHash": "a51325b1d845bbc410c4d88fa284220144214f1578e1baa298eebca6e1b01a9e",
+      "metadataChanges": [
+        {
+          "field": "title",
+          "before": null,
+          "after": "vulnerability_map"
+        },
+        {
+          "field": "description",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "tags",
+          "before": null,
+          "after": [
+            "tbcmp"
+          ]
+        },
+        {
+          "field": "fields",
+          "before": null,
+          "after": [
+            {
+              "name": "age",
+              "alias": "age"
+            },
+            {
+              "name": "age_pct",
+              "alias": "age_pct"
+            },
+            {
+              "name": "area_m2",
+              "alias": "area_m2"
+            },
+            {
+              "name": "brdn_cs",
+              "alias": "brdn_cs"
+            },
+            {
+              "name": "brdn_ds",
+              "alias": "brdn_ds"
+            },
+            {
+              "name": "brdn_hz",
+              "alias": "brdn_hz"
+            },
+            {
+              "name": "brdn_ln",
+              "alias": "brdn_ln"
+            },
+            {
+              "name": "brdn_mb",
+              "alias": "brdn_mb"
+            },
+            {
+              "name": "brdn_nc",
+              "alias": "brdn_nc"
+            },
+            {
+              "name": "brdn_nn",
+              "alias": "brdn_nn"
+            },
+            {
+              "name": "brdn_pl",
+              "alias": "brdn_pl"
+            },
+            {
+              "name": "brdn_sp",
+              "alias": "brdn_sp"
+            },
+            {
+              "name": "brdn_tr",
+              "alias": "brdn_tr"
+            },
+            {
+              "name": "brdn_vr",
+              "alias": "brdn_vr"
+            },
+            {
+              "name": "brdns_c",
+              "alias": "brdns_c"
+            },
+            {
+              "name": "brdns_d",
+              "alias": "brdns_d"
+            },
+            {
+              "name": "brdns_h",
+              "alias": "brdns_h"
+            },
+            {
+              "name": "brdns_n",
+              "alias": "brdns_n"
+            },
+            {
+              "name": "burdens",
+              "alias": "burdens"
+            },
+            {
+              "name": "burdn_g",
+              "alias": "burdn_g"
+            },
+            {
+              "name": "costs",
+              "alias": "costs"
+            },
+            {
+              "name": "csts_pc",
+              "alias": "csts_pc"
+            },
+            {
+              "name": "density",
+              "alias": "density"
+            },
+            {
+              "name": "disabld",
+              "alias": "disabld"
+            },
+            {
+              "name": "dsbld_p",
+              "alias": "dsbld_p"
+            },
+            {
+              "name": "FID",
+              "alias": "FID"
+            },
+            {
+              "name": "hazwast",
+              "alias": "hazwast"
+            },
+            {
+              "name": "hzwst_p",
+              "alias": "hzwst_p"
+            },
+            {
+              "name": "incm_pc",
+              "alias": "incm_pc"
+            },
+            {
+              "name": "income",
+              "alias": "income"
+            },
+            {
+              "name": "languag",
+              "alias": "languag"
+            },
+            {
+              "name": "lngg_pc",
+              "alias": "lngg_pc"
+            },
+            {
+              "name": "mbl_pct",
+              "alias": "mbl_pct"
+            },
+            {
+              "name": "mobile",
+              "alias": "mobile"
+            },
+            {
+              "name": "ovrcrw_",
+              "alias": "ovrcrw_"
+            },
+            {
+              "name": "ovrcrwd",
+              "alias": "ovrcrwd"
+            },
+            {
+              "name": "plmbng_",
+              "alias": "plmbng_"
+            },
+            {
+              "name": "plumbng",
+              "alias": "plumbng"
+            },
+            {
+              "name": "popultn",
+              "alias": "popultn"
+            },
+            {
+              "name": "Shape__Area",
+              "alias": "Shape__Area"
+            },
+            {
+              "name": "Shape__Length",
+              "alias": "Shape__Length"
+            },
+            {
+              "name": "sprfnd_",
+              "alias": "sprfnd_"
+            },
+            {
+              "name": "sprfnds",
+              "alias": "sprfnds"
+            },
+            {
+              "name": "tract",
+              "alias": "tract"
+            },
+            {
+              "name": "tri",
+              "alias": "tri"
+            },
+            {
+              "name": "tri_pct",
+              "alias": "tri_pct"
+            },
+            {
+              "name": "ttl_brd",
+              "alias": "ttl_brd"
+            },
+            {
+              "name": "uninsrd",
+              "alias": "uninsrd"
+            },
+            {
+              "name": "unnsrd_",
+              "alias": "unnsrd_"
+            },
+            {
+              "name": "vlnrblt",
+              "alias": "vlnrblt"
+            }
+          ]
+        },
+        {
+          "field": "source_category",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "parent",
+          "before": null,
+          "after": {
+            "description": "",
+            "summary": "TBEP community vulnerability map",
+            "tags": [
+              "tbcmp"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "d2da92fa46c991a2ce61bcc21cedfab8ebb46d50e4643057448c2b8c4a9a11fe",
+      "at": "2026-11-30T22:38:20.555Z",
+      "datasetId": "arcgis:8cf801e222cf4a14a34c0bfcafd3a20e:0",
+      "title": "survey",
+      "oldCategory": null,
+      "newCategory": "Uncategorized",
+      "oldSource": null,
+      "newSource": "uncategorized",
+      "oldVersion": null,
+      "newVersion": "1.3",
+      "reason": "new_dataset",
+      "oldInputHash": null,
+      "newInputHash": "42e9ac7a8be1ed820b947f37b53d90dbc5d699bebef06f56a934d628998c89f0",
+      "metadataChanges": [
+        {
+          "field": "title",
+          "before": null,
+          "after": "survey"
+        },
+        {
+          "field": "description",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "tags",
+          "before": null,
+          "after": [
+            "Fire Rescue",
+            "Survey123"
+          ]
+        },
+        {
+          "field": "fields",
+          "before": null,
+          "after": [
+            {
+              "name": "_date",
+              "alias": "Date"
+            },
+            {
+              "name": "CreationDate",
+              "alias": "CreationDate"
+            },
+            {
+              "name": "Creator",
+              "alias": "Creator"
+            },
+            {
+              "name": "driver",
+              "alias": "Driver"
+            },
+            {
+              "name": "EditDate",
+              "alias": "EditDate"
+            },
+            {
+              "name": "Editor",
+              "alias": "Editor"
+            },
+            {
+              "name": "field_5",
+              "alias": "Station"
+            },
+            {
+              "name": "globalid",
+              "alias": "GlobalID"
+            },
+            {
+              "name": "notes",
+              "alias": "Notes"
+            },
+            {
+              "name": "objectid",
+              "alias": "ObjectID"
+            },
+            {
+              "name": "time",
+              "alias": "Time"
+            }
+          ]
+        },
+        {
+          "field": "source_category",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "parent",
+          "before": null,
+          "after": {
+            "description": "This feature service stores data collected by Fire Rescue Logistics delivery drivers to document weekly deliveries made to fire stations. Created for: Fire Rescue Logistics &nbsp; Updated By: Rich Hammond &nbsp; Update Frequency: Not scheduled, when needed &nbsp; Points of Contact:&nbsp;Rich Hammond, IT Service Delivery Manager / Information and Innovation Office, Hillsborough County&nbsp; HammondR@hcfl.gov",
+            "summary": "This feature service stores data collected by Hillsborough County Fire Rescue Logistics delivery drivers to document weekly deliveries made to fire stations.",
+            "tags": [
+              "Fire Rescue",
+              "Survey123"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "a518fd3fe4e12e5f93d558cc570b32c383a7e46b0baf3d2a27605a810103fa7b",
+      "at": "2026-11-30T22:38:20.555Z",
+      "datasetId": "arcgis:c62e5150599941e6bac41d45be01f14c:11",
+      "title": "S_FLD_HAZ_AR_TBRCP_1",
+      "oldCategory": null,
+      "newCategory": "Uncategorized",
+      "oldSource": null,
+      "newSource": "uncategorized",
+      "oldVersion": null,
+      "newVersion": "1.3",
+      "reason": "new_dataset",
+      "oldInputHash": null,
+      "newInputHash": "89fd7ccd90c69b5f58db659dafd1da0228d5f0fddae3235b5abc47b05b1ffef9",
+      "metadataChanges": [
+        {
+          "field": "title",
+          "before": null,
+          "after": "S_FLD_HAZ_AR_TBRCP_1"
+        },
+        {
+          "field": "description",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "tags",
+          "before": null,
+          "after": [
+            "fema",
+            "tbcmp"
+          ]
+        },
+        {
+          "field": "fields",
+          "before": null,
+          "after": [
+            {
+              "name": "AR_REVERT",
+              "alias": "AR_REVERT"
+            },
+            {
+              "name": "AR_SUBTRV",
+              "alias": "AR_SUBTRV"
+            },
+            {
+              "name": "BFE_REVERT",
+              "alias": "BFE_REVERT"
+            },
+            {
+              "name": "CSTL_INLN",
+              "alias": "CSTL_INLN"
+            },
+            {
+              "name": "DEP_REVERT",
+              "alias": "DEP_REVERT"
+            },
+            {
+              "name": "DEPTH",
+              "alias": "DEPTH"
+            },
+            {
+              "name": "DFIRM_ID",
+              "alias": "DFIRM_ID"
+            },
+            {
+              "name": "DUAL_ZONE",
+              "alias": "DUAL_ZONE"
+            },
+            {
+              "name": "FLD_AR_ID",
+              "alias": "FLD_AR_ID"
+            },
+            {
+              "name": "FLD_ZONE",
+              "alias": "FLD_ZONE"
+            },
+            {
+              "name": "LEN_UNIT",
+              "alias": "LEN_UNIT"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "RAS_CS",
+              "alias": "RAS_CS"
+            },
+            {
+              "name": "RAS_field",
+              "alias": "RAS_field"
+            },
+            {
+              "name": "RAS_IC",
+              "alias": "RAS_IC"
+            },
+            {
+              "name": "RAS_IN",
+              "alias": "RAS_IN"
+            },
+            {
+              "name": "SFHA_TF",
+              "alias": "SFHA_TF"
+            },
+            {
+              "name": "Shape__Area",
+              "alias": "Shape__Area"
+            },
+            {
+              "name": "Shape__Length",
+              "alias": "Shape__Length"
+            },
+            {
+              "name": "SOURCE_CIT",
+              "alias": "SOURCE_CIT"
+            },
+            {
+              "name": "STATIC_BFE",
+              "alias": "STATIC_BFE"
+            },
+            {
+              "name": "STUDY_TYP",
+              "alias": "STUDY_TYP"
+            },
+            {
+              "name": "V_DATUM",
+              "alias": "V_DATUM"
+            },
+            {
+              "name": "VEL_UNIT",
+              "alias": "VEL_UNIT"
+            },
+            {
+              "name": "VELOCITY",
+              "alias": "VELOCITY"
+            },
+            {
+              "name": "VERSION_ID",
+              "alias": "VERSION_ID"
+            },
+            {
+              "name": "ZN_SBTP",
+              "alias": "ZN_SBTP"
+            },
+            {
+              "name": "ZONE_SUBTY",
+              "alias": "ZONE_SUBTY"
+            }
+          ]
+        },
+        {
+          "field": "source_category",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "parent",
+          "before": null,
+          "after": {
+            "description": "",
+            "summary": "merged fema flood map output",
+            "tags": [
+              "fema",
+              "tbcmp"
+            ]
+          }
+        }
+      ]
+    }
+  ]
 }
