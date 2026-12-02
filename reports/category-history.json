@@ -22705,6 +22705,592 @@
           }
         }
       ]
+    },
+    {
+      "eventId": "2bfca6d69a9269def1989fa61ea00366bd37fabb9065764989adf23b53317b3d",
+      "at": "2026-12-02T06:57:51.715Z",
+      "datasetId": "arcgis:131481bec01c4098a8be8f453e2a68ea:12",
+      "title": "ACS_2022_5YR_BG_12_TBCMP",
+      "oldCategory": null,
+      "newCategory": "Uncategorized",
+      "oldSource": null,
+      "newSource": "uncategorized",
+      "oldVersion": null,
+      "newVersion": "1.3",
+      "reason": "new_dataset",
+      "oldInputHash": null,
+      "newInputHash": "42db7ca0324d0b24789c957b5732d9894e520d963142e34af84884875bb7677b",
+      "metadataChanges": [
+        {
+          "field": "title",
+          "before": null,
+          "after": "ACS_2022_5YR_BG_12_TBCMP"
+        },
+        {
+          "field": "description",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "tags",
+          "before": null,
+          "after": [
+            ""
+          ]
+        },
+        {
+          "field": "fields",
+          "before": null,
+          "after": [
+            {
+              "name": "ALAND",
+              "alias": "ALAND"
+            },
+            {
+              "name": "AV_PCT",
+              "alias": "AV_PCT"
+            },
+            {
+              "name": "AWATER",
+              "alias": "AWATER"
+            },
+            {
+              "name": "B01001_E001",
+              "alias": "B01001_E001"
+            },
+            {
+              "name": "Basin_Name",
+              "alias": "Basin_Name"
+            },
+            {
+              "name": "BG_County_Rank",
+              "alias": "BG_County_Rank"
+            },
+            {
+              "name": "BG_WS_Rank",
+              "alias": "BG_WS_Rank"
+            },
+            {
+              "name": "BG_WSTY_County_Rank",
+              "alias": "BG_WSTY_County_Rank"
+            },
+            {
+              "name": "BLKGRPCE",
+              "alias": "BLKGRPCE"
+            },
+            {
+              "name": "C_MEAN",
+              "alias": "C_MEAN"
+            },
+            {
+              "name": "CF_MEAN",
+              "alias": "CF_MEAN"
+            },
+            {
+              "name": "CF_PCT",
+              "alias": "CF_PCT"
+            },
+            {
+              "name": "COUNTYFP",
+              "alias": "COUNTYFP"
+            },
+            {
+              "name": "F_MEAN",
+              "alias": "F_MEAN"
+            },
+            {
+              "name": "FC_MEAN",
+              "alias": "FC_MEAN"
+            },
+            {
+              "name": "FI_MEAN",
+              "alias": "FI_MEAN"
+            },
+            {
+              "name": "FUNCSTAT",
+              "alias": "FUNCSTAT"
+            },
+            {
+              "name": "GEOID",
+              "alias": "GEOID"
+            },
+            {
+              "name": "GEOIDFQ",
+              "alias": "GEOIDFQ"
+            },
+            {
+              "name": "H_MEAN",
+              "alias": "H_MEAN"
+            },
+            {
+              "name": "HF_MEAN",
+              "alias": "HF_MEAN"
+            },
+            {
+              "name": "HF_PCT",
+              "alias": "HF_PCT"
+            },
+            {
+              "name": "INTPTLAT",
+              "alias": "INTPTLAT"
+            },
+            {
+              "name": "INTPTLON",
+              "alias": "INTPTLON"
+            },
+            {
+              "name": "Join_Count",
+              "alias": "Join_Count"
+            },
+            {
+              "name": "MTFCC",
+              "alias": "MTFCC"
+            },
+            {
+              "name": "NAMELSAD",
+              "alias": "NAMELSAD"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "OV_RNK_F",
+              "alias": "OV_RNK_F"
+            },
+            {
+              "name": "Pop_Pix",
+              "alias": "Pop_Pix"
+            },
+            {
+              "name": "Pop_pSM",
+              "alias": "Pop_pSM"
+            },
+            {
+              "name": "PX_Count",
+              "alias": "COUNT"
+            },
+            {
+              "name": "Shape__Area",
+              "alias": "Shape__Area"
+            },
+            {
+              "name": "Shape__Length",
+              "alias": "Shape__Length"
+            },
+            {
+              "name": "STATEFP",
+              "alias": "STATEFP"
+            },
+            {
+              "name": "TARGET_FID",
+              "alias": "TARGET_FID"
+            },
+            {
+              "name": "TRACTCE",
+              "alias": "TRACTCE"
+            },
+            {
+              "name": "Type_Water",
+              "alias": "Type_Water"
+            },
+            {
+              "name": "V_MEAN",
+              "alias": "V_MEAN"
+            },
+            {
+              "name": "VF_MEAN",
+              "alias": "VF_MEAN"
+            },
+            {
+              "name": "VF_PCT",
+              "alias": "VF_PCT"
+            },
+            {
+              "name": "WS_County",
+              "alias": "County"
+            }
+          ]
+        },
+        {
+          "field": "source_category",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "parent",
+          "before": null,
+          "after": {
+            "description": "",
+            "summary": "",
+            "tags": [
+              ""
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "493f4c8d2fd8f7e25338648476120fcd1c45a0d054b89b9cede27a0457ab4cdd",
+      "at": "2026-12-02T06:57:51.715Z",
+      "datasetId": "arcgis:40ba1975d2804c7e912e88f5e4cf72b2:0",
+      "title": "Easement_Aquisition_Progress",
+      "oldCategory": null,
+      "newCategory": "Uncategorized",
+      "oldSource": null,
+      "newSource": "uncategorized",
+      "oldVersion": null,
+      "newVersion": "1.3",
+      "reason": "new_dataset",
+      "oldInputHash": null,
+      "newInputHash": "a55cec209a3e55d826f4a6e30fcab7699e3755096fe75f3950fb5366fbdd5c95",
+      "metadataChanges": [
+        {
+          "field": "title",
+          "before": null,
+          "after": "Easement_Aquisition_Progress"
+        },
+        {
+          "field": "description",
+          "before": null,
+          "after": "Easement_Aquisition_Progress"
+        },
+        {
+          "field": "tags",
+          "before": null,
+          "after": [
+            "Easements",
+            "Pinellas County",
+            "Right of Way"
+          ]
+        },
+        {
+          "field": "fields",
+          "before": null,
+          "after": [
+            {
+              "name": "ACQUIREDATE",
+              "alias": "Acquire Date"
+            },
+            {
+              "name": "Address1",
+              "alias": "Address 1"
+            },
+            {
+              "name": "BEACHEASE",
+              "alias": "Beach Nourishment"
+            },
+            {
+              "name": "Category",
+              "alias": "Category"
+            },
+            {
+              "name": "CreationDate",
+              "alias": "CreationDate"
+            },
+            {
+              "name": "Creator",
+              "alias": "Creator"
+            },
+            {
+              "name": "EditDate",
+              "alias": "EditDate"
+            },
+            {
+              "name": "Editor",
+              "alias": "Editor"
+            },
+            {
+              "name": "Field2",
+              "alias": "Field2"
+            },
+            {
+              "name": "GlobalID",
+              "alias": "GlobalID"
+            },
+            {
+              "name": "MUNICIPALITY",
+              "alias": "MUNICIPALITY"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "PID",
+              "alias": "PID"
+            },
+            {
+              "name": "Shape__Area",
+              "alias": "Shape__Area"
+            },
+            {
+              "name": "Shape__Length",
+              "alias": "Shape__Length"
+            },
+            {
+              "name": "SiteAddress",
+              "alias": "SiteAddress"
+            },
+            {
+              "name": "SRCREF",
+              "alias": "SRCREF"
+            },
+            {
+              "name": "USACE_Certification",
+              "alias": "USACE_Certification"
+            }
+          ]
+        },
+        {
+          "field": "source_category",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "parent",
+          "before": null,
+          "after": {
+            "description": "Public Works Right of Way and Easements in Pinellas County, Florida This map is not a survey. The information provided is compiled from the Pinellas County eGIS System and should be used only as a reference. Please use caution as the information provided may be outdated and obsolete. Additional information related to right-of-way and easements may be found in the Pinellas County Clerk of Circuit Court Official Records Department. For additional information, please contact the Data Steward. DATA STEWARD AND EDITOR: Pinellas County Public Works, Shirley Zeller (727) 464-8904 szeller@co.pinellas.fl.us Data Certification: BRONZE",
+            "summary": "Public Works Right of Way and Easements in Pinellas County, Florida",
+            "tags": [
+              "Easements",
+              "Pinellas County",
+              "Right of Way"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "bbc4254386b644e323d3eb083ebdcb0b05888fded1720aedc35e8d26908cc019",
+      "at": "2026-12-02T06:57:51.715Z",
+      "datasetId": "arcgis:94d9e40396f14f32b6f413ae423f4b07:22",
+      "title": "CI_All_poly_5 (all final polygonal shapefiles merged)",
+      "oldCategory": null,
+      "newCategory": "Uncategorized",
+      "oldSource": null,
+      "newSource": "uncategorized",
+      "oldVersion": null,
+      "newVersion": "1.3",
+      "reason": "new_dataset",
+      "oldInputHash": null,
+      "newInputHash": "05a3eb90308623147b9f01bbd1c70bf88595d744cfa7f5341d59b2a034f1223d",
+      "metadataChanges": [
+        {
+          "field": "title",
+          "before": null,
+          "after": "CI_All_poly_5 (all final polygonal shapefiles merged)"
+        },
+        {
+          "field": "description",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "tags",
+          "before": null,
+          "after": [
+            ""
+          ]
+        },
+        {
+          "field": "fields",
+          "before": null,
+          "after": [
+            {
+              "name": "Asset",
+              "alias": "Asset"
+            },
+            {
+              "name": "Asset_Group",
+              "alias": "Asset Group"
+            },
+            {
+              "name": "Asset_Relevancy",
+              "alias": "Asset Relevancy"
+            },
+            {
+              "name": "Asset_Sub_Type",
+              "alias": "Asset Sub-Type"
+            },
+            {
+              "name": "Asset_Type",
+              "alias": "Asset Type"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "Rank_Final",
+              "alias": "Rank_Final"
+            },
+            {
+              "name": "Shape__Area",
+              "alias": "Shape__Area"
+            },
+            {
+              "name": "Shape__Length",
+              "alias": "Shape__Length"
+            }
+          ]
+        },
+        {
+          "field": "source_category",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "parent",
+          "before": null,
+          "after": {
+            "description": "",
+            "summary": "",
+            "tags": [
+              ""
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "17fd3e03a45836900c7bfc3f7d2fa51c8d386ece46da987ae564f5dfd4c80d09",
+      "at": "2026-12-02T06:57:51.715Z",
+      "datasetId": "arcgis:dc5eb63b45834778aca88c6419b863ff:18",
+      "title": "STATEWIDE_LANDUSE_TBCMP",
+      "oldCategory": null,
+      "newCategory": "Environment",
+      "oldSource": null,
+      "newSource": "nlp",
+      "oldVersion": null,
+      "newVersion": "1.3",
+      "reason": "new_dataset",
+      "oldInputHash": null,
+      "newInputHash": "749682a8efcfc1dc5032a47c8a32803dceb23e0380077451cd7de141fa6031cc",
+      "metadataChanges": [
+        {
+          "field": "title",
+          "before": null,
+          "after": "STATEWIDE_LANDUSE_TBCMP"
+        },
+        {
+          "field": "description",
+          "before": null,
+          "after": "This dataset (2020-2023) is a compilation of the Land Use/Land Cover datasets created by the 5 Water Management Districts in Florida based on imagery -- Northwest Florida Water Management District (NWFWMD) 2022.Bay (1/4/2022 – 3/24/2022), Calhoun (1/7/2022 – 1/18/2022), Escambia (11/13/2021 – 1/15/2021), Franklin (1/7/2022 – 1/18/2022), Gadsden (1/7/2022 – 1/16/2022), Gulf (1/7/2022 – 1/14/2022), Holmes (1/8/2022 – 1/18/2022), Jackson (1/7/2022 – 1/14/2022), Jefferson (1/7/2022 – 2/16/2022), Leon (February 2022), Liberty (1/7/2022 – 1/16/2022), Okaloosa (10/31/2021 – 2/13/2022), Santa Rosa (10/26/2021-1/17/2022), Wakulla (1/7/2022 – 1/14/2022), Walton (1/7/2022-1/14/2022), Washington (1/13/2022 – 1/19/2022).Suwannee River Water Management District (SRWMD) 2022-2023.(Alachua (12/27/2022-12/28/2022, Baker (1/6/2023-1/15/2023), Bradford (11/9/2021-11/16/2021), Columbia (12/17/2021-1/29/2022), Gilchrist (12/17/2021-1/29/2022), Levy (12/17/2021-1/29/2022), Suwannee (12/17/2021-1/29/2022), Union (11/9/2021-11/9/2021).(Dixie 12/17/2021-01/29/2022), (Hamilton 12/17/2021-01/29/2022), (Jefferson 01/07/2022-02/16/2022), (Lafayette 12/17/2021-01/29/2022), (Madison 12/17/2021-01/29/2022), (Taylor 12/17/2021-01/29/2022).Southwest Florida Water Management District (SWFWMD) 2023. South Florida Water Management District (SFWMD) 2021-2023.St. John's River Water Management District (SJRWMD) 2020.Year Flight Season Counties:2020 (Dec. 2019 - Mar 2020) Alachua, Baker, Clay, Flagler, Lake, Marion, Osceola, Polk, Putnam.2021 (Dec. 2020 - Mar 2021) Brevard, Indian River, Nassau, Okeechobee, Orange, St. Johns, Seminole, Volusia. 2022 (Dec. 2021 - Mar 2022) Bradford, Union. Codes are derived from the Florida Land Use, Cover, and Forms Classification System (FLUCCS-DOT 1999) but may have been altered to accommodate region differences by each of the Water Management Districts."
+        },
+        {
+          "field": "tags",
+          "before": null,
+          "after": [
+            "2020",
+            "2021",
+            "2022",
+            "2023",
+            "DEAR",
+            "Florida",
+            "Florida Water Management District",
+            "Land Use",
+            "Land Use Land Cover",
+            "NWFWMD",
+            "SFWMD",
+            "SJRWMD",
+            "SRWMD",
+            "SWFWMD"
+          ]
+        },
+        {
+          "field": "fields",
+          "before": null,
+          "after": [
+            {
+              "name": "Exposure_Score",
+              "alias": "Exposure Score"
+            },
+            {
+              "name": "LANDCOVER_CODE",
+              "alias": "LANDCOVER CODE"
+            },
+            {
+              "name": "LANDCOVER_DESCRIPTION",
+              "alias": "LANDCOVER DESCRIPTION"
+            },
+            {
+              "name": "LANDUSE_CODE",
+              "alias": "LANDUSE CODE"
+            },
+            {
+              "name": "LANDUSE_DESCRIPTION",
+              "alias": "LANDUSE DESCRIPTION"
+            },
+            {
+              "name": "LANDUSE_YEAR",
+              "alias": "LANDUSE YEAR"
+            },
+            {
+              "name": "LEVEL1_LANDUSE_CODE",
+              "alias": "LEVEL1 LANDUSE CODE"
+            },
+            {
+              "name": "LEVEL1_LANDUSE_DESCRIPTION",
+              "alias": "LEVEL1 LANDUSE DESCRIPTION"
+            },
+            {
+              "name": "LEVEL2_LANDUSE_CODE",
+              "alias": "LEVEL2 LANDUSE CODE"
+            },
+            {
+              "name": "LEVEL2_LANDUSE_DESCRIPTION",
+              "alias": "LEVEL2 LANDUSE DESCRIPTION"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "Shape__Area",
+              "alias": "Shape__Area"
+            },
+            {
+              "name": "Shape__Length",
+              "alias": "Shape__Length"
+            },
+            {
+              "name": "WATER_MANAGEMENT_DISTRICT",
+              "alias": "WATER MANAGEMENT DISTRICT"
+            }
+          ]
+        },
+        {
+          "field": "source_category",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "parent",
+          "before": null,
+          "after": {
+            "description": "This dataset (2020-2023) is a compilation of the Land Use/Land Cover datasets created by the 5 Water Management Districts in Florida based on imagery -- Northwest Florida Water Management District (NWFWMD) 2022. Bay (1/4/2022 – 3/24/2022), Calhoun (1/7/2022 – 1/18/2022), Escambia (11/13/2021 – 1/15/2021), Franklin (1/7/2022 – 1/18/2022), Gadsden (1/7/2022 – 1/16/2022), Gulf (1/7/2022 – 1/14/2022), Holmes (1/8/2022 – 1/18/2022), Jackson (1/7/2022 – 1/14/2022), Jefferson (1/7/2022 – 2/16/2022), Leon (February 2022), Liberty (1/7/2022 – 1/16/2022), Okaloosa (10/31/2021 – 2/13/2022), Santa Rosa (10/26/2021-1/17/2022), Wakulla (1/7/2022 – 1/14/2022), Walton (1/7/2022-1/14/2022), Washington (1/13/2022 – 1/19/2022). Suwannee River Water Management District (SRWMD) 2022-2023. (Alachua (12/27/2022-12/28/2022, Baker (1/6/2023-1/15/2023), Bradford (11/9/2021-11/16/2021), Columbia (12/17/2021-1/29/2022), Gilchrist (12/17/2021-1/29/2022), Levy (12/17/2021-1/29/2022), Suwannee (12/17/2021-1/29/2022), Union (11/9/2021-11/9/2021). (Dixie 12/17/2021-01/29/2022), (Hamilton 12/17/2021-01/29/2022), (Jefferson 01/07/2022-02/16/2022), (Lafayette 12/17/2021-01/29/2022), (Madison 12/17/2021-01/29/2022), (Taylor 12/17/2021-01/29/2022). Southwest Florida Water Management District (SWFWMD) 2023. South Florida Water Management District (SFWMD) 2021-2023. St. John's River Water Management District (SJRWMD) 2020. Year Flight Season Counties: 2020 (Dec. 2019 - Mar 2020) Alachua, Baker, Clay, Flagler, Lake, Marion, Osceola, Polk, Putnam. 2021 (Dec. 2020 - Mar 2021) Brevard, Indian River, Nassau, Okeechobee, Orange, St. Johns, Seminole, Volusia. 2022 (Dec. 2021 - Mar 2022) Bradford, Union. Codes are derived from the Florida Land Use, Cover, and Forms Classification System (FLUCCS-DOT 1999) but may have been altered to accommodate region differences by each of the Water Management Districts.",
+            "summary": "To compile the 5 Florida Land Use datasets into one consistent geographically continuous state-wide layer for analysis and display purposes.",
+            "tags": [
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "DEAR",
+              "Florida",
+              "Florida Water Management District",
+              "Land Use",
+              "Land Use Land Cover",
+              "NWFWMD",
+              "SFWMD",
+              "SJRWMD",
+              "SRWMD",
+              "SWFWMD"
+            ]
+          }
+        }
+      ]
     }
   ]
 }

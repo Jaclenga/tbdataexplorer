@@ -1,10 +1,10 @@
 {
   "events": [
     {
-      "eventId": "6a68765f73430adebac789d84a38bfdb43c2c04a9704fc9a666ae2184c7928b7",
-      "at": "2026-11-30T22:38:20.555Z",
-      "datasetId": "arcgis:3312919fa21d4c8c9ab1979277e67f2d:10",
-      "title": "tbep_restoration_areas",
+      "eventId": "2bfca6d69a9269def1989fa61ea00366bd37fabb9065764989adf23b53317b3d",
+      "at": "2026-12-02T06:57:51.715Z",
+      "datasetId": "arcgis:131481bec01c4098a8be8f453e2a68ea:12",
+      "title": "ACS_2022_5YR_BG_12_TBCMP",
       "oldCategory": null,
       "newCategory": "Uncategorized",
       "oldSource": null,
@@ -13,12 +13,12 @@
       "newVersion": "1.3",
       "reason": "new_dataset",
       "oldInputHash": null,
-      "newInputHash": "d488ba16f0fcb8f71de89f72dd4d893ff6c00e38c6f65cd960b1748ed947ccdb",
+      "newInputHash": "42db7ca0324d0b24789c957b5732d9894e520d963142e34af84884875bb7677b",
       "metadataChanges": [
         {
           "field": "title",
           "before": null,
-          "after": "tbep_restoration_areas"
+          "after": "ACS_2022_5YR_BG_12_TBCMP"
         },
         {
           "field": "description",
@@ -29,7 +29,7 @@
           "field": "tags",
           "before": null,
           "after": [
-            "tbcmp"
+            ""
           ]
         },
         {
@@ -37,20 +37,172 @@
           "before": null,
           "after": [
             {
-              "name": "Habitat",
-              "alias": "Habitat"
+              "name": "ALAND",
+              "alias": "ALAND"
+            },
+            {
+              "name": "AV_PCT",
+              "alias": "AV_PCT"
+            },
+            {
+              "name": "AWATER",
+              "alias": "AWATER"
+            },
+            {
+              "name": "B01001_E001",
+              "alias": "B01001_E001"
+            },
+            {
+              "name": "Basin_Name",
+              "alias": "Basin_Name"
+            },
+            {
+              "name": "BG_County_Rank",
+              "alias": "BG_County_Rank"
+            },
+            {
+              "name": "BG_WS_Rank",
+              "alias": "BG_WS_Rank"
+            },
+            {
+              "name": "BG_WSTY_County_Rank",
+              "alias": "BG_WSTY_County_Rank"
+            },
+            {
+              "name": "BLKGRPCE",
+              "alias": "BLKGRPCE"
+            },
+            {
+              "name": "C_MEAN",
+              "alias": "C_MEAN"
+            },
+            {
+              "name": "CF_MEAN",
+              "alias": "CF_MEAN"
+            },
+            {
+              "name": "CF_PCT",
+              "alias": "CF_PCT"
+            },
+            {
+              "name": "COUNTYFP",
+              "alias": "COUNTYFP"
+            },
+            {
+              "name": "F_MEAN",
+              "alias": "F_MEAN"
+            },
+            {
+              "name": "FC_MEAN",
+              "alias": "FC_MEAN"
+            },
+            {
+              "name": "FI_MEAN",
+              "alias": "FI_MEAN"
+            },
+            {
+              "name": "FUNCSTAT",
+              "alias": "FUNCSTAT"
+            },
+            {
+              "name": "GEOID",
+              "alias": "GEOID"
+            },
+            {
+              "name": "GEOIDFQ",
+              "alias": "GEOIDFQ"
+            },
+            {
+              "name": "H_MEAN",
+              "alias": "H_MEAN"
+            },
+            {
+              "name": "HF_MEAN",
+              "alias": "HF_MEAN"
+            },
+            {
+              "name": "HF_PCT",
+              "alias": "HF_PCT"
+            },
+            {
+              "name": "INTPTLAT",
+              "alias": "INTPTLAT"
+            },
+            {
+              "name": "INTPTLON",
+              "alias": "INTPTLON"
+            },
+            {
+              "name": "Join_Count",
+              "alias": "Join_Count"
+            },
+            {
+              "name": "MTFCC",
+              "alias": "MTFCC"
+            },
+            {
+              "name": "NAMELSAD",
+              "alias": "NAMELSAD"
             },
             {
               "name": "OBJECTID",
               "alias": "OBJECTID"
             },
             {
+              "name": "OV_RNK_F",
+              "alias": "OV_RNK_F"
+            },
+            {
+              "name": "Pop_Pix",
+              "alias": "Pop_Pix"
+            },
+            {
+              "name": "Pop_pSM",
+              "alias": "Pop_pSM"
+            },
+            {
+              "name": "PX_Count",
+              "alias": "COUNT"
+            },
+            {
               "name": "Shape__Area",
               "alias": "Shape__Area"
             },
             {
               "name": "Shape__Length",
               "alias": "Shape__Length"
+            },
+            {
+              "name": "STATEFP",
+              "alias": "STATEFP"
+            },
+            {
+              "name": "TARGET_FID",
+              "alias": "TARGET_FID"
+            },
+            {
+              "name": "TRACTCE",
+              "alias": "TRACTCE"
+            },
+            {
+              "name": "Type_Water",
+              "alias": "Type_Water"
+            },
+            {
+              "name": "V_MEAN",
+              "alias": "V_MEAN"
+            },
+            {
+              "name": "VF_MEAN",
+              "alias": "VF_MEAN"
+            },
+            {
+              "name": "VF_PCT",
+              "alias": "VF_PCT"
+            },
+            {
+              "name": "WS_County",
+              "alias": "County"
             }
           ]
         },
@@ -64,275 +216,19 @@
           "before": null,
           "after": {
             "description": "",
-            "summary": "tbep habitat restoration areas",
+            "summary": "",
             "tags": [
-              "tbcmp"
+              ""
             ]
           }
         }
       ]
     },
     {
-      "eventId": "abd44d7c96f137a6dbd2cd251c6020db8eb20fd7204d15d0c49201c86d23f7ec",
-      "at": "2026-11-30T22:38:20.555Z",
-      "datasetId": "arcgis:6e81bb30cd0b4ea9b146438d6554f75b:0",
-      "title": "vulnerability_map",
-      "oldCategory": null,
-      "newCategory": "Hazards",
-      "oldSource": null,
-      "newSource": "nlp",
-      "oldVersion": null,
-      "newVersion": "1.3",
-      "reason": "new_dataset",
-      "oldInputHash": null,
-      "newInputHash": "a51325b1d845bbc410c4d88fa284220144214f1578e1baa298eebca6e1b01a9e",
-      "metadataChanges": [
-        {
-          "field": "title",
-          "before": null,
-          "after": "vulnerability_map"
-        },
-        {
-          "field": "description",
-          "before": null,
-          "after": null
-        },
-        {
-          "field": "tags",
-          "before": null,
-          "after": [
-            "tbcmp"
-          ]
-        },
-        {
-          "field": "fields",
-          "before": null,
-          "after": [
-            {
-              "name": "age",
-              "alias": "age"
-            },
-            {
-              "name": "age_pct",
-              "alias": "age_pct"
-            },
-            {
-              "name": "area_m2",
-              "alias": "area_m2"
-            },
-            {
-              "name": "brdn_cs",
-              "alias": "brdn_cs"
-            },
-            {
-              "name": "brdn_ds",
-              "alias": "brdn_ds"
-            },
-            {
-              "name": "brdn_hz",
-              "alias": "brdn_hz"
-            },
-            {
-              "name": "brdn_ln",
-              "alias": "brdn_ln"
-            },
-            {
-              "name": "brdn_mb",
-              "alias": "brdn_mb"
-            },
-            {
-              "name": "brdn_nc",
-              "alias": "brdn_nc"
-            },
-            {
-              "name": "brdn_nn",
-              "alias": "brdn_nn"
-            },
-            {
-              "name": "brdn_pl",
-              "alias": "brdn_pl"
-            },
-            {
-              "name": "brdn_sp",
-              "alias": "brdn_sp"
-            },
-            {
-              "name": "brdn_tr",
-              "alias": "brdn_tr"
-            },
-            {
-              "name": "brdn_vr",
-              "alias": "brdn_vr"
-            },
-            {
-              "name": "brdns_c",
-              "alias": "brdns_c"
-            },
-            {
-              "name": "brdns_d",
-              "alias": "brdns_d"
-            },
-            {
-              "name": "brdns_h",
-              "alias": "brdns_h"
-            },
-            {
-              "name": "brdns_n",
-              "alias": "brdns_n"
-            },
-            {
-              "name": "burdens",
-              "alias": "burdens"
-            },
-            {
-              "name": "burdn_g",
-              "alias": "burdn_g"
-            },
-            {
-              "name": "costs",
-              "alias": "costs"
-            },
-            {
-              "name": "csts_pc",
-              "alias": "csts_pc"
-            },
-            {
-              "name": "density",
-              "alias": "density"
-            },
-            {
-              "name": "disabld",
-              "alias": "disabld"
-            },
-            {
-              "name": "dsbld_p",
-              "alias": "dsbld_p"
-            },
-            {
-              "name": "FID",
-              "alias": "FID"
-            },
-            {
-              "name": "hazwast",
-              "alias": "hazwast"
-            },
-            {
-              "name": "hzwst_p",
-              "alias": "hzwst_p"
-            },
-            {
-              "name": "incm_pc",
-              "alias": "incm_pc"
-            },
-            {
-              "name": "income",
-              "alias": "income"
-            },
-            {
-              "name": "languag",
-              "alias": "languag"
-            },
-            {
-              "name": "lngg_pc",
-              "alias": "lngg_pc"
-            },
-            {
-              "name": "mbl_pct",
-              "alias": "mbl_pct"
-            },
-            {
-              "name": "mobile",
-              "alias": "mobile"
-            },
-            {
-              "name": "ovrcrw_",
-              "alias": "ovrcrw_"
-            },
-            {
-              "name": "ovrcrwd",
-              "alias": "ovrcrwd"
-            },
-            {
-              "name": "plmbng_",
-              "alias": "plmbng_"
-            },
-            {
-              "name": "plumbng",
-              "alias": "plumbng"
-            },
-            {
-              "name": "popultn",
-              "alias": "popultn"
-            },
-            {
-              "name": "Shape__Area",
-              "alias": "Shape__Area"
-            },
-            {
-              "name": "Shape__Length",
-              "alias": "Shape__Length"
-            },
-            {
-              "name": "sprfnd_",
-              "alias": "sprfnd_"
-            },
-            {
-              "name": "sprfnds",
-              "alias": "sprfnds"
-            },
-            {
-              "name": "tract",
-              "alias": "tract"
-            },
-            {
-              "name": "tri",
-              "alias": "tri"
-            },
-            {
-              "name": "tri_pct",
-              "alias": "tri_pct"
-            },
-            {
-              "name": "ttl_brd",
-              "alias": "ttl_brd"
-            },
-            {
-              "name": "uninsrd",
-              "alias": "uninsrd"
-            },
-            {
-              "name": "unnsrd_",
-              "alias": "unnsrd_"
-            },
-            {
-              "name": "vlnrblt",
-              "alias": "vlnrblt"
-            }
-          ]
-        },
-        {
-          "field": "source_category",
-          "before": null,
-          "after": null
-        },
-        {
-          "field": "parent",
-          "before": null,
-          "after": {
-            "description": "",
-            "summary": "TBEP community vulnerability map",
-            "tags": [
-              "tbcmp"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "eventId": "d2da92fa46c991a2ce61bcc21cedfab8ebb46d50e4643057448c2b8c4a9a11fe",
-      "at": "2026-11-30T22:38:20.555Z",
-      "datasetId": "arcgis:8cf801e222cf4a14a34c0bfcafd3a20e:0",
-      "title": "survey",
+      "eventId": "493f4c8d2fd8f7e25338648476120fcd1c45a0d054b89b9cede27a0457ab4cdd",
+      "at": "2026-12-02T06:57:51.715Z",
+      "datasetId": "arcgis:40ba1975d2804c7e912e88f5e4cf72b2:0",
+      "title": "Easement_Aquisition_Progress",
       "oldCategory": null,
       "newCategory": "Uncategorized",
       "oldSource": null,
@@ -341,24 +237,25 @@
       "newVersion": "1.3",
       "reason": "new_dataset",
       "oldInputHash": null,
-      "newInputHash": "42e9ac7a8be1ed820b947f37b53d90dbc5d699bebef06f56a934d628998c89f0",
+      "newInputHash": "a55cec209a3e55d826f4a6e30fcab7699e3755096fe75f3950fb5366fbdd5c95",
       "metadataChanges": [
         {
           "field": "title",
           "before": null,
-          "after": "survey"
+          "after": "Easement_Aquisition_Progress"
         },
         {
           "field": "description",
           "before": null,
-          "after": null
+          "after": "Easement_Aquisition_Progress"
         },
         {
           "field": "tags",
           "before": null,
           "after": [
-            "Fire Rescue",
-            "Survey123"
+            "Easements",
+            "Pinellas County",
+            "Right of Way"
           ]
         },
         {
@@ -366,8 +263,20 @@
           "before": null,
           "after": [
             {
-              "name": "_date",
-              "alias": "Date"
+              "name": "ACQUIREDATE",
+              "alias": "Acquire Date"
+            },
+            {
+              "name": "Address1",
+              "alias": "Address 1"
+            },
+            {
+              "name": "BEACHEASE",
+              "alias": "Beach Nourishment"
+            },
+            {
+              "name": "Category",
+              "alias": "Category"
             },
             {
               "name": "CreationDate",
@@ -378,10 +287,6 @@
               "alias": "Creator"
             },
             {
-              "name": "driver",
-              "alias": "Driver"
-            },
-            {
               "name": "EditDate",
               "alias": "EditDate"
             },
@@ -390,24 +295,44 @@
               "alias": "Editor"
             },
             {
-              "name": "field_5",
-              "alias": "Station"
+              "name": "Field2",
+              "alias": "Field2"
             },
             {
-              "name": "globalid",
+              "name": "GlobalID",
               "alias": "GlobalID"
             },
             {
-              "name": "notes",
-              "alias": "Notes"
+              "name": "MUNICIPALITY",
+              "alias": "MUNICIPALITY"
             },
             {
-              "name": "objectid",
-              "alias": "ObjectID"
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
             },
             {
-              "name": "time",
-              "alias": "Time"
+              "name": "PID",
+              "alias": "PID"
+            },
+            {
+              "name": "Shape__Area",
+              "alias": "Shape__Area"
+            },
+            {
+              "name": "Shape__Length",
+              "alias": "Shape__Length"
+            },
+            {
+              "name": "SiteAddress",
+              "alias": "SiteAddress"
+            },
+            {
+              "name": "SRCREF",
+              "alias": "SRCREF"
+            },
+            {
+              "name": "USACE_Certification",
+              "alias": "USACE_Certification"
             }
           ]
         },
@@ -420,21 +345,22 @@
           "field": "parent",
           "before": null,
           "after": {
-            "description": "This feature service stores data collected by Fire Rescue Logistics delivery drivers to document weekly deliveries made to fire stations. Created for: Fire Rescue Logistics &nbsp; Updated By: Rich Hammond &nbsp; Update Frequency: Not scheduled, when needed &nbsp; Points of Contact:&nbsp;Rich Hammond, IT Service Delivery Manager / Information and Innovation Office, Hillsborough County&nbsp; HammondR@hcfl.gov",
-            "summary": "This feature service stores data collected by Hillsborough County Fire Rescue Logistics delivery drivers to document weekly deliveries made to fire stations.",
+            "description": "Public Works Right of Way and Easements in Pinellas County, Florida This map is not a survey. The information provided is compiled from the Pinellas County eGIS System and should be used only as a reference. Please use caution as the information provided may be outdated and obsolete. Additional information related to right-of-way and easements may be found in the Pinellas County Clerk of Circuit Court Official Records Department. For additional information, please contact the Data Steward. DATA STEWARD AND EDITOR: Pinellas County Public Works, Shirley Zeller (727) 464-8904 szeller@co.pinellas.fl.us Data Certification: BRONZE",
+            "summary": "Public Works Right of Way and Easements in Pinellas County, Florida",
             "tags": [
-              "Fire Rescue",
-              "Survey123"
+              "Easements",
+              "Pinellas County",
+              "Right of Way"
             ]
           }
         }
       ]
     },
     {
-      "eventId": "a518fd3fe4e12e5f93d558cc570b32c383a7e46b0baf3d2a27605a810103fa7b",
-      "at": "2026-11-30T22:38:20.555Z",
-      "datasetId": "arcgis:c62e5150599941e6bac41d45be01f14c:11",
-      "title": "S_FLD_HAZ_AR_TBRCP_1",
+      "eventId": "bbc4254386b644e323d3eb083ebdcb0b05888fded1720aedc35e8d26908cc019",
+      "at": "2026-12-02T06:57:51.715Z",
+      "datasetId": "arcgis:94d9e40396f14f32b6f413ae423f4b07:22",
+      "title": "CI_All_poly_5 (all final polygonal shapefiles merged)",
       "oldCategory": null,
       "newCategory": "Uncategorized",
       "oldSource": null,
@@ -443,12 +369,12 @@
       "newVersion": "1.3",
       "reason": "new_dataset",
       "oldInputHash": null,
-      "newInputHash": "89fd7ccd90c69b5f58db659dafd1da0228d5f0fddae3235b5abc47b05b1ffef9",
+      "newInputHash": "05a3eb90308623147b9f01bbd1c70bf88595d744cfa7f5341d59b2a034f1223d",
       "metadataChanges": [
         {
           "field": "title",
           "before": null,
-          "after": "S_FLD_HAZ_AR_TBRCP_1"
+          "after": "CI_All_poly_5 (all final polygonal shapefiles merged)"
         },
         {
           "field": "description",
@@ -459,8 +385,7 @@
           "field": "tags",
           "before": null,
           "after": [
-            "fema",
-            "tbcmp"
+            ""
           ]
         },
         {
@@ -468,72 +393,32 @@
           "before": null,
           "after": [
             {
-              "name": "AR_REVERT",
-              "alias": "AR_REVERT"
+              "name": "Asset",
+              "alias": "Asset"
             },
             {
-              "name": "AR_SUBTRV",
-              "alias": "AR_SUBTRV"
+              "name": "Asset_Group",
+              "alias": "Asset Group"
             },
             {
-              "name": "BFE_REVERT",
-              "alias": "BFE_REVERT"
+              "name": "Asset_Relevancy",
+              "alias": "Asset Relevancy"
             },
             {
-              "name": "CSTL_INLN",
-              "alias": "CSTL_INLN"
+              "name": "Asset_Sub_Type",
+              "alias": "Asset Sub-Type"
             },
             {
-              "name": "DEP_REVERT",
-              "alias": "DEP_REVERT"
-            },
-            {
-              "name": "DEPTH",
-              "alias": "DEPTH"
-            },
-            {
-              "name": "DFIRM_ID",
-              "alias": "DFIRM_ID"
-            },
-            {
-              "name": "DUAL_ZONE",
-              "alias": "DUAL_ZONE"
-            },
-            {
-              "name": "FLD_AR_ID",
-              "alias": "FLD_AR_ID"
-            },
-            {
-              "name": "FLD_ZONE",
-              "alias": "FLD_ZONE"
-            },
-            {
-              "name": "LEN_UNIT",
-              "alias": "LEN_UNIT"
+              "name": "Asset_Type",
+              "alias": "Asset Type"
             },
             {
               "name": "OBJECTID",
               "alias": "OBJECTID"
             },
             {
-              "name": "RAS_CS",
-              "alias": "RAS_CS"
-            },
-            {
-              "name": "RAS_field",
-              "alias": "RAS_field"
-            },
-            {
-              "name": "RAS_IC",
-              "alias": "RAS_IC"
-            },
-            {
-              "name": "RAS_IN",
-              "alias": "RAS_IN"
-            },
-            {
-              "name": "SFHA_TF",
-              "alias": "SFHA_TF"
+              "name": "Rank_Final",
+              "alias": "Rank_Final"
             },
             {
               "name": "Shape__Area",
@@ -542,42 +427,6 @@
             {
               "name": "Shape__Length",
               "alias": "Shape__Length"
-            },
-            {
-              "name": "SOURCE_CIT",
-              "alias": "SOURCE_CIT"
-            },
-            {
-              "name": "STATIC_BFE",
-              "alias": "STATIC_BFE"
-            },
-            {
-              "name": "STUDY_TYP",
-              "alias": "STUDY_TYP"
-            },
-            {
-              "name": "V_DATUM",
-              "alias": "V_DATUM"
-            },
-            {
-              "name": "VEL_UNIT",
-              "alias": "VEL_UNIT"
-            },
-            {
-              "name": "VELOCITY",
-              "alias": "VELOCITY"
-            },
-            {
-              "name": "VERSION_ID",
-              "alias": "VERSION_ID"
-            },
-            {
-              "name": "ZN_SBTP",
-              "alias": "ZN_SBTP"
-            },
-            {
-              "name": "ZONE_SUBTY",
-              "alias": "ZONE_SUBTY"
             }
           ]
         },
@@ -591,10 +440,147 @@
           "before": null,
           "after": {
             "description": "",
-            "summary": "merged fema flood map output",
+            "summary": "",
             "tags": [
-              "fema",
-              "tbcmp"
+              ""
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "17fd3e03a45836900c7bfc3f7d2fa51c8d386ece46da987ae564f5dfd4c80d09",
+      "at": "2026-12-02T06:57:51.715Z",
+      "datasetId": "arcgis:dc5eb63b45834778aca88c6419b863ff:18",
+      "title": "STATEWIDE_LANDUSE_TBCMP",
+      "oldCategory": null,
+      "newCategory": "Environment",
+      "oldSource": null,
+      "newSource": "nlp",
+      "oldVersion": null,
+      "newVersion": "1.3",
+      "reason": "new_dataset",
+      "oldInputHash": null,
+      "newInputHash": "749682a8efcfc1dc5032a47c8a32803dceb23e0380077451cd7de141fa6031cc",
+      "metadataChanges": [
+        {
+          "field": "title",
+          "before": null,
+          "after": "STATEWIDE_LANDUSE_TBCMP"
+        },
+        {
+          "field": "description",
+          "before": null,
+          "after": "This dataset (2020-2023) is a compilation of the Land Use/Land Cover datasets created by the 5 Water Management Districts in Florida based on imagery -- Northwest Florida Water Management District (NWFWMD) 2022.Bay (1/4/2022 – 3/24/2022), Calhoun (1/7/2022 – 1/18/2022), Escambia (11/13/2021 – 1/15/2021), Franklin (1/7/2022 – 1/18/2022), Gadsden (1/7/2022 – 1/16/2022), Gulf (1/7/2022 – 1/14/2022), Holmes (1/8/2022 – 1/18/2022), Jackson (1/7/2022 – 1/14/2022), Jefferson (1/7/2022 – 2/16/2022), Leon (February 2022), Liberty (1/7/2022 – 1/16/2022), Okaloosa (10/31/2021 – 2/13/2022), Santa Rosa (10/26/2021-1/17/2022), Wakulla (1/7/2022 – 1/14/2022), Walton (1/7/2022-1/14/2022), Washington (1/13/2022 – 1/19/2022).Suwannee River Water Management District (SRWMD) 2022-2023.(Alachua (12/27/2022-12/28/2022, Baker (1/6/2023-1/15/2023), Bradford (11/9/2021-11/16/2021), Columbia (12/17/2021-1/29/2022), Gilchrist (12/17/2021-1/29/2022), Levy (12/17/2021-1/29/2022), Suwannee (12/17/2021-1/29/2022), Union (11/9/2021-11/9/2021).(Dixie 12/17/2021-01/29/2022), (Hamilton 12/17/2021-01/29/2022), (Jefferson 01/07/2022-02/16/2022), (Lafayette 12/17/2021-01/29/2022), (Madison 12/17/2021-01/29/2022), (Taylor 12/17/2021-01/29/2022).Southwest Florida Water Management District (SWFWMD) 2023. South Florida Water Management District (SFWMD) 2021-2023.St. John's River Water Management District (SJRWMD) 2020.Year Flight Season Counties:2020 (Dec. 2019 - Mar 2020) Alachua, Baker, Clay, Flagler, Lake, Marion, Osceola, Polk, Putnam.2021 (Dec. 2020 - Mar 2021) Brevard, Indian River, Nassau, Okeechobee, Orange, St. Johns, Seminole, Volusia. 2022 (Dec. 2021 - Mar 2022) Bradford, Union. Codes are derived from the Florida Land Use, Cover, and Forms Classification System (FLUCCS-DOT 1999) but may have been altered to accommodate region differences by each of the Water Management Districts."
+        },
+        {
+          "field": "tags",
+          "before": null,
+          "after": [
+            "2020",
+            "2021",
+            "2022",
+            "2023",
+            "DEAR",
+            "Florida",
+            "Florida Water Management District",
+            "Land Use",
+            "Land Use Land Cover",
+            "NWFWMD",
+            "SFWMD",
+            "SJRWMD",
+            "SRWMD",
+            "SWFWMD"
+          ]
+        },
+        {
+          "field": "fields",
+          "before": null,
+          "after": [
+            {
+              "name": "Exposure_Score",
+              "alias": "Exposure Score"
+            },
+            {
+              "name": "LANDCOVER_CODE",
+              "alias": "LANDCOVER CODE"
+            },
+            {
+              "name": "LANDCOVER_DESCRIPTION",
+              "alias": "LANDCOVER DESCRIPTION"
+            },
+            {
+              "name": "LANDUSE_CODE",
+              "alias": "LANDUSE CODE"
+            },
+            {
+              "name": "LANDUSE_DESCRIPTION",
+              "alias": "LANDUSE DESCRIPTION"
+            },
+            {
+              "name": "LANDUSE_YEAR",
+              "alias": "LANDUSE YEAR"
+            },
+            {
+              "name": "LEVEL1_LANDUSE_CODE",
+              "alias": "LEVEL1 LANDUSE CODE"
+            },
+            {
+              "name": "LEVEL1_LANDUSE_DESCRIPTION",
+              "alias": "LEVEL1 LANDUSE DESCRIPTION"
+            },
+            {
+              "name": "LEVEL2_LANDUSE_CODE",
+              "alias": "LEVEL2 LANDUSE CODE"
+            },
+            {
+              "name": "LEVEL2_LANDUSE_DESCRIPTION",
+              "alias": "LEVEL2 LANDUSE DESCRIPTION"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "Shape__Area",
+              "alias": "Shape__Area"
+            },
+            {
+              "name": "Shape__Length",
+              "alias": "Shape__Length"
+            },
+            {
+              "name": "WATER_MANAGEMENT_DISTRICT",
+              "alias": "WATER MANAGEMENT DISTRICT"
+            }
+          ]
+        },
+        {
+          "field": "source_category",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "parent",
+          "before": null,
+          "after": {
+            "description": "This dataset (2020-2023) is a compilation of the Land Use/Land Cover datasets created by the 5 Water Management Districts in Florida based on imagery -- Northwest Florida Water Management District (NWFWMD) 2022. Bay (1/4/2022 – 3/24/2022), Calhoun (1/7/2022 – 1/18/2022), Escambia (11/13/2021 – 1/15/2021), Franklin (1/7/2022 – 1/18/2022), Gadsden (1/7/2022 – 1/16/2022), Gulf (1/7/2022 – 1/14/2022), Holmes (1/8/2022 – 1/18/2022), Jackson (1/7/2022 – 1/14/2022), Jefferson (1/7/2022 – 2/16/2022), Leon (February 2022), Liberty (1/7/2022 – 1/16/2022), Okaloosa (10/31/2021 – 2/13/2022), Santa Rosa (10/26/2021-1/17/2022), Wakulla (1/7/2022 – 1/14/2022), Walton (1/7/2022-1/14/2022), Washington (1/13/2022 – 1/19/2022). Suwannee River Water Management District (SRWMD) 2022-2023. (Alachua (12/27/2022-12/28/2022, Baker (1/6/2023-1/15/2023), Bradford (11/9/2021-11/16/2021), Columbia (12/17/2021-1/29/2022), Gilchrist (12/17/2021-1/29/2022), Levy (12/17/2021-1/29/2022), Suwannee (12/17/2021-1/29/2022), Union (11/9/2021-11/9/2021). (Dixie 12/17/2021-01/29/2022), (Hamilton 12/17/2021-01/29/2022), (Jefferson 01/07/2022-02/16/2022), (Lafayette 12/17/2021-01/29/2022), (Madison 12/17/2021-01/29/2022), (Taylor 12/17/2021-01/29/2022). Southwest Florida Water Management District (SWFWMD) 2023. South Florida Water Management District (SFWMD) 2021-2023. St. John's River Water Management District (SJRWMD) 2020. Year Flight Season Counties: 2020 (Dec. 2019 - Mar 2020) Alachua, Baker, Clay, Flagler, Lake, Marion, Osceola, Polk, Putnam. 2021 (Dec. 2020 - Mar 2021) Brevard, Indian River, Nassau, Okeechobee, Orange, St. Johns, Seminole, Volusia. 2022 (Dec. 2021 - Mar 2022) Bradford, Union. Codes are derived from the Florida Land Use, Cover, and Forms Classification System (FLUCCS-DOT 1999) but may have been altered to accommodate region differences by each of the Water Management Districts.",
+            "summary": "To compile the 5 Florida Land Use datasets into one consistent geographically continuous state-wide layer for analysis and display purposes.",
+            "tags": [
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "DEAR",
+              "Florida",
+              "Florida Water Management District",
+              "Land Use",
+              "Land Use Land Cover",
+              "NWFWMD",
+              "SFWMD",
+              "SJRWMD",
+              "SRWMD",
+              "SWFWMD"
             ]
           }
         }

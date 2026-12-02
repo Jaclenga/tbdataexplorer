@@ -5,7 +5,7 @@
   "minimumScore": 0.85,
   "minimumMargin": 0.2,
   "note": "Uncalibrated model scores; acceptance thresholds are heuristics, not accuracy guarantees.",
-  "attempted": 146,
+  "attempted": 149,
   "accepted": 2,
   "attempts": [
     {
@@ -652,6 +652,78 @@
         {
           "category": "Hazards",
           "score": 0.0013122804775665626
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "id": "arcgis:131481bec01c4098a8be8f453e2a68ea:12",
+      "title": "ACS_2022_5YR_BG_12_TBCMP",
+      "cached": false,
+      "scores": [
+        {
+          "category": "Environment",
+          "score": 0.7632566425106915
+        },
+        {
+          "category": "Health",
+          "score": 0.6282821131305246
+        },
+        {
+          "category": "Development",
+          "score": 0.5713671596412426
+        },
+        {
+          "category": "Utilities",
+          "score": 0.5532764326626022
+        },
+        {
+          "category": "Planning",
+          "score": 0.49575844414144266
+        },
+        {
+          "category": "Infrastructure",
+          "score": 0.4850191833156268
+        },
+        {
+          "category": "Boundaries",
+          "score": 0.47133153580790005
+        },
+        {
+          "category": "Recreation",
+          "score": 0.4582194465688886
+        },
+        {
+          "category": "Public safety",
+          "score": 0.43572588245677135
+        },
+        {
+          "category": "Housing",
+          "score": 0.41873649532816803
+        },
+        {
+          "category": "Solid waste",
+          "score": 0.3946038760827053
+        },
+        {
+          "category": "Demographics",
+          "score": 0.3454268310402516
+        },
+        {
+          "category": "Government",
+          "score": 0.34330565597976487
+        },
+        {
+          "category": "Transportation",
+          "score": 0.2627095635542314
+        },
+        {
+          "category": "Public facilities",
+          "score": 0.16037511674641813
+        },
+        {
+          "category": "Hazards",
+          "score": 0.08992135963834724
         }
       ],
       "accepted": false
@@ -1811,7 +1883,7 @@
     {
       "id": "arcgis:3312919fa21d4c8c9ab1979277e67f2d:10",
       "title": "tbep_restoration_areas",
-      "cached": false,
+      "cached": true,
       "scores": [
         {
           "category": "Environment",
@@ -2308,6 +2380,78 @@
         {
           "category": "Hazards",
           "score": 0.006570409630289417
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "id": "arcgis:40ba1975d2804c7e912e88f5e4cf72b2:0",
+      "title": "Easement_Aquisition_Progress",
+      "cached": false,
+      "scores": [
+        {
+          "category": "Environment",
+          "score": 0.00645074538516675
+        },
+        {
+          "category": "Planning",
+          "score": 0.005045388313638077
+        },
+        {
+          "category": "Infrastructure",
+          "score": 0.0042844090343196325
+        },
+        {
+          "category": "Recreation",
+          "score": 0.00417088089181649
+        },
+        {
+          "category": "Development",
+          "score": 0.0036493047525580687
+        },
+        {
+          "category": "Boundaries",
+          "score": 0.0026946409989215122
+        },
+        {
+          "category": "Housing",
+          "score": 0.0026226534643846826
+        },
+        {
+          "category": "Health",
+          "score": 0.0025014845600455126
+        },
+        {
+          "category": "Demographics",
+          "score": 0.002100484859844075
+        },
+        {
+          "category": "Public facilities",
+          "score": 0.0016257453344242971
+        },
+        {
+          "category": "Government",
+          "score": 0.0013968232225288746
+        },
+        {
+          "category": "Utilities",
+          "score": 0.0012925224325086538
+        },
+        {
+          "category": "Public safety",
+          "score": 0.0011052356313672738
+        },
+        {
+          "category": "Transportation",
+          "score": 0.0010649162334870497
+        },
+        {
+          "category": "Solid waste",
+          "score": 0.0010365047188577797
+        },
+        {
+          "category": "Hazards",
+          "score": 0.00038628449910400647
         }
       ],
       "accepted": false
@@ -6563,7 +6707,7 @@
     {
       "id": "arcgis:8cf801e222cf4a14a34c0bfcafd3a20e:0",
       "title": "survey",
-      "cached": false,
+      "cached": true,
       "scores": [
         {
           "category": "Health",
@@ -7492,6 +7636,78 @@
         {
           "category": "Solid waste",
           "score": 0.23538075289546057
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "id": "arcgis:94d9e40396f14f32b6f413ae423f4b07:22",
+      "title": "CI_All_poly_5 (all final polygonal shapefiles merged)",
+      "cached": false,
+      "scores": [
+        {
+          "category": "Environment",
+          "score": 0.11512189871992247
+        },
+        {
+          "category": "Health",
+          "score": 0.07083711042600571
+        },
+        {
+          "category": "Planning",
+          "score": 0.06277286175298924
+        },
+        {
+          "category": "Recreation",
+          "score": 0.062239889759296035
+        },
+        {
+          "category": "Utilities",
+          "score": 0.04526376690917356
+        },
+        {
+          "category": "Housing",
+          "score": 0.036489130365589706
+        },
+        {
+          "category": "Infrastructure",
+          "score": 0.031042555705932486
+        },
+        {
+          "category": "Boundaries",
+          "score": 0.028788202189572842
+        },
+        {
+          "category": "Solid waste",
+          "score": 0.026007362538614347
+        },
+        {
+          "category": "Development",
+          "score": 0.023757082876729688
+        },
+        {
+          "category": "Transportation",
+          "score": 0.012258735454036907
+        },
+        {
+          "category": "Government",
+          "score": 0.011378762992977161
+        },
+        {
+          "category": "Demographics",
+          "score": 0.007606848748061286
+        },
+        {
+          "category": "Public facilities",
+          "score": 0.007061468777626929
+        },
+        {
+          "category": "Public safety",
+          "score": 0.0015576624736595521
+        },
+        {
+          "category": "Hazards",
+          "score": 0.0004972595363557843
         }
       ],
       "accepted": false
@@ -9371,7 +9587,7 @@
     {
       "id": "arcgis:c62e5150599941e6bac41d45be01f14c:11",
       "title": "S_FLD_HAZ_AR_TBRCP_1",
-      "cached": false,
+      "cached": true,
       "scores": [
         {
           "category": "Boundaries",

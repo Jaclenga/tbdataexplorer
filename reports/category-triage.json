@@ -1,5 +1,5 @@
 {
-  "total": 144,
+  "total": 147,
   "note": "Evidence queue for review, not additional automatic assignments. Inspect layer purpose before adding contextual rules or overrides; shared parent text can describe other layers.",
   "records": [
     {
@@ -911,6 +911,152 @@
         {
           "category": "Planning",
           "score": 0.02475067238508982
+        }
+      ]
+    },
+    {
+      "id": "arcgis:131481bec01c4098a8be8f453e2a68ea:12",
+      "title": "ACS_2022_5YR_BG_12_TBCMP",
+      "reason": "missing-layer-description",
+      "description": null,
+      "parentSummary": "",
+      "layerUrl": "https://services3.arcgis.com/RgIBbQIF0Y6T3AX6/arcgis/rest/services/ACS_2022_5YR_BG_12_TBCMP/FeatureServer/12",
+      "itemUrl": "https://www.arcgis.com/sharing/rest/content/items/131481bec01c4098a8be8f453e2a68ea",
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "alias": "OBJECTID"
+        },
+        {
+          "name": "Join_Count",
+          "alias": "Join_Count"
+        },
+        {
+          "name": "TARGET_FID",
+          "alias": "TARGET_FID"
+        },
+        {
+          "name": "STATEFP",
+          "alias": "STATEFP"
+        },
+        {
+          "name": "COUNTYFP",
+          "alias": "COUNTYFP"
+        },
+        {
+          "name": "TRACTCE",
+          "alias": "TRACTCE"
+        },
+        {
+          "name": "BLKGRPCE",
+          "alias": "BLKGRPCE"
+        },
+        {
+          "name": "GEOID",
+          "alias": "GEOID"
+        },
+        {
+          "name": "NAMELSAD",
+          "alias": "NAMELSAD"
+        },
+        {
+          "name": "MTFCC",
+          "alias": "MTFCC"
+        },
+        {
+          "name": "FUNCSTAT",
+          "alias": "FUNCSTAT"
+        },
+        {
+          "name": "ALAND",
+          "alias": "ALAND"
+        },
+        {
+          "name": "AWATER",
+          "alias": "AWATER"
+        },
+        {
+          "name": "INTPTLAT",
+          "alias": "INTPTLAT"
+        },
+        {
+          "name": "INTPTLON",
+          "alias": "INTPTLON"
+        },
+        {
+          "name": "GEOIDFQ",
+          "alias": "GEOIDFQ"
+        },
+        {
+          "name": "B01001_E001",
+          "alias": "B01001_E001"
+        },
+        {
+          "name": "Pop_pSM",
+          "alias": "Pop_pSM"
+        },
+        {
+          "name": "PX_Count",
+          "alias": "COUNT"
+        },
+        {
+          "name": "Pop_Pix",
+          "alias": "Pop_Pix"
+        },
+        {
+          "name": "VF_MEAN",
+          "alias": "VF_MEAN"
+        },
+        {
+          "name": "HF_MEAN",
+          "alias": "HF_MEAN"
+        },
+        {
+          "name": "CF_MEAN",
+          "alias": "CF_MEAN"
+        },
+        {
+          "name": "V_MEAN",
+          "alias": "V_MEAN"
+        },
+        {
+          "name": "H_MEAN",
+          "alias": "H_MEAN"
+        },
+        {
+          "name": "C_MEAN",
+          "alias": "C_MEAN"
+        },
+        {
+          "name": "F_MEAN",
+          "alias": "F_MEAN"
+        },
+        {
+          "name": "FI_MEAN",
+          "alias": "FI_MEAN"
+        },
+        {
+          "name": "FC_MEAN",
+          "alias": "FC_MEAN"
+        },
+        {
+          "name": "Basin_Name",
+          "alias": "Basin_Name"
+        }
+      ],
+      "keywordSignals": [],
+      "semanticCandidates": [
+        {
+          "category": "Environment",
+          "score": 0.7632566425106915
+        },
+        {
+          "category": "Health",
+          "score": 0.6282821131305246
+        },
+        {
+          "category": "Development",
+          "score": 0.5713671596412426
         }
       ]
     },
@@ -3098,6 +3244,108 @@
         {
           "category": "Solid waste",
           "score": 0.10206185392149353
+        }
+      ]
+    },
+    {
+      "id": "arcgis:40ba1975d2804c7e912e88f5e4cf72b2:0",
+      "title": "Easement_Aquisition_Progress",
+      "reason": "below-semantic-threshold",
+      "description": "Easement_Aquisition_Progress",
+      "parentSummary": "Public Works Right of Way and Easements in Pinellas County, Florida",
+      "layerUrl": "https://services.arcgis.com/f5HgUpxURgEzTccH/arcgis/rest/services/EasementsProgress/FeatureServer/0",
+      "itemUrl": "https://pinellas-egis.maps.arcgis.com/sharing/rest/content/items/40ba1975d2804c7e912e88f5e4cf72b2",
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "alias": "OBJECTID"
+        },
+        {
+          "name": "SRCREF",
+          "alias": "SRCREF"
+        },
+        {
+          "name": "ACQUIREDATE",
+          "alias": "Acquire Date"
+        },
+        {
+          "name": "BEACHEASE",
+          "alias": "Beach Nourishment"
+        },
+        {
+          "name": "MUNICIPALITY",
+          "alias": "MUNICIPALITY"
+        },
+        {
+          "name": "Shape__Area",
+          "alias": "Shape__Area"
+        },
+        {
+          "name": "Shape__Length",
+          "alias": "Shape__Length"
+        },
+        {
+          "name": "GlobalID",
+          "alias": "GlobalID"
+        },
+        {
+          "name": "CreationDate",
+          "alias": "CreationDate"
+        },
+        {
+          "name": "Creator",
+          "alias": "Creator"
+        },
+        {
+          "name": "EditDate",
+          "alias": "EditDate"
+        },
+        {
+          "name": "Editor",
+          "alias": "Editor"
+        },
+        {
+          "name": "Field2",
+          "alias": "Field2"
+        },
+        {
+          "name": "Address1",
+          "alias": "Address 1"
+        },
+        {
+          "name": "SiteAddress",
+          "alias": "SiteAddress"
+        },
+        {
+          "name": "PID",
+          "alias": "PID"
+        },
+        {
+          "name": "Category",
+          "alias": "Category"
+        },
+        {
+          "name": "USACE_Certification",
+          "alias": "USACE_Certification"
+        }
+      ],
+      "keywordSignals": [
+        "parent_context:public works",
+        "parent_context:right of way",
+        "tags:right of way"
+      ],
+      "semanticCandidates": [
+        {
+          "category": "Environment",
+          "score": 0.00645074538516675
+        },
+        {
+          "category": "Planning",
+          "score": 0.005045388313638077
+        },
+        {
+          "category": "Infrastructure",
+          "score": 0.0042844090343196325
         }
       ]
     },
@@ -9979,6 +10227,68 @@
         {
           "category": "Health",
           "score": 0.7263340720113073
+        }
+      ]
+    },
+    {
+      "id": "arcgis:94d9e40396f14f32b6f413ae423f4b07:22",
+      "title": "CI_All_poly_5 (all final polygonal shapefiles merged)",
+      "reason": "missing-layer-description",
+      "description": null,
+      "parentSummary": "",
+      "layerUrl": "https://services3.arcgis.com/RgIBbQIF0Y6T3AX6/arcgis/rest/services/CI_All_poly_5__all_final_polygonal_shapefiles_merged_/FeatureServer/22",
+      "itemUrl": "https://www.arcgis.com/sharing/rest/content/items/94d9e40396f14f32b6f413ae423f4b07",
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "alias": "OBJECTID"
+        },
+        {
+          "name": "Asset",
+          "alias": "Asset"
+        },
+        {
+          "name": "Asset_Sub_Type",
+          "alias": "Asset Sub-Type"
+        },
+        {
+          "name": "Asset_Type",
+          "alias": "Asset Type"
+        },
+        {
+          "name": "Asset_Group",
+          "alias": "Asset Group"
+        },
+        {
+          "name": "Asset_Relevancy",
+          "alias": "Asset Relevancy"
+        },
+        {
+          "name": "Rank_Final",
+          "alias": "Rank_Final"
+        },
+        {
+          "name": "Shape__Area",
+          "alias": "Shape__Area"
+        },
+        {
+          "name": "Shape__Length",
+          "alias": "Shape__Length"
+        }
+      ],
+      "keywordSignals": [],
+      "semanticCandidates": [
+        {
+          "category": "Environment",
+          "score": 0.11512189871992247
+        },
+        {
+          "category": "Health",
+          "score": 0.07083711042600571
+        },
+        {
+          "category": "Planning",
+          "score": 0.06277286175298924
         }
       ]
     },

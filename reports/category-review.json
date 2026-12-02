@@ -1,20 +1,20 @@
 {
   "version": "1.3",
-  "total": 550,
+  "total": 554,
   "sources": {
     "override": 2,
     "curated": 52,
     "publisher": 2,
-    "nlp": 348,
+    "nlp": 349,
     "semantic": 2,
-    "uncategorized": 144
+    "uncategorized": 147
   },
   "counts": {
     "Transportation": 61,
     "Development": 56,
     "Planning": 41,
     "Housing": 18,
-    "Environment": 16,
+    "Environment": 17,
     "Infrastructure": 28,
     "Utilities": 69,
     "Public safety": 12,
@@ -26,7 +26,7 @@
     "Health": 6,
     "Demographics": 8,
     "Government": 8,
-    "Uncategorized": 144
+    "Uncategorized": 147
   },
   "distributionWarnings": [],
   "review": [
@@ -199,6 +199,26 @@
     {
       "id": "arcgis:12d7519d22874298a26f6f4e51914589:0",
       "title": "MicrofundProgram",
+      "reason": "insufficient",
+      "signals": [],
+      "candidates": [
+        {
+          "category": "Boundaries",
+          "score": 0
+        },
+        {
+          "category": "Demographics",
+          "score": 0
+        },
+        {
+          "category": "Development",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "arcgis:131481bec01c4098a8be8f453e2a68ea:12",
+      "title": "ACS_2022_5YR_BG_12_TBCMP",
       "reason": "insufficient",
       "signals": [],
       "candidates": [
@@ -745,6 +765,30 @@
         },
         {
           "category": "Development",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "arcgis:40ba1975d2804c7e912e88f5e4cf72b2:0",
+      "title": "Easement_Aquisition_Progress",
+      "reason": "insufficient",
+      "signals": [
+        "parent_context:public works",
+        "parent_context:right of way",
+        "tags:right of way"
+      ],
+      "candidates": [
+        {
+          "category": "Transportation",
+          "score": 3.5
+        },
+        {
+          "category": "Infrastructure",
+          "score": 0.5
+        },
+        {
+          "category": "Boundaries",
           "score": 0
         }
       ]
@@ -2355,6 +2399,26 @@
       ]
     },
     {
+      "id": "arcgis:94d9e40396f14f32b6f413ae423f4b07:22",
+      "title": "CI_All_poly_5 (all final polygonal shapefiles merged)",
+      "reason": "insufficient",
+      "signals": [],
+      "candidates": [
+        {
+          "category": "Boundaries",
+          "score": 0
+        },
+        {
+          "category": "Demographics",
+          "score": 0
+        },
+        {
+          "category": "Development",
+          "score": 0
+        }
+      ]
+    },
+    {
       "id": "arcgis:9704a51acdac475f922bfc3683d9d783:1",
       "title": "FinalMerge300_3000biffersCoastal",
       "reason": "insufficient",
@@ -3304,32 +3368,32 @@
   ],
   "changes": [
     {
-      "id": "arcgis:3312919fa21d4c8c9ab1979277e67f2d:10",
-      "title": "tbep_restoration_areas",
+      "id": "arcgis:131481bec01c4098a8be8f453e2a68ea:12",
+      "title": "ACS_2022_5YR_BG_12_TBCMP",
       "previous": null,
       "category": "Uncategorized",
       "source": "uncategorized"
     },
     {
-      "id": "arcgis:6e81bb30cd0b4ea9b146438d6554f75b:0",
-      "title": "vulnerability_map",
+      "id": "arcgis:40ba1975d2804c7e912e88f5e4cf72b2:0",
+      "title": "Easement_Aquisition_Progress",
       "previous": null,
-      "category": "Hazards",
+      "category": "Uncategorized",
+      "source": "uncategorized"
+    },
+    {
+      "id": "arcgis:94d9e40396f14f32b6f413ae423f4b07:22",
+      "title": "CI_All_poly_5 (all final polygonal shapefiles merged)",
+      "previous": null,
+      "category": "Uncategorized",
+      "source": "uncategorized"
+    },
+    {
+      "id": "arcgis:dc5eb63b45834778aca88c6419b863ff:18",
+      "title": "STATEWIDE_LANDUSE_TBCMP",
+      "previous": null,
+      "category": "Environment",
       "source": "nlp"
-    },
-    {
-      "id": "arcgis:8cf801e222cf4a14a34c0bfcafd3a20e:0",
-      "title": "survey",
-      "previous": null,
-      "category": "Uncategorized",
-      "source": "uncategorized"
-    },
-    {
-      "id": "arcgis:c62e5150599941e6bac41d45be01f14c:11",
-      "title": "S_FLD_HAZ_AR_TBRCP_1",
-      "previous": null,
-      "category": "Uncategorized",
-      "source": "uncategorized"
     }
   ]
 }
