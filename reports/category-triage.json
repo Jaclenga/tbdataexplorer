@@ -1,5 +1,5 @@
 {
-  "total": 147,
+  "total": 150,
   "note": "Evidence queue for review, not additional automatic assignments. Inspect layer purpose before adding contextual rules or overrides; shared parent text can describe other layers.",
   "records": [
     {
@@ -2727,6 +2727,120 @@
       ]
     },
     {
+      "id": "arcgis:39a3eef4ff6b4fc2bda8b9a5c4eff4bb:0",
+      "title": "PublicCIPDataLine",
+      "reason": "missing-layer-description",
+      "description": null,
+      "parentSummary": "CIP Data linework for use in the Public CIP Viewer for Public Works",
+      "layerUrl": "https://services.arcgis.com/f5HgUpxURgEzTccH/arcgis/rest/services/PublicCIPDataLine/FeatureServer/0",
+      "itemUrl": "https://pinellas-egis.maps.arcgis.com/sharing/rest/content/items/39a3eef4ff6b4fc2bda8b9a5c4eff4bb",
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "alias": "OBJECTID"
+        },
+        {
+          "name": "PROJECTID",
+          "alias": "Project ID"
+        },
+        {
+          "name": "NAME",
+          "alias": "Project Name"
+        },
+        {
+          "name": "PROJMANG",
+          "alias": "Project Manager"
+        },
+        {
+          "name": "DESCRIPTION",
+          "alias": "Description"
+        },
+        {
+          "name": "PROGRAM",
+          "alias": "Program"
+        },
+        {
+          "name": "FORMID",
+          "alias": "Form ID"
+        },
+        {
+          "name": "CAPNEDID",
+          "alias": "Capital Needs ID"
+        },
+        {
+          "name": "PROJECTSTAT",
+          "alias": "Project Status"
+        },
+        {
+          "name": "PRODEPRT",
+          "alias": "Project Department"
+        },
+        {
+          "name": "WORKPHONE",
+          "alias": "Work Phone"
+        },
+        {
+          "name": "EMAIL",
+          "alias": "eMail Address"
+        },
+        {
+          "name": "URL",
+          "alias": "Url"
+        },
+        {
+          "name": "FLOODVULNZONE",
+          "alias": "Flood Vulnerability Zone"
+        },
+        {
+          "name": "PERSTARTDTE",
+          "alias": "Per Start Date"
+        },
+        {
+          "name": "PERFINISHDATE",
+          "alias": "Per Finish Date"
+        },
+        {
+          "name": "DIGSTRDATE",
+          "alias": "Design Start Date"
+        },
+        {
+          "name": "DIGFINDATE",
+          "alias": "Design Finish Date"
+        },
+        {
+          "name": "CONSRTSTARTDATE",
+          "alias": "Construction Start Date"
+        },
+        {
+          "name": "CONSRTFINISHDATE",
+          "alias": "Construction Finish Date"
+        },
+        {
+          "name": "Shape__Length",
+          "alias": "Shape__Length"
+        }
+      ],
+      "keywordSignals": [
+        "fields:construction",
+        "fields:flood",
+        "fields:vulnerability"
+      ],
+      "semanticCandidates": [
+        {
+          "category": "Infrastructure",
+          "score": 0.5173631022541575
+        },
+        {
+          "category": "Development",
+          "score": 0.25226330763269017
+        },
+        {
+          "category": "Environment",
+          "score": 0.08719816158196919
+        }
+      ]
+    },
+    {
       "id": "arcgis:3d8df529a07447d5acdfa1ddd9c8c232:0",
       "title": "PCEM_CriticalFacilities",
       "reason": "missing-layer-description",
@@ -3112,15 +3226,15 @@
       "semanticCandidates": [
         {
           "category": "Development",
-          "score": 0.8782735760182678
+          "score": 0.895371802589392
         },
         {
           "category": "Planning",
-          "score": 0.8045955429648425
+          "score": 0.7813398648512149
         },
         {
           "category": "Health",
-          "score": 0.6533376283860322
+          "score": 0.6267117432112826
         }
       ]
     },
@@ -8359,6 +8473,124 @@
       ]
     },
     {
+      "id": "arcgis:87ae76f0d7094f2a9e02651c18945748:0",
+      "title": "PublicCIPData",
+      "reason": "missing-layer-description",
+      "description": null,
+      "parentSummary": "CIP Data polygons for use in the Public CIP Viewer for Public Works",
+      "layerUrl": "https://services.arcgis.com/f5HgUpxURgEzTccH/arcgis/rest/services/PublicCIPData/FeatureServer/0",
+      "itemUrl": "https://pinellas-egis.maps.arcgis.com/sharing/rest/content/items/87ae76f0d7094f2a9e02651c18945748",
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "alias": "OBJECTID"
+        },
+        {
+          "name": "Shape__Area",
+          "alias": "Shape__Area"
+        },
+        {
+          "name": "Shape__Length",
+          "alias": "Shape__Length"
+        },
+        {
+          "name": "PROJECTID",
+          "alias": "Project ID"
+        },
+        {
+          "name": "NAME",
+          "alias": "Project Name"
+        },
+        {
+          "name": "PROJMANG",
+          "alias": "Project Manager"
+        },
+        {
+          "name": "DESCRIPTION",
+          "alias": "Description"
+        },
+        {
+          "name": "PROGRAM",
+          "alias": "Program"
+        },
+        {
+          "name": "FORMID",
+          "alias": "Form ID"
+        },
+        {
+          "name": "CAPNEDID",
+          "alias": "Capital Needs ID"
+        },
+        {
+          "name": "PROJECTSTAT",
+          "alias": "Project Status"
+        },
+        {
+          "name": "PRODEPRT",
+          "alias": "Project Department"
+        },
+        {
+          "name": "WORKPHONE",
+          "alias": "Work Phone"
+        },
+        {
+          "name": "EMAIL",
+          "alias": "eMail Address"
+        },
+        {
+          "name": "URL",
+          "alias": "Url"
+        },
+        {
+          "name": "FLOODVULNZONE",
+          "alias": "Flood Vulnerability Zone"
+        },
+        {
+          "name": "PERSTARTDTE",
+          "alias": "Per Start Date"
+        },
+        {
+          "name": "PERFINISHDATE",
+          "alias": "Per Finish Date"
+        },
+        {
+          "name": "DIGSTRDATE",
+          "alias": "Design Start Date"
+        },
+        {
+          "name": "DIGFINDATE",
+          "alias": "Design Finish Date"
+        },
+        {
+          "name": "CONSRTSTARTDATE",
+          "alias": "Construction Start Date"
+        },
+        {
+          "name": "CONSRTFINISHDATE",
+          "alias": "Construction Finish Date"
+        }
+      ],
+      "keywordSignals": [
+        "fields:construction",
+        "fields:flood",
+        "fields:vulnerability"
+      ],
+      "semanticCandidates": [
+        {
+          "category": "Infrastructure",
+          "score": 0.7446051091017001
+        },
+        {
+          "category": "Development",
+          "score": 0.5713511662967795
+        },
+        {
+          "category": "Hazards",
+          "score": 0.2985578053026059
+        }
+      ]
+    },
+    {
       "id": "arcgis:88e62975c2dd405fa1bc4f5ceb8a69c2:37",
       "title": "MoonLake_EndStructure",
       "reason": "missing-layer-description",
@@ -12039,6 +12271,125 @@
         {
           "category": "Health",
           "score": 0.0019684123916703412
+        }
+      ]
+    },
+    {
+      "id": "arcgis:b8ee02f1db384f18a083e1adfa04edd7:2",
+      "title": "Transit-Ready Corridor Parcels",
+      "reason": "below-semantic-threshold",
+      "description": "Updated October 2026",
+      "parentSummary": "Base capacity utilization of Future Land Use residential parcels. Data current as of August 2026.",
+      "layerUrl": "https://services.arcgis.com/apTfC6SUmnNfnxuF/arcgis/rest/services/Parcel_Capacity_Utilization/FeatureServer/2",
+      "itemUrl": "https://hillsborough.maps.arcgis.com/sharing/rest/content/items/b8ee02f1db384f18a083e1adfa04edd7",
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "alias": "OBJECTID"
+        },
+        {
+          "name": "FOLIO",
+          "alias": "FOLIO"
+        },
+        {
+          "name": "PIN",
+          "alias": "PIN"
+        },
+        {
+          "name": "ACREAGE",
+          "alias": "ACREAGE"
+        },
+        {
+          "name": "AreaCalc",
+          "alias": "AreaCalc"
+        },
+        {
+          "name": "FLUE",
+          "alias": "FLUE"
+        },
+        {
+          "name": "FLU_DESC",
+          "alias": "FLU_DESC"
+        },
+        {
+          "name": "InR10",
+          "alias": "InR10"
+        },
+        {
+          "name": "Sxtnth_mi",
+          "alias": "Sxtnth_mi"
+        },
+        {
+          "name": "PlanDist",
+          "alias": "PlanDist"
+        },
+        {
+          "name": "CouncDist",
+          "alias": "CouncDist"
+        },
+        {
+          "name": "R20plus",
+          "alias": "R20plus"
+        },
+        {
+          "name": "ONSTREET",
+          "alias": "ONSTREET"
+        },
+        {
+          "name": "ExclCorr",
+          "alias": "ExclCorr"
+        },
+        {
+          "name": "Feb26",
+          "alias": "Feb26"
+        },
+        {
+          "name": "NoBonusAre",
+          "alias": "NoBonusAre"
+        },
+        {
+          "name": "FLU_Excl",
+          "alias": "FLU_Excl"
+        },
+        {
+          "name": "CHHA_area",
+          "alias": "CHHA_area"
+        },
+        {
+          "name": "CHHA_pc",
+          "alias": "CHHA_pc"
+        },
+        {
+          "name": "Oct26",
+          "alias": "Oct26"
+        },
+        {
+          "name": "Shape__Area",
+          "alias": "Shape__Area"
+        },
+        {
+          "name": "Shape__Length",
+          "alias": "Shape__Length"
+        }
+      ],
+      "keywordSignals": [
+        "parent_context:development",
+        "parent_context:parcel",
+        "title:parcel",
+        "title:transit"
+      ],
+      "semanticCandidates": [
+        {
+          "category": "Development",
+          "score": 0.11561950010361408
+        },
+        {
+          "category": "Planning",
+          "score": 0.11444993087045216
+        },
+        {
+          "category": "Housing",
+          "score": 0.10045745353170339
         }
       ]
     },

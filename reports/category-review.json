@@ -1,13 +1,13 @@
 {
   "version": "1.3",
-  "total": 554,
+  "total": 557,
   "sources": {
     "override": 2,
     "curated": 52,
     "publisher": 2,
     "nlp": 349,
     "semantic": 2,
-    "uncategorized": 147
+    "uncategorized": 150
   },
   "counts": {
     "Transportation": 61,
@@ -26,7 +26,7 @@
     "Health": 6,
     "Demographics": 8,
     "Government": 8,
-    "Uncategorized": 147
+    "Uncategorized": 150
   },
   "distributionWarnings": [],
   "review": [
@@ -647,6 +647,30 @@
         {
           "category": "Development",
           "score": 0
+        }
+      ]
+    },
+    {
+      "id": "arcgis:39a3eef4ff6b4fc2bda8b9a5c4eff4bb:0",
+      "title": "PublicCIPDataLine",
+      "reason": "insufficient",
+      "signals": [
+        "fields:construction",
+        "fields:flood",
+        "fields:vulnerability"
+      ],
+      "candidates": [
+        {
+          "category": "Hazards",
+          "score": 2
+        },
+        {
+          "category": "Development",
+          "score": 1
+        },
+        {
+          "category": "Infrastructure",
+          "score": 0.5
         }
       ]
     },
@@ -1983,6 +2007,30 @@
       ]
     },
     {
+      "id": "arcgis:87ae76f0d7094f2a9e02651c18945748:0",
+      "title": "PublicCIPData",
+      "reason": "insufficient",
+      "signals": [
+        "fields:construction",
+        "fields:flood",
+        "fields:vulnerability"
+      ],
+      "candidates": [
+        {
+          "category": "Hazards",
+          "score": 2
+        },
+        {
+          "category": "Development",
+          "score": 1
+        },
+        {
+          "category": "Infrastructure",
+          "score": 0.5
+        }
+      ]
+    },
+    {
       "id": "arcgis:88e62975c2dd405fa1bc4f5ceb8a69c2:37",
       "title": "MoonLake_EndStructure",
       "reason": "insufficient",
@@ -2901,6 +2949,31 @@
       ]
     },
     {
+      "id": "arcgis:b8ee02f1db384f18a083e1adfa04edd7:2",
+      "title": "Transit-Ready Corridor Parcels",
+      "reason": "ambiguous",
+      "signals": [
+        "parent_context:development",
+        "parent_context:parcel",
+        "title:parcel",
+        "title:transit"
+      ],
+      "candidates": [
+        {
+          "category": "Development",
+          "score": 9
+        },
+        {
+          "category": "Transportation",
+          "score": 8
+        },
+        {
+          "category": "Housing",
+          "score": 0.5
+        }
+      ]
+    },
+    {
       "id": "arcgis:bd6185ffc0c049f48f53e53d7f7153d8:0",
       "title": "Recommendations",
       "reason": "insufficient",
@@ -3368,32 +3441,25 @@
   ],
   "changes": [
     {
-      "id": "arcgis:131481bec01c4098a8be8f453e2a68ea:12",
-      "title": "ACS_2022_5YR_BG_12_TBCMP",
+      "id": "arcgis:39a3eef4ff6b4fc2bda8b9a5c4eff4bb:0",
+      "title": "PublicCIPDataLine",
       "previous": null,
       "category": "Uncategorized",
       "source": "uncategorized"
     },
     {
-      "id": "arcgis:40ba1975d2804c7e912e88f5e4cf72b2:0",
-      "title": "Easement_Aquisition_Progress",
+      "id": "arcgis:87ae76f0d7094f2a9e02651c18945748:0",
+      "title": "PublicCIPData",
       "previous": null,
       "category": "Uncategorized",
       "source": "uncategorized"
     },
     {
-      "id": "arcgis:94d9e40396f14f32b6f413ae423f4b07:22",
-      "title": "CI_All_poly_5 (all final polygonal shapefiles merged)",
+      "id": "arcgis:b8ee02f1db384f18a083e1adfa04edd7:2",
+      "title": "Transit-Ready Corridor Parcels",
       "previous": null,
       "category": "Uncategorized",
       "source": "uncategorized"
-    },
-    {
-      "id": "arcgis:dc5eb63b45834778aca88c6419b863ff:18",
-      "title": "STATEWIDE_LANDUSE_TBCMP",
-      "previous": null,
-      "category": "Environment",
-      "source": "nlp"
     }
   ]
 }

@@ -23291,6 +23291,794 @@
           }
         }
       ]
+    },
+    {
+      "eventId": "366e39d6c66ded9deb2a9c61f1924c0a56c4c7518f26a8c4e9f7f4722592e7cf",
+      "at": "2026-12-03T11:38:25.865Z",
+      "datasetId": "arcgis:39a3eef4ff6b4fc2bda8b9a5c4eff4bb:0",
+      "title": "PublicCIPDataLine",
+      "oldCategory": null,
+      "newCategory": "Uncategorized",
+      "oldSource": null,
+      "newSource": "uncategorized",
+      "oldVersion": null,
+      "newVersion": "1.3",
+      "reason": "new_dataset",
+      "oldInputHash": null,
+      "newInputHash": "a6cc1b8300e0f4f0ec1e567b865bd0d8d412a5b5274411e9e33d66a28a4b27bc",
+      "metadataChanges": [
+        {
+          "field": "title",
+          "before": null,
+          "after": "PublicCIPDataLine"
+        },
+        {
+          "field": "description",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "tags",
+          "before": null,
+          "after": [
+            "CIP"
+          ]
+        },
+        {
+          "field": "fields",
+          "before": null,
+          "after": [
+            {
+              "name": "CAPNEDID",
+              "alias": "Capital Needs ID"
+            },
+            {
+              "name": "CONSRTFINISHDATE",
+              "alias": "Construction Finish Date"
+            },
+            {
+              "name": "CONSRTSTARTDATE",
+              "alias": "Construction Start Date"
+            },
+            {
+              "name": "DESCRIPTION",
+              "alias": "Description"
+            },
+            {
+              "name": "DIGFINDATE",
+              "alias": "Design Finish Date"
+            },
+            {
+              "name": "DIGSTRDATE",
+              "alias": "Design Start Date"
+            },
+            {
+              "name": "EMAIL",
+              "alias": "eMail Address"
+            },
+            {
+              "name": "FLOODVULNZONE",
+              "alias": "Flood Vulnerability Zone"
+            },
+            {
+              "name": "FORMID",
+              "alias": "Form ID"
+            },
+            {
+              "name": "NAME",
+              "alias": "Project Name"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "PERFINISHDATE",
+              "alias": "Per Finish Date"
+            },
+            {
+              "name": "PERSTARTDTE",
+              "alias": "Per Start Date"
+            },
+            {
+              "name": "PRODEPRT",
+              "alias": "Project Department"
+            },
+            {
+              "name": "PROGRAM",
+              "alias": "Program"
+            },
+            {
+              "name": "PROJECTID",
+              "alias": "Project ID"
+            },
+            {
+              "name": "PROJECTSTAT",
+              "alias": "Project Status"
+            },
+            {
+              "name": "PROJMANG",
+              "alias": "Project Manager"
+            },
+            {
+              "name": "Shape__Length",
+              "alias": "Shape__Length"
+            },
+            {
+              "name": "URL",
+              "alias": "Url"
+            },
+            {
+              "name": "WORKPHONE",
+              "alias": "Work Phone"
+            }
+          ]
+        },
+        {
+          "field": "source_category",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "parent",
+          "before": null,
+          "after": {
+            "description": "CIP Data linework for use in the Public CIP Viewer for Public Works",
+            "summary": "CIP Data linework for use in the Public CIP Viewer for Public Works",
+            "tags": [
+              "CIP"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "8c39ab48b7701c38530387c62c79a7cbf6513bdfe7649b4a7cb520a01239137d",
+      "at": "2026-12-03T11:38:25.865Z",
+      "datasetId": "arcgis:3e26b24e99b549828bbcd352fdd78aae:0",
+      "title": "survey",
+      "oldCategory": "Uncategorized",
+      "newCategory": "Uncategorized",
+      "oldSource": "uncategorized",
+      "newSource": "uncategorized",
+      "oldVersion": "1.3",
+      "newVersion": "1.3",
+      "reason": "metadata_changed",
+      "oldInputHash": "c344d88754d3919d265cc872087a88f75beb02d84acf0ea8dc587f55ac4b62f3",
+      "newInputHash": "05dced1a01f0dd3559c803e557c15b4c12b2bcc6333b917ded0c741ad9ba4e76",
+      "metadataChanges": [
+        {
+          "field": "fields",
+          "before": [
+            {
+              "name": "add_fieldwork",
+              "alias": "Additional Field Work Req'd"
+            },
+            {
+              "name": "Assigned_Date",
+              "alias": "Assigned Date"
+            },
+            {
+              "name": "Assigned_Technician",
+              "alias": "Assigned Technician"
+            },
+            {
+              "name": "cad_folder",
+              "alias": "CAD Folder"
+            },
+            {
+              "name": "calc_due_date",
+              "alias": "calculated due date"
+            },
+            {
+              "name": "CalcDateDifference",
+              "alias": "CalcDateDifference"
+            },
+            {
+              "name": "cip",
+              "alias": "CIP Project?"
+            },
+            {
+              "name": "Completed_Date",
+              "alias": "Completed Date"
+            },
+            {
+              "name": "Completion_Email_Date",
+              "alias": "Completion Email Date"
+            },
+            {
+              "name": "Completion_Email_Sent",
+              "alias": "Completion Email Sent"
+            },
+            {
+              "name": "completion_email_status",
+              "alias": "Completion Email Status"
+            },
+            {
+              "name": "CreationDate",
+              "alias": "CreationDate"
+            },
+            {
+              "name": "Creator",
+              "alias": "Creator"
+            },
+            {
+              "name": "crew_leader",
+              "alias": "Crew Leader"
+            },
+            {
+              "name": "department_division",
+              "alias": "Department & Division"
+            },
+            {
+              "name": "department_division_other",
+              "alias": "Other - Department & Division"
+            },
+            {
+              "name": "due_date",
+              "alias": "Due Date"
+            },
+            {
+              "name": "EditDate",
+              "alias": "EditDate"
+            },
+            {
+              "name": "Editor",
+              "alias": "Editor"
+            },
+            {
+              "name": "EmailCC",
+              "alias": "Email CC"
+            },
+            {
+              "name": "enter_additional_information_or",
+              "alias": "Enter Additional Information or Special Request"
+            },
+            {
+              "name": "est_field_completion",
+              "alias": "Est Field Completion"
+            },
+            {
+              "name": "field_wrk_complete",
+              "alias": "Field Work Completed"
+            },
+            {
+              "name": "globalid",
+              "alias": "GlobalID"
+            },
+            {
+              "name": "objectid",
+              "alias": "ObjectID"
+            },
+            {
+              "name": "Priority",
+              "alias": "Priority"
+            },
+            {
+              "name": "project_or_planning_case_number",
+              "alias": "Project or Planning Case Number"
+            },
+            {
+              "name": "Project_Status",
+              "alias": "Project Status"
+            },
+            {
+              "name": "project_title",
+              "alias": "Project Title"
+            },
+            {
+              "name": "publicworks",
+              "alias": "Public Works"
+            },
+            {
+              "name": "Reference",
+              "alias": "Ref #"
+            },
+            {
+              "name": "request_type",
+              "alias": "Request Type"
+            },
+            {
+              "name": "request_type_other",
+              "alias": "Other - Request Type"
+            },
+            {
+              "name": "requested_deliverable",
+              "alias": "Requested Deliverable"
+            },
+            {
+              "name": "requestor_email",
+              "alias": "Requestor Email"
+            },
+            {
+              "name": "requestor_name",
+              "alias": "Requestor Name"
+            },
+            {
+              "name": "send_me_a_copy_of_my_responses",
+              "alias": "Send me a copy of my responses?"
+            },
+            {
+              "name": "StartDate",
+              "alias": "Start Date/Time"
+            },
+            {
+              "name": "survey_cad_number",
+              "alias": "Survey CAD No."
+            },
+            {
+              "name": "survey_folder",
+              "alias": "Survey Folder"
+            },
+            {
+              "name": "Technician_s_Comments",
+              "alias": "Technician's Comments"
+            },
+            {
+              "name": "work_category",
+              "alias": "Work Category"
+            }
+          ],
+          "after": [
+            {
+              "name": "add_fieldwork",
+              "alias": "Additional Field Work Req'd"
+            },
+            {
+              "name": "Assigned_Date",
+              "alias": "Assigned Date"
+            },
+            {
+              "name": "Assigned_Technician",
+              "alias": "Assigned Technician"
+            },
+            {
+              "name": "cad_folder",
+              "alias": "CAD Folder"
+            },
+            {
+              "name": "calc_due_date",
+              "alias": "calculated due date"
+            },
+            {
+              "name": "CalcDateDifference",
+              "alias": "CalcDateDifference"
+            },
+            {
+              "name": "cip",
+              "alias": "CIP Project?"
+            },
+            {
+              "name": "Completed_Date",
+              "alias": "Completed Date"
+            },
+            {
+              "name": "Completion_Email_Date",
+              "alias": "Completion Email Date"
+            },
+            {
+              "name": "Completion_Email_Sent",
+              "alias": "Completion Email Sent"
+            },
+            {
+              "name": "completion_email_status",
+              "alias": "Completion Email Status"
+            },
+            {
+              "name": "complexity",
+              "alias": "Complexity"
+            },
+            {
+              "name": "CreationDate",
+              "alias": "CreationDate"
+            },
+            {
+              "name": "Creator",
+              "alias": "Creator"
+            },
+            {
+              "name": "crew_leader",
+              "alias": "Crew Leader"
+            },
+            {
+              "name": "department_division",
+              "alias": "Department & Division"
+            },
+            {
+              "name": "department_division_other",
+              "alias": "Other - Department & Division"
+            },
+            {
+              "name": "due_date",
+              "alias": "Due Date"
+            },
+            {
+              "name": "EditDate",
+              "alias": "EditDate"
+            },
+            {
+              "name": "Editor",
+              "alias": "Editor"
+            },
+            {
+              "name": "EmailCC",
+              "alias": "Email CC"
+            },
+            {
+              "name": "enter_additional_information_or",
+              "alias": "Enter Additional Information or Special Request"
+            },
+            {
+              "name": "est_field_completion",
+              "alias": "Est Field Completion"
+            },
+            {
+              "name": "field_wrk_complete",
+              "alias": "Field Work Completed"
+            },
+            {
+              "name": "globalid",
+              "alias": "GlobalID"
+            },
+            {
+              "name": "objectid",
+              "alias": "ObjectID"
+            },
+            {
+              "name": "Priority",
+              "alias": "Priority"
+            },
+            {
+              "name": "project_or_planning_case_number",
+              "alias": "Project or Planning Case Number"
+            },
+            {
+              "name": "Project_Status",
+              "alias": "Project Status"
+            },
+            {
+              "name": "project_title",
+              "alias": "Project Title"
+            },
+            {
+              "name": "publicworks",
+              "alias": "Public Works"
+            },
+            {
+              "name": "Reference",
+              "alias": "Ref #"
+            },
+            {
+              "name": "request_type",
+              "alias": "Request Type"
+            },
+            {
+              "name": "request_type_other",
+              "alias": "Other - Request Type"
+            },
+            {
+              "name": "requested_deliverable",
+              "alias": "Requested Deliverable"
+            },
+            {
+              "name": "requestor_email",
+              "alias": "Requestor Email"
+            },
+            {
+              "name": "requestor_name",
+              "alias": "Requestor Name"
+            },
+            {
+              "name": "send_me_a_copy_of_my_responses",
+              "alias": "Send me a copy of my responses?"
+            },
+            {
+              "name": "StartDate",
+              "alias": "Start Date/Time"
+            },
+            {
+              "name": "survey_cad_number",
+              "alias": "Survey CAD No."
+            },
+            {
+              "name": "survey_folder",
+              "alias": "Survey Folder"
+            },
+            {
+              "name": "Technician_s_Comments",
+              "alias": "Technician's Comments"
+            },
+            {
+              "name": "work_category",
+              "alias": "Work Category"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "73997e9317bf36920ac0b7b134e7ba8a6b4c375d0460fed3ff5875f37dc98d2d",
+      "at": "2026-12-03T11:38:25.865Z",
+      "datasetId": "arcgis:87ae76f0d7094f2a9e02651c18945748:0",
+      "title": "PublicCIPData",
+      "oldCategory": null,
+      "newCategory": "Uncategorized",
+      "oldSource": null,
+      "newSource": "uncategorized",
+      "oldVersion": null,
+      "newVersion": "1.3",
+      "reason": "new_dataset",
+      "oldInputHash": null,
+      "newInputHash": "b5d6fcf4265bb34aeffb5057284bbb98bd6eb9a0db6bee41008d2bb49bdf8ca0",
+      "metadataChanges": [
+        {
+          "field": "title",
+          "before": null,
+          "after": "PublicCIPData"
+        },
+        {
+          "field": "description",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "tags",
+          "before": null,
+          "after": []
+        },
+        {
+          "field": "fields",
+          "before": null,
+          "after": [
+            {
+              "name": "CAPNEDID",
+              "alias": "Capital Needs ID"
+            },
+            {
+              "name": "CONSRTFINISHDATE",
+              "alias": "Construction Finish Date"
+            },
+            {
+              "name": "CONSRTSTARTDATE",
+              "alias": "Construction Start Date"
+            },
+            {
+              "name": "DESCRIPTION",
+              "alias": "Description"
+            },
+            {
+              "name": "DIGFINDATE",
+              "alias": "Design Finish Date"
+            },
+            {
+              "name": "DIGSTRDATE",
+              "alias": "Design Start Date"
+            },
+            {
+              "name": "EMAIL",
+              "alias": "eMail Address"
+            },
+            {
+              "name": "FLOODVULNZONE",
+              "alias": "Flood Vulnerability Zone"
+            },
+            {
+              "name": "FORMID",
+              "alias": "Form ID"
+            },
+            {
+              "name": "NAME",
+              "alias": "Project Name"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "PERFINISHDATE",
+              "alias": "Per Finish Date"
+            },
+            {
+              "name": "PERSTARTDTE",
+              "alias": "Per Start Date"
+            },
+            {
+              "name": "PRODEPRT",
+              "alias": "Project Department"
+            },
+            {
+              "name": "PROGRAM",
+              "alias": "Program"
+            },
+            {
+              "name": "PROJECTID",
+              "alias": "Project ID"
+            },
+            {
+              "name": "PROJECTSTAT",
+              "alias": "Project Status"
+            },
+            {
+              "name": "PROJMANG",
+              "alias": "Project Manager"
+            },
+            {
+              "name": "Shape__Area",
+              "alias": "Shape__Area"
+            },
+            {
+              "name": "Shape__Length",
+              "alias": "Shape__Length"
+            },
+            {
+              "name": "URL",
+              "alias": "Url"
+            },
+            {
+              "name": "WORKPHONE",
+              "alias": "Work Phone"
+            }
+          ]
+        },
+        {
+          "field": "source_category",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "parent",
+          "before": null,
+          "after": {
+            "description": "CIP Data polygons for use in the Public CIP Viewer for Public Works",
+            "summary": "CIP Data polygons for use in the Public CIP Viewer for Public Works",
+            "tags": []
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "8c8c4cf24f39d69e9c704605f6e9ee2be4a5b6e1c2570ffefd45ee36879dad38",
+      "at": "2026-12-03T11:38:25.865Z",
+      "datasetId": "arcgis:b8ee02f1db384f18a083e1adfa04edd7:2",
+      "title": "Transit-Ready Corridor Parcels",
+      "oldCategory": null,
+      "newCategory": "Uncategorized",
+      "oldSource": null,
+      "newSource": "uncategorized",
+      "oldVersion": null,
+      "newVersion": "1.3",
+      "reason": "new_dataset",
+      "oldInputHash": null,
+      "newInputHash": "4a2617534618db0563962957e7d248f73647330aa9e4f5f0c8a5841663d9a514",
+      "metadataChanges": [
+        {
+          "field": "title",
+          "before": null,
+          "after": "Transit-Ready Corridor Parcels"
+        },
+        {
+          "field": "description",
+          "before": null,
+          "after": "Updated October 2026"
+        },
+        {
+          "field": "tags",
+          "before": null,
+          "after": [
+            "FLU"
+          ]
+        },
+        {
+          "field": "fields",
+          "before": null,
+          "after": [
+            {
+              "name": "ACREAGE",
+              "alias": "ACREAGE"
+            },
+            {
+              "name": "AreaCalc",
+              "alias": "AreaCalc"
+            },
+            {
+              "name": "CHHA_area",
+              "alias": "CHHA_area"
+            },
+            {
+              "name": "CHHA_pc",
+              "alias": "CHHA_pc"
+            },
+            {
+              "name": "CouncDist",
+              "alias": "CouncDist"
+            },
+            {
+              "name": "ExclCorr",
+              "alias": "ExclCorr"
+            },
+            {
+              "name": "Feb26",
+              "alias": "Feb26"
+            },
+            {
+              "name": "FLU_DESC",
+              "alias": "FLU_DESC"
+            },
+            {
+              "name": "FLU_Excl",
+              "alias": "FLU_Excl"
+            },
+            {
+              "name": "FLUE",
+              "alias": "FLUE"
+            },
+            {
+              "name": "FOLIO",
+              "alias": "FOLIO"
+            },
+            {
+              "name": "InR10",
+              "alias": "InR10"
+            },
+            {
+              "name": "NoBonusAre",
+              "alias": "NoBonusAre"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "Oct26",
+              "alias": "Oct26"
+            },
+            {
+              "name": "ONSTREET",
+              "alias": "ONSTREET"
+            },
+            {
+              "name": "PIN",
+              "alias": "PIN"
+            },
+            {
+              "name": "PlanDist",
+              "alias": "PlanDist"
+            },
+            {
+              "name": "R20plus",
+              "alias": "R20plus"
+            },
+            {
+              "name": "Shape__Area",
+              "alias": "Shape__Area"
+            },
+            {
+              "name": "Shape__Length",
+              "alias": "Shape__Length"
+            },
+            {
+              "name": "Sxtnth_mi",
+              "alias": "Sxtnth_mi"
+            }
+          ]
+        },
+        {
+          "field": "source_category",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "parent",
+          "before": null,
+          "after": {
+            "description": "Residential Capacity Utilization Methodology Maximum Allowed Units are estimated by multiplying a parcel’s gross acreage by the maximum residential density indicated by its Future Land Use (FLU) category (e.g., R-10 = 10 units per acre, R-20 = 20 units per acre, and R-35 = 35 units per acre). Fractional results are rounded down to the nearest whole unit, with a minimum of one unit for parcels with a positive calculated capacity below one unit. Capacity Utilization (%) is calculated by dividing the actual number of residential units by the estimated maximum allowed units and multiplying by 100. Aggregated Bin Utilization (%) is calculated by dividing the sum of actual residential units by the sum of estimated maximum allowed units within each bin and multiplying by 100. These estimates are based on FLU density and parcel acreage. Actual development potential may differ due to zoning regulations, density bonuses, exceptions, and other applicable development standards.",
+            "summary": "Base capacity utilization of Future Land Use residential parcels. Data current as of August 2026.",
+            "tags": [
+              "FLU"
+            ]
+          }
+        }
+      ]
     }
   ]
 }

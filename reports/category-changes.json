@@ -1,10 +1,10 @@
 {
   "events": [
     {
-      "eventId": "2bfca6d69a9269def1989fa61ea00366bd37fabb9065764989adf23b53317b3d",
-      "at": "2026-12-02T06:57:51.715Z",
-      "datasetId": "arcgis:131481bec01c4098a8be8f453e2a68ea:12",
-      "title": "ACS_2022_5YR_BG_12_TBCMP",
+      "eventId": "366e39d6c66ded9deb2a9c61f1924c0a56c4c7518f26a8c4e9f7f4722592e7cf",
+      "at": "2026-12-03T11:38:25.865Z",
+      "datasetId": "arcgis:39a3eef4ff6b4fc2bda8b9a5c4eff4bb:0",
+      "title": "PublicCIPDataLine",
       "oldCategory": null,
       "newCategory": "Uncategorized",
       "oldSource": null,
@@ -13,12 +13,12 @@
       "newVersion": "1.3",
       "reason": "new_dataset",
       "oldInputHash": null,
-      "newInputHash": "42db7ca0324d0b24789c957b5732d9894e520d963142e34af84884875bb7677b",
+      "newInputHash": "a6cc1b8300e0f4f0ec1e567b865bd0d8d412a5b5274411e9e33d66a28a4b27bc",
       "metadataChanges": [
         {
           "field": "title",
           "before": null,
-          "after": "ACS_2022_5YR_BG_12_TBCMP"
+          "after": "PublicCIPDataLine"
         },
         {
           "field": "description",
@@ -29,7 +29,7 @@
           "field": "tags",
           "before": null,
           "after": [
-            ""
+            "CIP"
           ]
         },
         {
@@ -37,172 +37,88 @@
           "before": null,
           "after": [
             {
-              "name": "ALAND",
-              "alias": "ALAND"
+              "name": "CAPNEDID",
+              "alias": "Capital Needs ID"
             },
             {
-              "name": "AV_PCT",
-              "alias": "AV_PCT"
+              "name": "CONSRTFINISHDATE",
+              "alias": "Construction Finish Date"
             },
             {
-              "name": "AWATER",
-              "alias": "AWATER"
+              "name": "CONSRTSTARTDATE",
+              "alias": "Construction Start Date"
             },
             {
-              "name": "B01001_E001",
-              "alias": "B01001_E001"
+              "name": "DESCRIPTION",
+              "alias": "Description"
             },
             {
-              "name": "Basin_Name",
-              "alias": "Basin_Name"
+              "name": "DIGFINDATE",
+              "alias": "Design Finish Date"
             },
             {
-              "name": "BG_County_Rank",
-              "alias": "BG_County_Rank"
+              "name": "DIGSTRDATE",
+              "alias": "Design Start Date"
             },
             {
-              "name": "BG_WS_Rank",
-              "alias": "BG_WS_Rank"
+              "name": "EMAIL",
+              "alias": "eMail Address"
             },
             {
-              "name": "BG_WSTY_County_Rank",
-              "alias": "BG_WSTY_County_Rank"
+              "name": "FLOODVULNZONE",
+              "alias": "Flood Vulnerability Zone"
             },
             {
-              "name": "BLKGRPCE",
-              "alias": "BLKGRPCE"
+              "name": "FORMID",
+              "alias": "Form ID"
             },
             {
-              "name": "C_MEAN",
-              "alias": "C_MEAN"
-            },
-            {
-              "name": "CF_MEAN",
-              "alias": "CF_MEAN"
-            },
-            {
-              "name": "CF_PCT",
-              "alias": "CF_PCT"
-            },
-            {
-              "name": "COUNTYFP",
-              "alias": "COUNTYFP"
-            },
-            {
-              "name": "F_MEAN",
-              "alias": "F_MEAN"
-            },
-            {
-              "name": "FC_MEAN",
-              "alias": "FC_MEAN"
-            },
-            {
-              "name": "FI_MEAN",
-              "alias": "FI_MEAN"
-            },
-            {
-              "name": "FUNCSTAT",
-              "alias": "FUNCSTAT"
-            },
-            {
-              "name": "GEOID",
-              "alias": "GEOID"
-            },
-            {
-              "name": "GEOIDFQ",
-              "alias": "GEOIDFQ"
-            },
-            {
-              "name": "H_MEAN",
-              "alias": "H_MEAN"
-            },
-            {
-              "name": "HF_MEAN",
-              "alias": "HF_MEAN"
-            },
-            {
-              "name": "HF_PCT",
-              "alias": "HF_PCT"
-            },
-            {
-              "name": "INTPTLAT",
-              "alias": "INTPTLAT"
-            },
-            {
-              "name": "INTPTLON",
-              "alias": "INTPTLON"
-            },
-            {
-              "name": "Join_Count",
-              "alias": "Join_Count"
-            },
-            {
-              "name": "MTFCC",
-              "alias": "MTFCC"
-            },
-            {
-              "name": "NAMELSAD",
-              "alias": "NAMELSAD"
+              "name": "NAME",
+              "alias": "Project Name"
             },
             {
               "name": "OBJECTID",
               "alias": "OBJECTID"
             },
             {
-              "name": "OV_RNK_F",
-              "alias": "OV_RNK_F"
+              "name": "PERFINISHDATE",
+              "alias": "Per Finish Date"
             },
             {
-              "name": "Pop_Pix",
-              "alias": "Pop_Pix"
+              "name": "PERSTARTDTE",
+              "alias": "Per Start Date"
             },
             {
-              "name": "Pop_pSM",
-              "alias": "Pop_pSM"
+              "name": "PRODEPRT",
+              "alias": "Project Department"
             },
             {
-              "name": "PX_Count",
-              "alias": "COUNT"
+              "name": "PROGRAM",
+              "alias": "Program"
             },
             {
-              "name": "Shape__Area",
-              "alias": "Shape__Area"
+              "name": "PROJECTID",
+              "alias": "Project ID"
+            },
+            {
+              "name": "PROJECTSTAT",
+              "alias": "Project Status"
+            },
+            {
+              "name": "PROJMANG",
+              "alias": "Project Manager"
             },
             {
               "name": "Shape__Length",
               "alias": "Shape__Length"
             },
             {
-              "name": "STATEFP",
-              "alias": "STATEFP"
+              "name": "URL",
+              "alias": "Url"
             },
             {
-              "name": "TARGET_FID",
-              "alias": "TARGET_FID"
-            },
-            {
-              "name": "TRACTCE",
-              "alias": "TRACTCE"
-            },
-            {
-              "name": "Type_Water",
-              "alias": "Type_Water"
-            },
-            {
-              "name": "V_MEAN",
-              "alias": "V_MEAN"
-            },
-            {
-              "name": "VF_MEAN",
-              "alias": "VF_MEAN"
-            },
-            {
-              "name": "VF_PCT",
-              "alias": "VF_PCT"
-            },
-            {
-              "name": "WS_County",
-              "alias": "County"
+              "name": "WORKPHONE",
+              "alias": "Work Phone"
             }
           ]
         },
@@ -215,68 +131,76 @@
           "field": "parent",
           "before": null,
           "after": {
-            "description": "",
-            "summary": "",
+            "description": "CIP Data linework for use in the Public CIP Viewer for Public Works",
+            "summary": "CIP Data linework for use in the Public CIP Viewer for Public Works",
             "tags": [
-              ""
+              "CIP"
             ]
           }
         }
       ]
     },
     {
-      "eventId": "493f4c8d2fd8f7e25338648476120fcd1c45a0d054b89b9cede27a0457ab4cdd",
-      "at": "2026-12-02T06:57:51.715Z",
-      "datasetId": "arcgis:40ba1975d2804c7e912e88f5e4cf72b2:0",
-      "title": "Easement_Aquisition_Progress",
-      "oldCategory": null,
+      "eventId": "8c39ab48b7701c38530387c62c79a7cbf6513bdfe7649b4a7cb520a01239137d",
+      "at": "2026-12-03T11:38:25.865Z",
+      "datasetId": "arcgis:3e26b24e99b549828bbcd352fdd78aae:0",
+      "title": "survey",
+      "oldCategory": "Uncategorized",
       "newCategory": "Uncategorized",
-      "oldSource": null,
+      "oldSource": "uncategorized",
       "newSource": "uncategorized",
-      "oldVersion": null,
+      "oldVersion": "1.3",
       "newVersion": "1.3",
-      "reason": "new_dataset",
-      "oldInputHash": null,
-      "newInputHash": "a55cec209a3e55d826f4a6e30fcab7699e3755096fe75f3950fb5366fbdd5c95",
+      "reason": "metadata_changed",
+      "oldInputHash": "c344d88754d3919d265cc872087a88f75beb02d84acf0ea8dc587f55ac4b62f3",
+      "newInputHash": "05dced1a01f0dd3559c803e557c15b4c12b2bcc6333b917ded0c741ad9ba4e76",
       "metadataChanges": [
         {
-          "field": "title",
-          "before": null,
-          "after": "Easement_Aquisition_Progress"
-        },
-        {
-          "field": "description",
-          "before": null,
-          "after": "Easement_Aquisition_Progress"
-        },
-        {
-          "field": "tags",
-          "before": null,
-          "after": [
-            "Easements",
-            "Pinellas County",
-            "Right of Way"
-          ]
-        },
-        {
           "field": "fields",
-          "before": null,
-          "after": [
+          "before": [
             {
-              "name": "ACQUIREDATE",
-              "alias": "Acquire Date"
+              "name": "add_fieldwork",
+              "alias": "Additional Field Work Req'd"
             },
             {
-              "name": "Address1",
-              "alias": "Address 1"
+              "name": "Assigned_Date",
+              "alias": "Assigned Date"
             },
             {
-              "name": "BEACHEASE",
-              "alias": "Beach Nourishment"
+              "name": "Assigned_Technician",
+              "alias": "Assigned Technician"
             },
             {
-              "name": "Category",
-              "alias": "Category"
+              "name": "cad_folder",
+              "alias": "CAD Folder"
+            },
+            {
+              "name": "calc_due_date",
+              "alias": "calculated due date"
+            },
+            {
+              "name": "CalcDateDifference",
+              "alias": "CalcDateDifference"
+            },
+            {
+              "name": "cip",
+              "alias": "CIP Project?"
+            },
+            {
+              "name": "Completed_Date",
+              "alias": "Completed Date"
+            },
+            {
+              "name": "Completion_Email_Date",
+              "alias": "Completion Email Date"
+            },
+            {
+              "name": "Completion_Email_Sent",
+              "alias": "Completion Email Sent"
+            },
+            {
+              "name": "completion_email_status",
+              "alias": "Completion Email Status"
             },
             {
               "name": "CreationDate",
@@ -287,6 +211,22 @@
               "alias": "Creator"
             },
             {
+              "name": "crew_leader",
+              "alias": "Crew Leader"
+            },
+            {
+              "name": "department_division",
+              "alias": "Department & Division"
+            },
+            {
+              "name": "department_division_other",
+              "alias": "Other - Department & Division"
+            },
+            {
+              "name": "due_date",
+              "alias": "Due Date"
+            },
+            {
               "name": "EditDate",
               "alias": "EditDate"
             },
@@ -295,72 +235,280 @@
               "alias": "Editor"
             },
             {
-              "name": "Field2",
-              "alias": "Field2"
+              "name": "EmailCC",
+              "alias": "Email CC"
             },
             {
-              "name": "GlobalID",
+              "name": "enter_additional_information_or",
+              "alias": "Enter Additional Information or Special Request"
+            },
+            {
+              "name": "est_field_completion",
+              "alias": "Est Field Completion"
+            },
+            {
+              "name": "field_wrk_complete",
+              "alias": "Field Work Completed"
+            },
+            {
+              "name": "globalid",
               "alias": "GlobalID"
             },
             {
-              "name": "MUNICIPALITY",
-              "alias": "MUNICIPALITY"
+              "name": "objectid",
+              "alias": "ObjectID"
             },
             {
-              "name": "OBJECTID",
-              "alias": "OBJECTID"
+              "name": "Priority",
+              "alias": "Priority"
             },
             {
-              "name": "PID",
-              "alias": "PID"
+              "name": "project_or_planning_case_number",
+              "alias": "Project or Planning Case Number"
             },
             {
-              "name": "Shape__Area",
-              "alias": "Shape__Area"
+              "name": "Project_Status",
+              "alias": "Project Status"
             },
             {
-              "name": "Shape__Length",
-              "alias": "Shape__Length"
+              "name": "project_title",
+              "alias": "Project Title"
             },
             {
-              "name": "SiteAddress",
-              "alias": "SiteAddress"
+              "name": "publicworks",
+              "alias": "Public Works"
             },
             {
-              "name": "SRCREF",
-              "alias": "SRCREF"
+              "name": "Reference",
+              "alias": "Ref #"
             },
             {
-              "name": "USACE_Certification",
-              "alias": "USACE_Certification"
+              "name": "request_type",
+              "alias": "Request Type"
+            },
+            {
+              "name": "request_type_other",
+              "alias": "Other - Request Type"
+            },
+            {
+              "name": "requested_deliverable",
+              "alias": "Requested Deliverable"
+            },
+            {
+              "name": "requestor_email",
+              "alias": "Requestor Email"
+            },
+            {
+              "name": "requestor_name",
+              "alias": "Requestor Name"
+            },
+            {
+              "name": "send_me_a_copy_of_my_responses",
+              "alias": "Send me a copy of my responses?"
+            },
+            {
+              "name": "StartDate",
+              "alias": "Start Date/Time"
+            },
+            {
+              "name": "survey_cad_number",
+              "alias": "Survey CAD No."
+            },
+            {
+              "name": "survey_folder",
+              "alias": "Survey Folder"
+            },
+            {
+              "name": "Technician_s_Comments",
+              "alias": "Technician's Comments"
+            },
+            {
+              "name": "work_category",
+              "alias": "Work Category"
+            }
+          ],
+          "after": [
+            {
+              "name": "add_fieldwork",
+              "alias": "Additional Field Work Req'd"
+            },
+            {
+              "name": "Assigned_Date",
+              "alias": "Assigned Date"
+            },
+            {
+              "name": "Assigned_Technician",
+              "alias": "Assigned Technician"
+            },
+            {
+              "name": "cad_folder",
+              "alias": "CAD Folder"
+            },
+            {
+              "name": "calc_due_date",
+              "alias": "calculated due date"
+            },
+            {
+              "name": "CalcDateDifference",
+              "alias": "CalcDateDifference"
+            },
+            {
+              "name": "cip",
+              "alias": "CIP Project?"
+            },
+            {
+              "name": "Completed_Date",
+              "alias": "Completed Date"
+            },
+            {
+              "name": "Completion_Email_Date",
+              "alias": "Completion Email Date"
+            },
+            {
+              "name": "Completion_Email_Sent",
+              "alias": "Completion Email Sent"
+            },
+            {
+              "name": "completion_email_status",
+              "alias": "Completion Email Status"
+            },
+            {
+              "name": "complexity",
+              "alias": "Complexity"
+            },
+            {
+              "name": "CreationDate",
+              "alias": "CreationDate"
+            },
+            {
+              "name": "Creator",
+              "alias": "Creator"
+            },
+            {
+              "name": "crew_leader",
+              "alias": "Crew Leader"
+            },
+            {
+              "name": "department_division",
+              "alias": "Department & Division"
+            },
+            {
+              "name": "department_division_other",
+              "alias": "Other - Department & Division"
+            },
+            {
+              "name": "due_date",
+              "alias": "Due Date"
+            },
+            {
+              "name": "EditDate",
+              "alias": "EditDate"
+            },
+            {
+              "name": "Editor",
+              "alias": "Editor"
+            },
+            {
+              "name": "EmailCC",
+              "alias": "Email CC"
+            },
+            {
+              "name": "enter_additional_information_or",
+              "alias": "Enter Additional Information or Special Request"
+            },
+            {
+              "name": "est_field_completion",
+              "alias": "Est Field Completion"
+            },
+            {
+              "name": "field_wrk_complete",
+              "alias": "Field Work Completed"
+            },
+            {
+              "name": "globalid",
+              "alias": "GlobalID"
+            },
+            {
+              "name": "objectid",
+              "alias": "ObjectID"
+            },
+            {
+              "name": "Priority",
+              "alias": "Priority"
+            },
+            {
+              "name": "project_or_planning_case_number",
+              "alias": "Project or Planning Case Number"
+            },
+            {
+              "name": "Project_Status",
+              "alias": "Project Status"
+            },
+            {
+              "name": "project_title",
+              "alias": "Project Title"
+            },
+            {
+              "name": "publicworks",
+              "alias": "Public Works"
+            },
+            {
+              "name": "Reference",
+              "alias": "Ref #"
+            },
+            {
+              "name": "request_type",
+              "alias": "Request Type"
+            },
+            {
+              "name": "request_type_other",
+              "alias": "Other - Request Type"
+            },
+            {
+              "name": "requested_deliverable",
+              "alias": "Requested Deliverable"
+            },
+            {
+              "name": "requestor_email",
+              "alias": "Requestor Email"
+            },
+            {
+              "name": "requestor_name",
+              "alias": "Requestor Name"
+            },
+            {
+              "name": "send_me_a_copy_of_my_responses",
+              "alias": "Send me a copy of my responses?"
+            },
+            {
+              "name": "StartDate",
+              "alias": "Start Date/Time"
+            },
+            {
+              "name": "survey_cad_number",
+              "alias": "Survey CAD No."
+            },
+            {
+              "name": "survey_folder",
+              "alias": "Survey Folder"
+            },
+            {
+              "name": "Technician_s_Comments",
+              "alias": "Technician's Comments"
+            },
+            {
+              "name": "work_category",
+              "alias": "Work Category"
             }
           ]
-        },
-        {
-          "field": "source_category",
-          "before": null,
-          "after": null
-        },
-        {
-          "field": "parent",
-          "before": null,
-          "after": {
-            "description": "Public Works Right of Way and Easements in Pinellas County, Florida This map is not a survey. The information provided is compiled from the Pinellas County eGIS System and should be used only as a reference. Please use caution as the information provided may be outdated and obsolete. Additional information related to right-of-way and easements may be found in the Pinellas County Clerk of Circuit Court Official Records Department. For additional information, please contact the Data Steward. DATA STEWARD AND EDITOR: Pinellas County Public Works, Shirley Zeller (727) 464-8904 szeller@co.pinellas.fl.us Data Certification: BRONZE",
-            "summary": "Public Works Right of Way and Easements in Pinellas County, Florida",
-            "tags": [
-              "Easements",
-              "Pinellas County",
-              "Right of Way"
-            ]
-          }
         }
       ]
     },
     {
-      "eventId": "bbc4254386b644e323d3eb083ebdcb0b05888fded1720aedc35e8d26908cc019",
-      "at": "2026-12-02T06:57:51.715Z",
-      "datasetId": "arcgis:94d9e40396f14f32b6f413ae423f4b07:22",
-      "title": "CI_All_poly_5 (all final polygonal shapefiles merged)",
+      "eventId": "73997e9317bf36920ac0b7b134e7ba8a6b4c375d0460fed3ff5875f37dc98d2d",
+      "at": "2026-12-03T11:38:25.865Z",
+      "datasetId": "arcgis:87ae76f0d7094f2a9e02651c18945748:0",
+      "title": "PublicCIPData",
       "oldCategory": null,
       "newCategory": "Uncategorized",
       "oldSource": null,
@@ -369,12 +517,12 @@
       "newVersion": "1.3",
       "reason": "new_dataset",
       "oldInputHash": null,
-      "newInputHash": "05a3eb90308623147b9f01bbd1c70bf88595d744cfa7f5341d59b2a034f1223d",
+      "newInputHash": "b5d6fcf4265bb34aeffb5057284bbb98bd6eb9a0db6bee41008d2bb49bdf8ca0",
       "metadataChanges": [
         {
           "field": "title",
           "before": null,
-          "after": "CI_All_poly_5 (all final polygonal shapefiles merged)"
+          "after": "PublicCIPData"
         },
         {
           "field": "description",
@@ -384,41 +532,83 @@
         {
           "field": "tags",
           "before": null,
-          "after": [
-            ""
-          ]
+          "after": []
         },
         {
           "field": "fields",
           "before": null,
           "after": [
             {
-              "name": "Asset",
-              "alias": "Asset"
+              "name": "CAPNEDID",
+              "alias": "Capital Needs ID"
             },
             {
-              "name": "Asset_Group",
-              "alias": "Asset Group"
+              "name": "CONSRTFINISHDATE",
+              "alias": "Construction Finish Date"
             },
             {
-              "name": "Asset_Relevancy",
-              "alias": "Asset Relevancy"
+              "name": "CONSRTSTARTDATE",
+              "alias": "Construction Start Date"
             },
             {
-              "name": "Asset_Sub_Type",
-              "alias": "Asset Sub-Type"
+              "name": "DESCRIPTION",
+              "alias": "Description"
             },
             {
-              "name": "Asset_Type",
-              "alias": "Asset Type"
+              "name": "DIGFINDATE",
+              "alias": "Design Finish Date"
+            },
+            {
+              "name": "DIGSTRDATE",
+              "alias": "Design Start Date"
+            },
+            {
+              "name": "EMAIL",
+              "alias": "eMail Address"
+            },
+            {
+              "name": "FLOODVULNZONE",
+              "alias": "Flood Vulnerability Zone"
+            },
+            {
+              "name": "FORMID",
+              "alias": "Form ID"
+            },
+            {
+              "name": "NAME",
+              "alias": "Project Name"
             },
             {
               "name": "OBJECTID",
               "alias": "OBJECTID"
             },
             {
-              "name": "Rank_Final",
-              "alias": "Rank_Final"
+              "name": "PERFINISHDATE",
+              "alias": "Per Finish Date"
+            },
+            {
+              "name": "PERSTARTDTE",
+              "alias": "Per Start Date"
+            },
+            {
+              "name": "PRODEPRT",
+              "alias": "Project Department"
+            },
+            {
+              "name": "PROGRAM",
+              "alias": "Program"
+            },
+            {
+              "name": "PROJECTID",
+              "alias": "Project ID"
+            },
+            {
+              "name": "PROJECTSTAT",
+              "alias": "Project Status"
+            },
+            {
+              "name": "PROJMANG",
+              "alias": "Project Manager"
             },
             {
               "name": "Shape__Area",
@@ -427,6 +617,14 @@
             {
               "name": "Shape__Length",
               "alias": "Shape__Length"
+            },
+            {
+              "name": "URL",
+              "alias": "Url"
+            },
+            {
+              "name": "WORKPHONE",
+              "alias": "Work Phone"
             }
           ]
         },
@@ -439,58 +637,43 @@
           "field": "parent",
           "before": null,
           "after": {
-            "description": "",
-            "summary": "",
-            "tags": [
-              ""
-            ]
+            "description": "CIP Data polygons for use in the Public CIP Viewer for Public Works",
+            "summary": "CIP Data polygons for use in the Public CIP Viewer for Public Works",
+            "tags": []
           }
         }
       ]
     },
     {
-      "eventId": "17fd3e03a45836900c7bfc3f7d2fa51c8d386ece46da987ae564f5dfd4c80d09",
-      "at": "2026-12-02T06:57:51.715Z",
-      "datasetId": "arcgis:dc5eb63b45834778aca88c6419b863ff:18",
-      "title": "STATEWIDE_LANDUSE_TBCMP",
+      "eventId": "8c8c4cf24f39d69e9c704605f6e9ee2be4a5b6e1c2570ffefd45ee36879dad38",
+      "at": "2026-12-03T11:38:25.865Z",
+      "datasetId": "arcgis:b8ee02f1db384f18a083e1adfa04edd7:2",
+      "title": "Transit-Ready Corridor Parcels",
       "oldCategory": null,
-      "newCategory": "Environment",
+      "newCategory": "Uncategorized",
       "oldSource": null,
-      "newSource": "nlp",
+      "newSource": "uncategorized",
       "oldVersion": null,
       "newVersion": "1.3",
       "reason": "new_dataset",
       "oldInputHash": null,
-      "newInputHash": "749682a8efcfc1dc5032a47c8a32803dceb23e0380077451cd7de141fa6031cc",
+      "newInputHash": "4a2617534618db0563962957e7d248f73647330aa9e4f5f0c8a5841663d9a514",
       "metadataChanges": [
         {
           "field": "title",
           "before": null,
-          "after": "STATEWIDE_LANDUSE_TBCMP"
+          "after": "Transit-Ready Corridor Parcels"
         },
         {
           "field": "description",
           "before": null,
-          "after": "This dataset (2020-2023) is a compilation of the Land Use/Land Cover datasets created by the 5 Water Management Districts in Florida based on imagery -- Northwest Florida Water Management District (NWFWMD) 2022.Bay (1/4/2022 – 3/24/2022), Calhoun (1/7/2022 – 1/18/2022), Escambia (11/13/2021 – 1/15/2021), Franklin (1/7/2022 – 1/18/2022), Gadsden (1/7/2022 – 1/16/2022), Gulf (1/7/2022 – 1/14/2022), Holmes (1/8/2022 – 1/18/2022), Jackson (1/7/2022 – 1/14/2022), Jefferson (1/7/2022 – 2/16/2022), Leon (February 2022), Liberty (1/7/2022 – 1/16/2022), Okaloosa (10/31/2021 – 2/13/2022), Santa Rosa (10/26/2021-1/17/2022), Wakulla (1/7/2022 – 1/14/2022), Walton (1/7/2022-1/14/2022), Washington (1/13/2022 – 1/19/2022).Suwannee River Water Management District (SRWMD) 2022-2023.(Alachua (12/27/2022-12/28/2022, Baker (1/6/2023-1/15/2023), Bradford (11/9/2021-11/16/2021), Columbia (12/17/2021-1/29/2022), Gilchrist (12/17/2021-1/29/2022), Levy (12/17/2021-1/29/2022), Suwannee (12/17/2021-1/29/2022), Union (11/9/2021-11/9/2021).(Dixie 12/17/2021-01/29/2022), (Hamilton 12/17/2021-01/29/2022), (Jefferson 01/07/2022-02/16/2022), (Lafayette 12/17/2021-01/29/2022), (Madison 12/17/2021-01/29/2022), (Taylor 12/17/2021-01/29/2022).Southwest Florida Water Management District (SWFWMD) 2023. South Florida Water Management District (SFWMD) 2021-2023.St. John's River Water Management District (SJRWMD) 2020.Year Flight Season Counties:2020 (Dec. 2019 - Mar 2020) Alachua, Baker, Clay, Flagler, Lake, Marion, Osceola, Polk, Putnam.2021 (Dec. 2020 - Mar 2021) Brevard, Indian River, Nassau, Okeechobee, Orange, St. Johns, Seminole, Volusia. 2022 (Dec. 2021 - Mar 2022) Bradford, Union. Codes are derived from the Florida Land Use, Cover, and Forms Classification System (FLUCCS-DOT 1999) but may have been altered to accommodate region differences by each of the Water Management Districts."
+          "after": "Updated October 2026"
         },
         {
           "field": "tags",
           "before": null,
           "after": [
-            "2020",
-            "2021",
-            "2022",
-            "2023",
-            "DEAR",
-            "Florida",
-            "Florida Water Management District",
-            "Land Use",
-            "Land Use Land Cover",
-            "NWFWMD",
-            "SFWMD",
-            "SJRWMD",
-            "SRWMD",
-            "SWFWMD"
+            "FLU"
           ]
         },
         {
@@ -498,48 +681,80 @@
           "before": null,
           "after": [
             {
-              "name": "Exposure_Score",
-              "alias": "Exposure Score"
+              "name": "ACREAGE",
+              "alias": "ACREAGE"
             },
             {
-              "name": "LANDCOVER_CODE",
-              "alias": "LANDCOVER CODE"
+              "name": "AreaCalc",
+              "alias": "AreaCalc"
             },
             {
-              "name": "LANDCOVER_DESCRIPTION",
-              "alias": "LANDCOVER DESCRIPTION"
+              "name": "CHHA_area",
+              "alias": "CHHA_area"
             },
             {
-              "name": "LANDUSE_CODE",
-              "alias": "LANDUSE CODE"
+              "name": "CHHA_pc",
+              "alias": "CHHA_pc"
             },
             {
-              "name": "LANDUSE_DESCRIPTION",
-              "alias": "LANDUSE DESCRIPTION"
+              "name": "CouncDist",
+              "alias": "CouncDist"
             },
             {
-              "name": "LANDUSE_YEAR",
-              "alias": "LANDUSE YEAR"
+              "name": "ExclCorr",
+              "alias": "ExclCorr"
             },
             {
-              "name": "LEVEL1_LANDUSE_CODE",
-              "alias": "LEVEL1 LANDUSE CODE"
+              "name": "Feb26",
+              "alias": "Feb26"
             },
             {
-              "name": "LEVEL1_LANDUSE_DESCRIPTION",
-              "alias": "LEVEL1 LANDUSE DESCRIPTION"
+              "name": "FLU_DESC",
+              "alias": "FLU_DESC"
             },
             {
-              "name": "LEVEL2_LANDUSE_CODE",
-              "alias": "LEVEL2 LANDUSE CODE"
+              "name": "FLU_Excl",
+              "alias": "FLU_Excl"
             },
             {
-              "name": "LEVEL2_LANDUSE_DESCRIPTION",
-              "alias": "LEVEL2 LANDUSE DESCRIPTION"
+              "name": "FLUE",
+              "alias": "FLUE"
+            },
+            {
+              "name": "FOLIO",
+              "alias": "FOLIO"
+            },
+            {
+              "name": "InR10",
+              "alias": "InR10"
+            },
+            {
+              "name": "NoBonusAre",
+              "alias": "NoBonusAre"
             },
             {
               "name": "OBJECTID",
               "alias": "OBJECTID"
+            },
+            {
+              "name": "Oct26",
+              "alias": "Oct26"
+            },
+            {
+              "name": "ONSTREET",
+              "alias": "ONSTREET"
+            },
+            {
+              "name": "PIN",
+              "alias": "PIN"
+            },
+            {
+              "name": "PlanDist",
+              "alias": "PlanDist"
+            },
+            {
+              "name": "R20plus",
+              "alias": "R20plus"
             },
             {
               "name": "Shape__Area",
@@ -550,8 +765,8 @@
               "alias": "Shape__Length"
             },
             {
-              "name": "WATER_MANAGEMENT_DISTRICT",
-              "alias": "WATER MANAGEMENT DISTRICT"
+              "name": "Sxtnth_mi",
+              "alias": "Sxtnth_mi"
             }
           ]
         },
@@ -564,23 +779,10 @@
           "field": "parent",
           "before": null,
           "after": {
-            "description": "This dataset (2020-2023) is a compilation of the Land Use/Land Cover datasets created by the 5 Water Management Districts in Florida based on imagery -- Northwest Florida Water Management District (NWFWMD) 2022. Bay (1/4/2022 – 3/24/2022), Calhoun (1/7/2022 – 1/18/2022), Escambia (11/13/2021 – 1/15/2021), Franklin (1/7/2022 – 1/18/2022), Gadsden (1/7/2022 – 1/16/2022), Gulf (1/7/2022 – 1/14/2022), Holmes (1/8/2022 – 1/18/2022), Jackson (1/7/2022 – 1/14/2022), Jefferson (1/7/2022 – 2/16/2022), Leon (February 2022), Liberty (1/7/2022 – 1/16/2022), Okaloosa (10/31/2021 – 2/13/2022), Santa Rosa (10/26/2021-1/17/2022), Wakulla (1/7/2022 – 1/14/2022), Walton (1/7/2022-1/14/2022), Washington (1/13/2022 – 1/19/2022). Suwannee River Water Management District (SRWMD) 2022-2023. (Alachua (12/27/2022-12/28/2022, Baker (1/6/2023-1/15/2023), Bradford (11/9/2021-11/16/2021), Columbia (12/17/2021-1/29/2022), Gilchrist (12/17/2021-1/29/2022), Levy (12/17/2021-1/29/2022), Suwannee (12/17/2021-1/29/2022), Union (11/9/2021-11/9/2021). (Dixie 12/17/2021-01/29/2022), (Hamilton 12/17/2021-01/29/2022), (Jefferson 01/07/2022-02/16/2022), (Lafayette 12/17/2021-01/29/2022), (Madison 12/17/2021-01/29/2022), (Taylor 12/17/2021-01/29/2022). Southwest Florida Water Management District (SWFWMD) 2023. South Florida Water Management District (SFWMD) 2021-2023. St. John's River Water Management District (SJRWMD) 2020. Year Flight Season Counties: 2020 (Dec. 2019 - Mar 2020) Alachua, Baker, Clay, Flagler, Lake, Marion, Osceola, Polk, Putnam. 2021 (Dec. 2020 - Mar 2021) Brevard, Indian River, Nassau, Okeechobee, Orange, St. Johns, Seminole, Volusia. 2022 (Dec. 2021 - Mar 2022) Bradford, Union. Codes are derived from the Florida Land Use, Cover, and Forms Classification System (FLUCCS-DOT 1999) but may have been altered to accommodate region differences by each of the Water Management Districts.",
-            "summary": "To compile the 5 Florida Land Use datasets into one consistent geographically continuous state-wide layer for analysis and display purposes.",
+            "description": "Residential Capacity Utilization Methodology Maximum Allowed Units are estimated by multiplying a parcel’s gross acreage by the maximum residential density indicated by its Future Land Use (FLU) category (e.g., R-10 = 10 units per acre, R-20 = 20 units per acre, and R-35 = 35 units per acre). Fractional results are rounded down to the nearest whole unit, with a minimum of one unit for parcels with a positive calculated capacity below one unit. Capacity Utilization (%) is calculated by dividing the actual number of residential units by the estimated maximum allowed units and multiplying by 100. Aggregated Bin Utilization (%) is calculated by dividing the sum of actual residential units by the sum of estimated maximum allowed units within each bin and multiplying by 100. These estimates are based on FLU density and parcel acreage. Actual development potential may differ due to zoning regulations, density bonuses, exceptions, and other applicable development standards.",
+            "summary": "Base capacity utilization of Future Land Use residential parcels. Data current as of August 2026.",
             "tags": [
-              "2020",
-              "2021",
-              "2022",
-              "2023",
-              "DEAR",
-              "Florida",
-              "Florida Water Management District",
-              "Land Use",
-              "Land Use Land Cover",
-              "NWFWMD",
-              "SFWMD",
-              "SJRWMD",
-              "SRWMD",
-              "SWFWMD"
+              "FLU"
             ]
           }
         }
