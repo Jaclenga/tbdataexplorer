@@ -3439,27 +3439,5 @@
       ]
     }
   ],
-  "changes": [
-    {
-      "id": "arcgis:39a3eef4ff6b4fc2bda8b9a5c4eff4bb:0",
-      "title": "PublicCIPDataLine",
-      "previous": null,
-      "category": "Uncategorized",
-      "source": "uncategorized"
-    },
-    {
-      "id": "arcgis:87ae76f0d7094f2a9e02651c18945748:0",
-      "title": "PublicCIPData",
-      "previous": null,
-      "category": "Uncategorized",
-      "source": "uncategorized"
-    },
-    {
-      "id": "arcgis:b8ee02f1db384f18a083e1adfa04edd7:2",
-      "title": "Transit-Ready Corridor Parcels",
-      "previous": null,
-      "category": "Uncategorized",
-      "source": "uncategorized"
-    }
-  ]
+  "changes": []
 }

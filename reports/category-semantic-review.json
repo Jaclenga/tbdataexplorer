@@ -2027,7 +2027,7 @@
     {
       "id": "arcgis:39a3eef4ff6b4fc2bda8b9a5c4eff4bb:0",
       "title": "PublicCIPDataLine",
-      "cached": false,
+      "cached": true,
       "scores": [
         {
           "category": "Infrastructure",
@@ -2243,7 +2243,7 @@
     {
       "id": "arcgis:3e26b24e99b549828bbcd352fdd78aae:0",
       "title": "survey",
-      "cached": false,
+      "cached": true,
       "scores": [
         {
           "category": "Development",
@@ -6419,7 +6419,7 @@
     {
       "id": "arcgis:87ae76f0d7094f2a9e02651c18945748:0",
       "title": "PublicCIPData",
-      "cached": false,
+      "cached": true,
       "scores": [
         {
           "category": "Infrastructure",
@@ -9443,7 +9443,7 @@
     {
       "id": "arcgis:b8ee02f1db384f18a083e1adfa04edd7:2",
       "title": "Transit-Ready Corridor Parcels",
-      "cached": false,
+      "cached": true,
       "scores": [
         {
           "category": "Development",
