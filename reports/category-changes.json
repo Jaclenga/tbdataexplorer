@@ -1,3 +1,246 @@
 {
-  "events": []
+  "events": [
+    {
+      "eventId": "cc93d023efe925140cac93ef0104daaddc5530df561e7f3a73cdba32b22f4e32",
+      "at": "2026-12-05T18:01:00.297Z",
+      "datasetId": "arcgis:917f511ae4134be39cd3743b410124ed:3",
+      "title": "Traffic Calming",
+      "oldCategory": "Transportation",
+      "newCategory": "Transportation",
+      "oldSource": "nlp",
+      "newSource": "nlp",
+      "oldVersion": "1.3",
+      "newVersion": "1.3",
+      "reason": "metadata_changed",
+      "oldInputHash": "41e1576ab441c63dc1929a798b3bfb97cb5097abd66f5d1090ec57dc90c7ffc5",
+      "newInputHash": "3a027de56d907723e837162fcd1436fa1fdd2e6861663a332196ac88c6a58c10",
+      "metadataChanges": [
+        {
+          "field": "parent",
+          "before": {
+            "description": "Traffic Calming locations with in the city of Tampa.",
+            "summary": "Traffic Calming locations with in the city of Tampa.",
+            "tags": [
+              "Open Data",
+              "Tampa",
+              "Traffic Calming",
+              "Transportation"
+            ]
+          },
+          "after": {
+            "description": "Traffic Calming locations with in the City of Tampa.",
+            "summary": "Traffic Calming locations with in the City of Tampa.",
+            "tags": [
+              "Open Data",
+              "Tampa",
+              "Traffic Calming",
+              "Transportation"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "a39662e87c5c59851e5154c5762cf2d62c29346dd3580f0ab955debe5eee17a7",
+      "at": "2026-12-05T18:01:00.297Z",
+      "datasetId": "arcgis:e84a2a8dcc3341e7b7cc7338967cbe20:0",
+      "title": "parcel_valuation_table",
+      "oldCategory": null,
+      "newCategory": "Development",
+      "oldSource": null,
+      "newSource": "nlp",
+      "oldVersion": null,
+      "newVersion": "1.3",
+      "reason": "new_dataset",
+      "oldInputHash": null,
+      "newInputHash": "f583db574eddedb3c0790112aaa7080b8bb43eb977970e013b523022fd18a419",
+      "metadataChanges": [
+        {
+          "field": "title",
+          "before": null,
+          "after": "parcel_valuation_table"
+        },
+        {
+          "field": "description",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "tags",
+          "before": null,
+          "after": [
+            "EcoVal",
+            "Florida",
+            "Hillsborough County",
+            "conservation planning"
+          ]
+        },
+        {
+          "field": "fields",
+          "before": null,
+          "after": [
+            {
+              "name": "air_val",
+              "alias": "Usable Air Value, Annual"
+            },
+            {
+              "name": "ctx_coasta",
+              "alias": "Contextual Layers | Coastal Erosion"
+            },
+            {
+              "name": "ctx_elapp",
+              "alias": "Contextual Layers | ELAPP Approved Parcels"
+            },
+            {
+              "name": "ctx_elapp_",
+              "alias": "Contextual Layers | ELAPP Acquired Parcels"
+            },
+            {
+              "name": "ctx_existi",
+              "alias": "Contextual Layers | Existing Trails"
+            },
+            {
+              "name": "ctx_waterb",
+              "alias": "Contextual Layers | Waterbodies"
+            },
+            {
+              "name": "ctx_waters",
+              "alias": "Contextual Layers | Watershed Boundaries"
+            },
+            {
+              "name": "ctx_wetland_area",
+              "alias": "Contextual Layers | Wetland Area"
+            },
+            {
+              "name": "ctx_wetland_cover",
+              "alias": "Contextual Layers | Wetland Coverage"
+            },
+            {
+              "name": "ctx_wetland_types",
+              "alias": "Contextual Layers | Wetland Types"
+            },
+            {
+              "name": "ctx_wetlands_present",
+              "alias": "Contextual Layers | Wetlands Present"
+            },
+            {
+              "name": "eco_c",
+              "alias": "Total Annual Ecosystem Service Value"
+            },
+            {
+              "name": "eco_d",
+              "alias": "Total Annual Value if Developed"
+            },
+            {
+              "name": "eco_r",
+              "alias": "Total Annual Value if Restored"
+            },
+            {
+              "name": "flood_annual",
+              "alias": "Flood Retention Value, Annualized"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "ORIG_FID",
+              "alias": "ORIG_FID"
+            },
+            {
+              "name": "popup_acres",
+              "alias": "Identifying Features | Acreage (acres)"
+            },
+            {
+              "name": "popup_address",
+              "alias": "Identifying Features | Address"
+            },
+            {
+              "name": "popup_folio",
+              "alias": "Identifying Features | Folio"
+            },
+            {
+              "name": "popup_land_use_mix",
+              "alias": "Individual Ecosystem Services | Land Use Mix"
+            },
+            {
+              "name": "popup_owner",
+              "alias": "Identifying Features | Owner Name"
+            },
+            {
+              "name": "SUM_carbon_row_wt",
+              "alias": "Carbon Sequestration Value, Annual"
+            },
+            {
+              "name": "SUM_flood_row_wt",
+              "alias": "Flood Retention Per Storm Event"
+            },
+            {
+              "name": "SUM_water_row_wt",
+              "alias": "Usable Water Value, Annual"
+            }
+          ]
+        },
+        {
+          "field": "source_category",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "parent",
+          "before": null,
+          "after": {
+            "description": "Parcel Valuation Table published by the Hillsborough Eco Tools for map display and conservation-planning use.",
+            "summary": "Parcel Valuation Table prepared for the Hillsborough EcoVal project.",
+            "tags": [
+              "EcoVal",
+              "Florida",
+              "Hillsborough County",
+              "conservation planning"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "b1a6a494fbe04e31bff5747ab971fb078c39590496c3202571fcaaf68559dac4",
+      "at": "2026-12-05T18:01:00.297Z",
+      "datasetId": "arcgis:eb3d3359d9cd4df1a93400fc33f3f6a9:0",
+      "title": "Solid Waste Residential Service Area ",
+      "oldCategory": "Solid waste",
+      "newCategory": "Solid waste",
+      "oldSource": "nlp",
+      "newSource": "nlp",
+      "oldVersion": "1.3",
+      "newVersion": "1.3",
+      "reason": "metadata_changed",
+      "oldInputHash": "6e9d2960ca549cc068a46d8ef2e0b05635508b946e29e0f66c3e5d8a238f333a",
+      "newInputHash": "5645d09e57bc164d29784e585003d4b0b5fb6be63e7810b810cb89dfbf4bef0c",
+      "metadataChanges": [
+        {
+          "field": "parent",
+          "before": {
+            "description": "Solid Waste data of bike lanes with in the City of Tampa. Data is updated nightly.",
+            "summary": "Solid Waste data of bike lanes with in the City of Tampa.",
+            "tags": [
+              "Boundary",
+              "Open Data",
+              "Solid Waste",
+              "Tampa"
+            ]
+          },
+          "after": {
+            "description": "Solid Waste Residential Service Area for the City of Tampa. Data is updated nightly.",
+            "summary": "Solid Waste Residential Service Area for the City of Tampa.",
+            "tags": [
+              "Boundary",
+              "Open Data",
+              "Solid Waste",
+              "Tampa"
+            ]
+          }
+        }
+      ]
+    }
+  ]
 }
