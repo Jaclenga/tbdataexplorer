@@ -3439,13 +3439,5 @@
       ]
     }
   ],
-  "changes": [
-    {
-      "id": "arcgis:e84a2a8dcc3341e7b7cc7338967cbe20:0",
-      "title": "parcel_valuation_table",
-      "previous": null,
-      "category": "Development",
-      "source": "nlp"
-    }
-  ]
+  "changes": []
 }
