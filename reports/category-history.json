@@ -24321,6 +24321,230 @@
           }
         }
       ]
+    },
+    {
+      "eventId": "e5c8e9aef290326dde6da80b67eb709100c6b3f6b5d65b79b90eb99c7ddfee5d",
+      "at": "2026-12-07T22:53:58.512Z",
+      "datasetId": "arcgis:e84a2a8dcc3341e7b7cc7338967cbe20:0",
+      "title": "parcel_valuation_table",
+      "oldCategory": "Development",
+      "newCategory": "Development",
+      "oldSource": "nlp",
+      "newSource": "nlp",
+      "oldVersion": "1.3",
+      "newVersion": "1.3",
+      "reason": "metadata_changed",
+      "oldInputHash": "f583db574eddedb3c0790112aaa7080b8bb43eb977970e013b523022fd18a419",
+      "newInputHash": "79b12a80267428e69d3bcd08279ec901a617bd53fd249f72a097ea32edd36ba5",
+      "metadataChanges": [
+        {
+          "field": "fields",
+          "before": [
+            {
+              "name": "air_val",
+              "alias": "Usable Air Value, Annual"
+            },
+            {
+              "name": "ctx_coasta",
+              "alias": "Contextual Layers | Coastal Erosion"
+            },
+            {
+              "name": "ctx_elapp",
+              "alias": "Contextual Layers | ELAPP Approved Parcels"
+            },
+            {
+              "name": "ctx_elapp_",
+              "alias": "Contextual Layers | ELAPP Acquired Parcels"
+            },
+            {
+              "name": "ctx_existi",
+              "alias": "Contextual Layers | Existing Trails"
+            },
+            {
+              "name": "ctx_waterb",
+              "alias": "Contextual Layers | Waterbodies"
+            },
+            {
+              "name": "ctx_waters",
+              "alias": "Contextual Layers | Watershed Boundaries"
+            },
+            {
+              "name": "ctx_wetland_area",
+              "alias": "Contextual Layers | Wetland Area"
+            },
+            {
+              "name": "ctx_wetland_cover",
+              "alias": "Contextual Layers | Wetland Coverage"
+            },
+            {
+              "name": "ctx_wetland_types",
+              "alias": "Contextual Layers | Wetland Types"
+            },
+            {
+              "name": "ctx_wetlands_present",
+              "alias": "Contextual Layers | Wetlands Present"
+            },
+            {
+              "name": "eco_c",
+              "alias": "Total Annual Ecosystem Service Value"
+            },
+            {
+              "name": "eco_d",
+              "alias": "Total Annual Value if Developed"
+            },
+            {
+              "name": "eco_r",
+              "alias": "Total Annual Value if Restored"
+            },
+            {
+              "name": "flood_annual",
+              "alias": "Flood Retention Value, Annualized"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "ORIG_FID",
+              "alias": "ORIG_FID"
+            },
+            {
+              "name": "popup_acres",
+              "alias": "Identifying Features | Acreage (acres)"
+            },
+            {
+              "name": "popup_address",
+              "alias": "Identifying Features | Address"
+            },
+            {
+              "name": "popup_folio",
+              "alias": "Identifying Features | Folio"
+            },
+            {
+              "name": "popup_land_use_mix",
+              "alias": "Individual Ecosystem Services | Land Use Mix"
+            },
+            {
+              "name": "popup_owner",
+              "alias": "Identifying Features | Owner Name"
+            },
+            {
+              "name": "SUM_carbon_row_wt",
+              "alias": "Carbon Sequestration Value, Annual"
+            },
+            {
+              "name": "SUM_flood_row_wt",
+              "alias": "Flood Retention Per Storm Event"
+            },
+            {
+              "name": "SUM_water_row_wt",
+              "alias": "Usable Water Value, Annual"
+            }
+          ],
+          "after": [
+            {
+              "name": "air_val",
+              "alias": "Usable Air Value, Annual"
+            },
+            {
+              "name": "ctx_coasta",
+              "alias": "Contextual Layers | Coastal Erosion"
+            },
+            {
+              "name": "ctx_elapp",
+              "alias": "Contextual Layers | ELAPP Approved Parcels"
+            },
+            {
+              "name": "ctx_elapp_",
+              "alias": "Contextual Layers | ELAPP Acquired Parcels"
+            },
+            {
+              "name": "ctx_existi",
+              "alias": "Contextual Layers | Existing Trails"
+            },
+            {
+              "name": "ctx_waterb",
+              "alias": "Contextual Layers | Waterbodies"
+            },
+            {
+              "name": "ctx_waters",
+              "alias": "Contextual Layers | Watershed Boundaries"
+            },
+            {
+              "name": "ctx_wetland_area",
+              "alias": "Contextual Layers | Wetland Area"
+            },
+            {
+              "name": "ctx_wetland_cover",
+              "alias": "Contextual Layers | Wetland Coverage"
+            },
+            {
+              "name": "ctx_wetland_types",
+              "alias": "Contextual Layers | Wetland Types"
+            },
+            {
+              "name": "ctx_wetlands_present",
+              "alias": "Contextual Layers | Wetlands Present"
+            },
+            {
+              "name": "eco_c",
+              "alias": "Total Annual Ecosystem Service Value"
+            },
+            {
+              "name": "eco_d",
+              "alias": "Total Annual Value if Developed"
+            },
+            {
+              "name": "eco_r",
+              "alias": "Total Annual Value if Restored"
+            },
+            {
+              "name": "flood_annual",
+              "alias": "Flood Retention Value, Annualized"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "ORIG_FID",
+              "alias": "ORIG_FID"
+            },
+            {
+              "name": "popup_acres",
+              "alias": "Identifying Features | Acreage (acres)"
+            },
+            {
+              "name": "popup_address",
+              "alias": "Identifying Features | Address"
+            },
+            {
+              "name": "popup_folio",
+              "alias": "Identifying Features | Folio"
+            },
+            {
+              "name": "popup_land_use_mix",
+              "alias": "Individual Ecosystem Services | Land Use Mix"
+            },
+            {
+              "name": "popup_owner",
+              "alias": "Identifying Features | Owner Name"
+            },
+            {
+              "name": "SUM_carbon_row_wt",
+              "alias": "Carbon Sequestration Value, Annual"
+            },
+            {
+              "name": "SUM_flood_row_wt",
+              "alias": "Flood Retention Replacement Cost (one-time)"
+            },
+            {
+              "name": "SUM_water_row_wt",
+              "alias": "Usable Water Value, Annual"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
