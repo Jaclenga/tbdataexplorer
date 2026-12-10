@@ -5,8 +5,8 @@
   "minimumScore": 0.85,
   "minimumMargin": 0.2,
   "note": "Uncalibrated model scores; acceptance thresholds are heuristics, not accuracy guarantees.",
-  "attempted": 152,
-  "accepted": 2,
+  "attempted": 153,
+  "accepted": 3,
   "attempts": [
     {
       "id": "arcgis:04abc337671a4f7397437391ab089053:3",
@@ -10087,6 +10087,78 @@
         }
       ],
       "accepted": false
+    },
+    {
+      "id": "arcgis:ca59b5049f1a48649ba9877ca6f92758:0",
+      "title": "Polygons",
+      "cached": false,
+      "scores": [
+        {
+          "category": "Solid waste",
+          "score": 0.8779817006886615
+        },
+        {
+          "category": "Infrastructure",
+          "score": 0.3210443789491752
+        },
+        {
+          "category": "Health",
+          "score": 0.266768110839627
+        },
+        {
+          "category": "Environment",
+          "score": 0.2242192221993912
+        },
+        {
+          "category": "Utilities",
+          "score": 0.20689573861569668
+        },
+        {
+          "category": "Planning",
+          "score": 0.20160483629532525
+        },
+        {
+          "category": "Housing",
+          "score": 0.11043291481719428
+        },
+        {
+          "category": "Boundaries",
+          "score": 0.08603607699648584
+        },
+        {
+          "category": "Development",
+          "score": 0.05989024196241273
+        },
+        {
+          "category": "Transportation",
+          "score": 0.03679142416482712
+        },
+        {
+          "category": "Demographics",
+          "score": 0.03436541461209162
+        },
+        {
+          "category": "Government",
+          "score": 0.02216490093271917
+        },
+        {
+          "category": "Recreation",
+          "score": 0.017007236013665807
+        },
+        {
+          "category": "Public facilities",
+          "score": 0.009674796088120056
+        },
+        {
+          "category": "Public safety",
+          "score": 0.0036885413837325245
+        },
+        {
+          "category": "Hazards",
+          "score": 0.0007803295377445956
+        }
+      ],
+      "accepted": true
     },
     {
       "id": "arcgis:ca8265127ead48c49f5cd21402ad73b1:0",
