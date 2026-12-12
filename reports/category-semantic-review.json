@@ -10091,7 +10091,7 @@
     {
       "id": "arcgis:ca59b5049f1a48649ba9877ca6f92758:0",
       "title": "Polygons",
-      "cached": false,
+      "cached": true,
       "scores": [
         {
           "category": "Solid waste",

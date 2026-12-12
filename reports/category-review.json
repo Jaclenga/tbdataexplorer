@@ -3439,13 +3439,5 @@
       ]
     }
   ],
-  "changes": [
-    {
-      "id": "arcgis:ca59b5049f1a48649ba9877ca6f92758:0",
-      "title": "Polygons",
-      "previous": null,
-      "category": "Solid waste",
-      "source": "semantic"
-    }
-  ]
+  "changes": []
 }
