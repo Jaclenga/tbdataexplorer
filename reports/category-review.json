@@ -1,13 +1,13 @@
 {
   "version": "1.3",
-  "total": 561,
+  "total": 562,
   "sources": {
     "override": 2,
     "curated": 52,
     "publisher": 2,
     "nlp": 352,
     "semantic": 3,
-    "uncategorized": 150
+    "uncategorized": 151
   },
   "counts": {
     "Transportation": 61,
@@ -26,7 +26,7 @@
     "Health": 6,
     "Demographics": 8,
     "Government": 8,
-    "Uncategorized": 150
+    "Uncategorized": 151
   },
   "distributionWarnings": [],
   "review": [
@@ -3251,6 +3251,26 @@
       ]
     },
     {
+      "id": "arcgis:ddffbe720d664a2393840f20fc3703ad:0",
+      "title": "survey",
+      "reason": "insufficient",
+      "signals": [],
+      "candidates": [
+        {
+          "category": "Boundaries",
+          "score": 0
+        },
+        {
+          "category": "Demographics",
+          "score": 0
+        },
+        {
+          "category": "Development",
+          "score": 0
+        }
+      ]
+    },
+    {
       "id": "arcgis:edfa0e76c9b64c0980aa8052f99491d4:0",
       "title": "ApprovedLocations",
       "reason": "insufficient",
@@ -3441,18 +3461,11 @@
   ],
   "changes": [
     {
-      "id": "arcgis:b8ee02f1db384f18a083e1adfa04edd7:4",
-      "title": "Central Tampa Planning District Developable Land",
+      "id": "arcgis:ddffbe720d664a2393840f20fc3703ad:0",
+      "title": "survey",
       "previous": null,
-      "category": "Planning",
-      "source": "nlp"
-    },
-    {
-      "id": "arcgis:b8ee02f1db384f18a083e1adfa04edd7:5",
-      "title": "Central Tampa Planning District Redevelopable Land",
-      "previous": null,
-      "category": "Planning",
-      "source": "nlp"
+      "category": "Uncategorized",
+      "source": "uncategorized"
     }
   ]
 }

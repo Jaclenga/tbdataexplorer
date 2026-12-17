@@ -1,5 +1,5 @@
 {
-  "total": 150,
+  "total": 151,
   "note": "Evidence queue for review, not additional automatic assignments. Inspect layer purpose before adding contextual rules or overrides; shared parent text can describe other layers.",
   "records": [
     {
@@ -12279,7 +12279,7 @@
       "title": "Transit-Ready Corridor Parcels",
       "reason": "below-semantic-threshold",
       "description": "Updated October 2026",
-      "parentSummary": "Base capacity utilization of Future Land Use residential parcels. Data current as of August 2026.",
+      "parentSummary": "Layers used for the base capacity utilization analysis of Future Land Use residential parcels. Data current as of August 2026.",
       "layerUrl": "https://services.arcgis.com/apTfC6SUmnNfnxuF/arcgis/rest/services/Parcel_Capacity_Utilization/FeatureServer/2",
       "itemUrl": "https://hillsborough.maps.arcgis.com/sharing/rest/content/items/b8ee02f1db384f18a083e1adfa04edd7",
       "fields": [
@@ -12380,16 +12380,16 @@
       ],
       "semanticCandidates": [
         {
-          "category": "Development",
-          "score": 0.11561950010361408
-        },
-        {
           "category": "Planning",
-          "score": 0.11444993087045216
+          "score": 0.1364963372187741
         },
         {
-          "category": "Housing",
-          "score": 0.10045745353170339
+          "category": "Development",
+          "score": 0.12343349518161698
+        },
+        {
+          "category": "Health",
+          "score": 0.11112767631113968
         }
       ]
     },
@@ -13603,6 +13603,68 @@
         {
           "category": "Boundaries",
           "score": 0.025999479957791973
+        }
+      ]
+    },
+    {
+      "id": "arcgis:ddffbe720d664a2393840f20fc3703ad:0",
+      "title": "survey",
+      "reason": "missing-layer-description",
+      "description": null,
+      "parentSummary": "",
+      "layerUrl": "https://services3.arcgis.com/RgIBbQIF0Y6T3AX6/arcgis/rest/services/survey123_a9984d94b6d04818855e67ac61415067_results/FeatureServer/0",
+      "itemUrl": "https://www.arcgis.com/sharing/rest/content/items/ddffbe720d664a2393840f20fc3703ad",
+      "fields": [
+        {
+          "name": "objectid",
+          "alias": "ObjectID"
+        },
+        {
+          "name": "globalid",
+          "alias": "GlobalID"
+        },
+        {
+          "name": "CreationDate",
+          "alias": "CreationDate"
+        },
+        {
+          "name": "Creator",
+          "alias": "Creator"
+        },
+        {
+          "name": "EditDate",
+          "alias": "EditDate"
+        },
+        {
+          "name": "Editor",
+          "alias": "Editor"
+        },
+        {
+          "name": "i_will_be_attending_gis_day_202",
+          "alias": "I will be attending GIS Day 2025"
+        },
+        {
+          "name": "please_select_your_top_2_lunch",
+          "alias": "Please select your top 2 lunch options!"
+        },
+        {
+          "name": "let_us_know_about_any_dietary_r",
+          "alias": "Let us know about any dietary restrictions :)"
+        }
+      ],
+      "keywordSignals": [],
+      "semanticCandidates": [
+        {
+          "category": "Health",
+          "score": 0.4742694376356918
+        },
+        {
+          "category": "Development",
+          "score": 0.46718417041132876
+        },
+        {
+          "category": "Transportation",
+          "score": 0.35422319440201233
         }
       ]
     },

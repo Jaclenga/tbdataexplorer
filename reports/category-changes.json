@@ -1,10 +1,10 @@
 {
   "events": [
     {
-      "eventId": "cf3308d2c887f7e7a0819165a0580eea85a7e6baa306db6950c2dc2b4d5044e9",
-      "at": "2026-12-16T19:29:06.613Z",
+      "eventId": "12ece1b6e7ef77557e9cbbeab547b6f9f4da9412a5e51002cdfacda3ab178626",
+      "at": "2026-12-17T15:51:06.987Z",
       "datasetId": "arcgis:6a1c984c1ec24ef381203c29d05e252c:26",
-      "title": "In-Lieu CBD Parking Fees",
+      "title": "In-Lieu Parking Fees",
       "oldCategory": "Transportation",
       "newCategory": "Transportation",
       "oldSource": "nlp",
@@ -12,409 +12,43 @@
       "oldVersion": "1.3",
       "newVersion": "1.3",
       "reason": "metadata_changed",
-      "oldInputHash": "a253f149e3e9dce82dfdf0090b023fd826a5d153b58875801b210c257071a1aa",
-      "newInputHash": "3856103a268ecc6a17e04b678a500134dd1fec510fcafaaf6f7adb3fed8d036e",
+      "oldInputHash": "3856103a268ecc6a17e04b678a500134dd1fec510fcafaaf6f7adb3fed8d036e",
+      "newInputHash": "a253f149e3e9dce82dfdf0090b023fd826a5d153b58875801b210c257071a1aa",
       "metadataChanges": [
         {
           "field": "title",
-          "before": "In-Lieu Parking Fees",
-          "after": "In-Lieu CBD Parking Fees"
+          "before": "In-Lieu CBD Parking Fees",
+          "after": "In-Lieu Parking Fees"
         }
       ]
     },
     {
-      "eventId": "fef7edf6adc63516978ebc338f8ee2d5a774b4a4ba5f3c5338b5c97d1a8c3400",
-      "at": "2026-12-16T19:29:06.613Z",
-      "datasetId": "arcgis:b8ee02f1db384f18a083e1adfa04edd7:4",
-      "title": "Central Tampa Planning District Developable Land",
-      "oldCategory": null,
+      "eventId": "9cc92bf4a042e5a3fb59a1de8c5693f0417380f466e6104a88bceceef49d90b1",
+      "at": "2026-12-17T15:51:06.987Z",
+      "datasetId": "arcgis:b8ee02f1db384f18a083e1adfa04edd7:0",
+      "title": "Central Tampa Planning District (R-10, R-20, R-35 Parcels)",
+      "oldCategory": "Planning",
       "newCategory": "Planning",
-      "oldSource": null,
+      "oldSource": "nlp",
       "newSource": "nlp",
-      "oldVersion": null,
+      "oldVersion": "1.3",
       "newVersion": "1.3",
-      "reason": "new_dataset",
-      "oldInputHash": null,
-      "newInputHash": "c5d86623f6a2ee69a78455f73c0673cfa42e53da1f544ffd3f93a6c65fb4fe86",
+      "reason": "metadata_changed",
+      "oldInputHash": "7a2c9d67b4c2fdd5f986e87659cd165798c455394243fc80114ee77d6559a008",
+      "newInputHash": "6600ab1825383158ad8d4e5546e30d2a89ac15d6324495bfb09c555bd8c962f3",
       "metadataChanges": [
         {
-          "field": "title",
-          "before": null,
-          "after": "Central Tampa Planning District Developable Land"
-        },
-        {
-          "field": "description",
-          "before": null,
-          "after": "Polygon feature class containing the union of several different core GIS data (e.g., Parcels, Future LU, Existing LU, Developable Land, Urban Service Area, HC Planned Developments, and Wetlands). This feature class is the source of the Developable Land and Existing Land Use feature classes. It can be used for doing acreage analyses and maps for any combination of the above-mentioned data. Updated quarterly."
-        },
-        {
-          "field": "tags",
-          "before": null,
-          "after": [
-            "FLU"
-          ]
-        },
-        {
-          "field": "fields",
-          "before": null,
-          "after": [
-            {
-              "name": "ACREAGE",
-              "alias": "ACREAGE"
-            },
-            {
-              "name": "ACT",
-              "alias": "ACT"
-            },
-            {
-              "name": "ADDR_1",
-              "alias": "ADDR_1"
-            },
-            {
-              "name": "ADDR_2",
-              "alias": "ADDR_2"
-            },
-            {
-              "name": "ASD_VAL",
-              "alias": "ASD_VAL"
-            },
-            {
-              "name": "BASE",
-              "alias": "BASE"
-            },
-            {
-              "name": "BLDG",
-              "alias": "BLDG"
-            },
-            {
-              "name": "CITY",
-              "alias": "CITY"
-            },
-            {
-              "name": "COMMENTS",
-              "alias": "COMMENTS"
-            },
-            {
-              "name": "COUNTRY",
-              "alias": "COUNTRY"
-            },
-            {
-              "name": "DATESTAMP",
-              "alias": "DATESTAMP"
-            },
-            {
-              "name": "DBA",
-              "alias": "DBA"
-            },
-            {
-              "name": "DEVELOP",
-              "alias": "DEVELOP"
-            },
-            {
-              "name": "DOR_CODE",
-              "alias": "DOR_CODE"
-            },
-            {
-              "name": "DOR_DESC",
-              "alias": "DOR_DESC"
-            },
-            {
-              "name": "Edit_dt",
-              "alias": "Edit_dt"
-            },
-            {
-              "name": "EFF",
-              "alias": "EFF"
-            },
-            {
-              "name": "ELU2",
-              "alias": "ELU2"
-            },
-            {
-              "name": "ELUSHADE",
-              "alias": "ELUSHADE"
-            },
-            {
-              "name": "ENVSEN",
-              "alias": "ENVSEN"
-            },
-            {
-              "name": "EXF",
-              "alias": "EXF"
-            },
-            {
-              "name": "FLU_DESC",
-              "alias": "FLU_DESC"
-            },
-            {
-              "name": "FLUCCSCODE",
-              "alias": "FLUCCSCODE"
-            },
-            {
-              "name": "FLUCSDESC",
-              "alias": "FLUCSDESC"
-            },
-            {
-              "name": "FLUE",
-              "alias": "FLUE"
-            },
-            {
-              "name": "FOLIO",
-              "alias": "FOLIO"
-            },
-            {
-              "name": "FOLIOTXT",
-              "alias": "FOLIOTXT"
-            },
-            {
-              "name": "GEO40AC",
-              "alias": "GEO40AC"
-            },
-            {
-              "name": "HCZONEDESC",
-              "alias": "HCZONEDESC"
-            },
-            {
-              "name": "HCZONING",
-              "alias": "HCZONING"
-            },
-            {
-              "name": "HEAT_AR",
-              "alias": "HEAT_AR"
-            },
-            {
-              "name": "JURIS",
-              "alias": "JURIS"
-            },
-            {
-              "name": "JURISDICTION",
-              "alias": "JURISDICTION"
-            },
-            {
-              "name": "JUST",
-              "alias": "JUST"
-            },
-            {
-              "name": "LAND",
-              "alias": "LAND"
-            },
-            {
-              "name": "LEGAL1",
-              "alias": "LEGAL1"
-            },
-            {
-              "name": "LEGAL2",
-              "alias": "LEGAL2"
-            },
-            {
-              "name": "LEGAL3",
-              "alias": "LEGAL3"
-            },
-            {
-              "name": "LEGAL4",
-              "alias": "LEGAL4"
-            },
-            {
-              "name": "LEV1",
-              "alias": "LEV1"
-            },
-            {
-              "name": "LEV2",
-              "alias": "LEV2"
-            },
-            {
-              "name": "LEV3",
-              "alias": "LEV3"
-            },
-            {
-              "name": "LEV4",
-              "alias": "LEV4"
-            },
-            {
-              "name": "MUNI",
-              "alias": "MUNI"
-            },
-            {
-              "name": "NBHC",
-              "alias": "NBHC"
-            },
-            {
-              "name": "OBJECTID",
-              "alias": "OBJECTID"
-            },
-            {
-              "name": "OWNER",
-              "alias": "OWNER"
-            },
-            {
-              "name": "PAR_ACREAGE",
-              "alias": "PAR_ACREAGE"
-            },
-            {
-              "name": "PAR_SIZE",
-              "alias": "PAR_SIZE"
-            },
-            {
-              "name": "PCZONING",
-              "alias": "PCZONING"
-            },
-            {
-              "name": "PIN",
-              "alias": "PIN"
-            },
-            {
-              "name": "RZ",
-              "alias": "RZ"
-            },
-            {
-              "name": "S_AMT",
-              "alias": "S_AMT"
-            },
-            {
-              "name": "S_DATE",
-              "alias": "S_DATE"
-            },
-            {
-              "name": "S_DATE_TypeIsDate",
-              "alias": "S_DATE_TypeIsDate"
-            },
-            {
-              "name": "S_DATE_TypeIsText",
-              "alias": "S_DATE_TypeIsText"
-            },
-            {
-              "name": "SD1",
-              "alias": "SD1"
-            },
-            {
-              "name": "SD2",
-              "alias": "SD2"
-            },
-            {
-              "name": "Shape__Area",
-              "alias": "Shape__Area"
-            },
-            {
-              "name": "Shape__Length",
-              "alias": "Shape__Length"
-            },
-            {
-              "name": "SITE_ADDR",
-              "alias": "SITE_ADDR"
-            },
-            {
-              "name": "SITE_CITY",
-              "alias": "SITE_CITY"
-            },
-            {
-              "name": "SITE_ZIP",
-              "alias": "SITE_ZIP"
-            },
-            {
-              "name": "STATE",
-              "alias": "STATE"
-            },
-            {
-              "name": "STRAP",
-              "alias": "STRAP"
-            },
-            {
-              "name": "SUB",
-              "alias": "SUB"
-            },
-            {
-              "name": "SUP_FLU_CAT",
-              "alias": "SUP_FLU_CAT"
-            },
-            {
-              "name": "TAX_VAL",
-              "alias": "TAX_VAL"
-            },
-            {
-              "name": "TAXDIST",
-              "alias": "TAXDIST"
-            },
-            {
-              "name": "TAZONEDESC",
-              "alias": "TAZONEDESC"
-            },
-            {
-              "name": "TAZONING",
-              "alias": "TAZONING"
-            },
-            {
-              "name": "tBATHS",
-              "alias": "tBATHS"
-            },
-            {
-              "name": "tBEDS",
-              "alias": "tBEDS"
-            },
-            {
-              "name": "tBLDGS",
-              "alias": "tBLDGS"
-            },
-            {
-              "name": "TIF",
-              "alias": "TIF"
-            },
-            {
-              "name": "TPCDOR",
-              "alias": "TPCDOR"
-            },
-            {
-              "name": "tSTORIES",
-              "alias": "tSTORIES"
-            },
-            {
-              "name": "TTZONING",
-              "alias": "TTZONING"
-            },
-            {
-              "name": "tUNITS",
-              "alias": "tUNITS"
-            },
-            {
-              "name": "TYPE",
-              "alias": "TYPE"
-            },
-            {
-              "name": "UNIQ_VAL",
-              "alias": "UNIQ_VAL"
-            },
-            {
-              "name": "USADESIG",
-              "alias": "USADESIG"
-            },
-            {
-              "name": "VI",
-              "alias": "VI"
-            },
-            {
-              "name": "WET",
-              "alias": "WET"
-            },
-            {
-              "name": "WETLAND",
-              "alias": "WETLAND"
-            },
-            {
-              "name": "ZIP",
-              "alias": "ZIP"
-            }
-          ]
-        },
-        {
-          "field": "source_category",
-          "before": null,
-          "after": null
-        },
-        {
           "field": "parent",
-          "before": null,
-          "after": {
+          "before": {
             "description": "Residential Capacity Utilization Methodology Maximum Allowed Units are estimated by multiplying a parcel’s gross acreage by the maximum residential density indicated by its Future Land Use (FLU) category (e.g., R-10 = 10 units per acre, R-20 = 20 units per acre, and R-35 = 35 units per acre). Fractional results are rounded down to the nearest whole unit, with a minimum of one unit for parcels with a positive calculated capacity below one unit. Capacity Utilization (%) is calculated by dividing the actual number of residential units by the estimated maximum allowed units and multiplying by 100. Aggregated Bin Utilization (%) is calculated by dividing the sum of actual residential units by the sum of estimated maximum allowed units within each bin and multiplying by 100. These estimates are based on FLU density and parcel acreage. Actual development potential may differ due to zoning regulations, density bonuses, exceptions, and other applicable development standards.",
             "summary": "Base capacity utilization of Future Land Use residential parcels. Data current as of August 2026.",
+            "tags": [
+              "FLU"
+            ]
+          },
+          "after": {
+            "description": "Residential Capacity Utilization Methodology Maximum Allowed Units are estimated by multiplying a parcel’s gross acreage by the maximum residential density indicated by its Future Land Use (FLU) category (e.g., R-10 = 10 units per acre, R-20 = 20 units per acre, and R-35 = 35 units per acre). Fractional results are rounded down to the nearest whole unit, with a minimum of one unit for parcels with a positive calculated capacity below one unit. Capacity Utilization (%) is calculated by dividing the actual number of residential units by the estimated maximum allowed units and multiplying by 100. Aggregated Bin Utilization (%) is calculated by dividing the sum of actual residential units by the sum of estimated maximum allowed units within each bin and multiplying by 100. These estimates are based on FLU density and parcel acreage. Actual development potential may differ due to zoning regulations, density bonuses, exceptions, and other applicable development standards.",
+            "summary": "Layers used for the base capacity utilization analysis of Future Land Use residential parcels. Data current as of August 2026.",
             "tags": [
               "FLU"
             ]
@@ -423,24 +57,194 @@
       ]
     },
     {
-      "eventId": "e5f2a1ee0bdaa52e417d23b08476c98b00124ad2ab03b1395c1cbb856465059b",
-      "at": "2026-12-16T19:29:06.613Z",
+      "eventId": "efc3b5018715407c961d2e195d9e7bb3af9d06bc22c527e0875f575dbf4b574d",
+      "at": "2026-12-17T15:51:06.987Z",
+      "datasetId": "arcgis:b8ee02f1db384f18a083e1adfa04edd7:1",
+      "title": "Central Tampa Planning District (R-10, R-20, R-35 Centroids)",
+      "oldCategory": "Planning",
+      "newCategory": "Planning",
+      "oldSource": "nlp",
+      "newSource": "nlp",
+      "oldVersion": "1.3",
+      "newVersion": "1.3",
+      "reason": "metadata_changed",
+      "oldInputHash": "cb67a9e5060552d224f8bbf8df618385be4b4792c5e157dabaccdbbdb4d12e9a",
+      "newInputHash": "2be24c4b00a3bfb086d80638fee37e81816b0786ea5566da233a748d0d1d1ae8",
+      "metadataChanges": [
+        {
+          "field": "parent",
+          "before": {
+            "description": "Residential Capacity Utilization Methodology Maximum Allowed Units are estimated by multiplying a parcel’s gross acreage by the maximum residential density indicated by its Future Land Use (FLU) category (e.g., R-10 = 10 units per acre, R-20 = 20 units per acre, and R-35 = 35 units per acre). Fractional results are rounded down to the nearest whole unit, with a minimum of one unit for parcels with a positive calculated capacity below one unit. Capacity Utilization (%) is calculated by dividing the actual number of residential units by the estimated maximum allowed units and multiplying by 100. Aggregated Bin Utilization (%) is calculated by dividing the sum of actual residential units by the sum of estimated maximum allowed units within each bin and multiplying by 100. These estimates are based on FLU density and parcel acreage. Actual development potential may differ due to zoning regulations, density bonuses, exceptions, and other applicable development standards.",
+            "summary": "Base capacity utilization of Future Land Use residential parcels. Data current as of August 2026.",
+            "tags": [
+              "FLU"
+            ]
+          },
+          "after": {
+            "description": "Residential Capacity Utilization Methodology Maximum Allowed Units are estimated by multiplying a parcel’s gross acreage by the maximum residential density indicated by its Future Land Use (FLU) category (e.g., R-10 = 10 units per acre, R-20 = 20 units per acre, and R-35 = 35 units per acre). Fractional results are rounded down to the nearest whole unit, with a minimum of one unit for parcels with a positive calculated capacity below one unit. Capacity Utilization (%) is calculated by dividing the actual number of residential units by the estimated maximum allowed units and multiplying by 100. Aggregated Bin Utilization (%) is calculated by dividing the sum of actual residential units by the sum of estimated maximum allowed units within each bin and multiplying by 100. These estimates are based on FLU density and parcel acreage. Actual development potential may differ due to zoning regulations, density bonuses, exceptions, and other applicable development standards.",
+            "summary": "Layers used for the base capacity utilization analysis of Future Land Use residential parcels. Data current as of August 2026.",
+            "tags": [
+              "FLU"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "ac5f3b04a2314dc5b9d287a85e03aede297e8c9891567cf5c623a017f6edfdae",
+      "at": "2026-12-17T15:51:06.987Z",
+      "datasetId": "arcgis:b8ee02f1db384f18a083e1adfa04edd7:2",
+      "title": "Transit-Ready Corridor Parcels",
+      "oldCategory": "Uncategorized",
+      "newCategory": "Uncategorized",
+      "oldSource": "uncategorized",
+      "newSource": "uncategorized",
+      "oldVersion": "1.3",
+      "newVersion": "1.3",
+      "reason": "metadata_changed",
+      "oldInputHash": "4a2617534618db0563962957e7d248f73647330aa9e4f5f0c8a5841663d9a514",
+      "newInputHash": "86a1344595f9bc2229771fa512903c47076eac15c93cce5e9ce8509ede39f9a7",
+      "metadataChanges": [
+        {
+          "field": "parent",
+          "before": {
+            "description": "Residential Capacity Utilization Methodology Maximum Allowed Units are estimated by multiplying a parcel’s gross acreage by the maximum residential density indicated by its Future Land Use (FLU) category (e.g., R-10 = 10 units per acre, R-20 = 20 units per acre, and R-35 = 35 units per acre). Fractional results are rounded down to the nearest whole unit, with a minimum of one unit for parcels with a positive calculated capacity below one unit. Capacity Utilization (%) is calculated by dividing the actual number of residential units by the estimated maximum allowed units and multiplying by 100. Aggregated Bin Utilization (%) is calculated by dividing the sum of actual residential units by the sum of estimated maximum allowed units within each bin and multiplying by 100. These estimates are based on FLU density and parcel acreage. Actual development potential may differ due to zoning regulations, density bonuses, exceptions, and other applicable development standards.",
+            "summary": "Base capacity utilization of Future Land Use residential parcels. Data current as of August 2026.",
+            "tags": [
+              "FLU"
+            ]
+          },
+          "after": {
+            "description": "Residential Capacity Utilization Methodology Maximum Allowed Units are estimated by multiplying a parcel’s gross acreage by the maximum residential density indicated by its Future Land Use (FLU) category (e.g., R-10 = 10 units per acre, R-20 = 20 units per acre, and R-35 = 35 units per acre). Fractional results are rounded down to the nearest whole unit, with a minimum of one unit for parcels with a positive calculated capacity below one unit. Capacity Utilization (%) is calculated by dividing the actual number of residential units by the estimated maximum allowed units and multiplying by 100. Aggregated Bin Utilization (%) is calculated by dividing the sum of actual residential units by the sum of estimated maximum allowed units within each bin and multiplying by 100. These estimates are based on FLU density and parcel acreage. Actual development potential may differ due to zoning regulations, density bonuses, exceptions, and other applicable development standards.",
+            "summary": "Layers used for the base capacity utilization analysis of Future Land Use residential parcels. Data current as of August 2026.",
+            "tags": [
+              "FLU"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "6c118a6e4d277fab01ba53e7f6308df29027025d370e3295c85afa4bfb4c685c",
+      "at": "2026-12-17T15:51:06.987Z",
+      "datasetId": "arcgis:b8ee02f1db384f18a083e1adfa04edd7:3",
+      "title": "Tampa Parcels",
+      "oldCategory": "Development",
+      "newCategory": "Development",
+      "oldSource": "nlp",
+      "newSource": "nlp",
+      "oldVersion": "1.3",
+      "newVersion": "1.3",
+      "reason": "metadata_changed",
+      "oldInputHash": "61c37b3965009b3f5aa957e9da99c1c8b041e56f429238dd0e15e5f713094f21",
+      "newInputHash": "43f71513ab640d02b6889cee74a52f1140cd98081a5966eb6cc7ae4bc1d01b37",
+      "metadataChanges": [
+        {
+          "field": "parent",
+          "before": {
+            "description": "Residential Capacity Utilization Methodology Maximum Allowed Units are estimated by multiplying a parcel’s gross acreage by the maximum residential density indicated by its Future Land Use (FLU) category (e.g., R-10 = 10 units per acre, R-20 = 20 units per acre, and R-35 = 35 units per acre). Fractional results are rounded down to the nearest whole unit, with a minimum of one unit for parcels with a positive calculated capacity below one unit. Capacity Utilization (%) is calculated by dividing the actual number of residential units by the estimated maximum allowed units and multiplying by 100. Aggregated Bin Utilization (%) is calculated by dividing the sum of actual residential units by the sum of estimated maximum allowed units within each bin and multiplying by 100. These estimates are based on FLU density and parcel acreage. Actual development potential may differ due to zoning regulations, density bonuses, exceptions, and other applicable development standards.",
+            "summary": "Base capacity utilization of Future Land Use residential parcels. Data current as of August 2026.",
+            "tags": [
+              "FLU"
+            ]
+          },
+          "after": {
+            "description": "Residential Capacity Utilization Methodology Maximum Allowed Units are estimated by multiplying a parcel’s gross acreage by the maximum residential density indicated by its Future Land Use (FLU) category (e.g., R-10 = 10 units per acre, R-20 = 20 units per acre, and R-35 = 35 units per acre). Fractional results are rounded down to the nearest whole unit, with a minimum of one unit for parcels with a positive calculated capacity below one unit. Capacity Utilization (%) is calculated by dividing the actual number of residential units by the estimated maximum allowed units and multiplying by 100. Aggregated Bin Utilization (%) is calculated by dividing the sum of actual residential units by the sum of estimated maximum allowed units within each bin and multiplying by 100. These estimates are based on FLU density and parcel acreage. Actual development potential may differ due to zoning regulations, density bonuses, exceptions, and other applicable development standards.",
+            "summary": "Layers used for the base capacity utilization analysis of Future Land Use residential parcels. Data current as of August 2026.",
+            "tags": [
+              "FLU"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "84ccacdfab4cfc1b22332fe0c59f8847b2bb49f1a0c5ad65d828c2d9b8117099",
+      "at": "2026-12-17T15:51:06.987Z",
+      "datasetId": "arcgis:b8ee02f1db384f18a083e1adfa04edd7:4",
+      "title": "Central Tampa Planning District Developable Land",
+      "oldCategory": "Planning",
+      "newCategory": "Planning",
+      "oldSource": "nlp",
+      "newSource": "nlp",
+      "oldVersion": "1.3",
+      "newVersion": "1.3",
+      "reason": "metadata_changed",
+      "oldInputHash": "c5d86623f6a2ee69a78455f73c0673cfa42e53da1f544ffd3f93a6c65fb4fe86",
+      "newInputHash": "f084fdd04c103408819df4d1ac70d286e4eb3cb6b38f68d1b71b7ab6044e10d9",
+      "metadataChanges": [
+        {
+          "field": "parent",
+          "before": {
+            "description": "Residential Capacity Utilization Methodology Maximum Allowed Units are estimated by multiplying a parcel’s gross acreage by the maximum residential density indicated by its Future Land Use (FLU) category (e.g., R-10 = 10 units per acre, R-20 = 20 units per acre, and R-35 = 35 units per acre). Fractional results are rounded down to the nearest whole unit, with a minimum of one unit for parcels with a positive calculated capacity below one unit. Capacity Utilization (%) is calculated by dividing the actual number of residential units by the estimated maximum allowed units and multiplying by 100. Aggregated Bin Utilization (%) is calculated by dividing the sum of actual residential units by the sum of estimated maximum allowed units within each bin and multiplying by 100. These estimates are based on FLU density and parcel acreage. Actual development potential may differ due to zoning regulations, density bonuses, exceptions, and other applicable development standards.",
+            "summary": "Base capacity utilization of Future Land Use residential parcels. Data current as of August 2026.",
+            "tags": [
+              "FLU"
+            ]
+          },
+          "after": {
+            "description": "Residential Capacity Utilization Methodology Maximum Allowed Units are estimated by multiplying a parcel’s gross acreage by the maximum residential density indicated by its Future Land Use (FLU) category (e.g., R-10 = 10 units per acre, R-20 = 20 units per acre, and R-35 = 35 units per acre). Fractional results are rounded down to the nearest whole unit, with a minimum of one unit for parcels with a positive calculated capacity below one unit. Capacity Utilization (%) is calculated by dividing the actual number of residential units by the estimated maximum allowed units and multiplying by 100. Aggregated Bin Utilization (%) is calculated by dividing the sum of actual residential units by the sum of estimated maximum allowed units within each bin and multiplying by 100. These estimates are based on FLU density and parcel acreage. Actual development potential may differ due to zoning regulations, density bonuses, exceptions, and other applicable development standards.",
+            "summary": "Layers used for the base capacity utilization analysis of Future Land Use residential parcels. Data current as of August 2026.",
+            "tags": [
+              "FLU"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "56093256802b1745b967695514d70d75134cee0227f87320580f9693e6370558",
+      "at": "2026-12-17T15:51:06.987Z",
       "datasetId": "arcgis:b8ee02f1db384f18a083e1adfa04edd7:5",
       "title": "Central Tampa Planning District Redevelopable Land",
-      "oldCategory": null,
+      "oldCategory": "Planning",
       "newCategory": "Planning",
-      "oldSource": null,
+      "oldSource": "nlp",
       "newSource": "nlp",
+      "oldVersion": "1.3",
+      "newVersion": "1.3",
+      "reason": "metadata_changed",
+      "oldInputHash": "5dc345b1daee8e6545d024f2a0ee23269a6ea040875082cc3cc8e42bce6769b7",
+      "newInputHash": "481fd02c1bce85233c5803c6aecc32e148f2b0e0ee87c93ffa32da07f622115c",
+      "metadataChanges": [
+        {
+          "field": "parent",
+          "before": {
+            "description": "Residential Capacity Utilization Methodology Maximum Allowed Units are estimated by multiplying a parcel’s gross acreage by the maximum residential density indicated by its Future Land Use (FLU) category (e.g., R-10 = 10 units per acre, R-20 = 20 units per acre, and R-35 = 35 units per acre). Fractional results are rounded down to the nearest whole unit, with a minimum of one unit for parcels with a positive calculated capacity below one unit. Capacity Utilization (%) is calculated by dividing the actual number of residential units by the estimated maximum allowed units and multiplying by 100. Aggregated Bin Utilization (%) is calculated by dividing the sum of actual residential units by the sum of estimated maximum allowed units within each bin and multiplying by 100. These estimates are based on FLU density and parcel acreage. Actual development potential may differ due to zoning regulations, density bonuses, exceptions, and other applicable development standards.",
+            "summary": "Base capacity utilization of Future Land Use residential parcels. Data current as of August 2026.",
+            "tags": [
+              "FLU"
+            ]
+          },
+          "after": {
+            "description": "Residential Capacity Utilization Methodology Maximum Allowed Units are estimated by multiplying a parcel’s gross acreage by the maximum residential density indicated by its Future Land Use (FLU) category (e.g., R-10 = 10 units per acre, R-20 = 20 units per acre, and R-35 = 35 units per acre). Fractional results are rounded down to the nearest whole unit, with a minimum of one unit for parcels with a positive calculated capacity below one unit. Capacity Utilization (%) is calculated by dividing the actual number of residential units by the estimated maximum allowed units and multiplying by 100. Aggregated Bin Utilization (%) is calculated by dividing the sum of actual residential units by the sum of estimated maximum allowed units within each bin and multiplying by 100. These estimates are based on FLU density and parcel acreage. Actual development potential may differ due to zoning regulations, density bonuses, exceptions, and other applicable development standards.",
+            "summary": "Layers used for the base capacity utilization analysis of Future Land Use residential parcels. Data current as of August 2026.",
+            "tags": [
+              "FLU"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "5e3cec1f5d1edbf536a4bc5565e82747cd69a13e0f85562e92fe1c67b2bd3276",
+      "at": "2026-12-17T15:51:06.987Z",
+      "datasetId": "arcgis:ddffbe720d664a2393840f20fc3703ad:0",
+      "title": "survey",
+      "oldCategory": null,
+      "newCategory": "Uncategorized",
+      "oldSource": null,
+      "newSource": "uncategorized",
       "oldVersion": null,
       "newVersion": "1.3",
       "reason": "new_dataset",
       "oldInputHash": null,
-      "newInputHash": "5dc345b1daee8e6545d024f2a0ee23269a6ea040875082cc3cc8e42bce6769b7",
+      "newInputHash": "a17cd34d97779fae3e20c42ebcb24a127ad11900d1e40b61c5f5395217c2d169",
       "metadataChanges": [
         {
           "field": "title",
           "before": null,
-          "after": "Central Tampa Planning District Redevelopable Land"
+          "after": "survey"
         },
         {
           "field": "description",
@@ -451,7 +255,7 @@
           "field": "tags",
           "before": null,
           "after": [
-            "FLU"
+            "Survey123"
           ]
         },
         {
@@ -459,1296 +263,40 @@
           "before": null,
           "after": [
             {
-              "name": "AC_ID",
-              "alias": "AC_ID"
+              "name": "CreationDate",
+              "alias": "CreationDate"
             },
             {
-              "name": "AC_Label",
-              "alias": "AC_Label"
+              "name": "Creator",
+              "alias": "Creator"
             },
             {
-              "name": "ACRE_MIN",
-              "alias": "ACRE_MIN"
+              "name": "EditDate",
+              "alias": "EditDate"
             },
             {
-              "name": "ACT",
-              "alias": "ACT"
+              "name": "Editor",
+              "alias": "Editor"
             },
             {
-              "name": "ADDR_1",
-              "alias": "ADDR_1"
+              "name": "globalid",
+              "alias": "GlobalID"
             },
             {
-              "name": "ADDR_2",
-              "alias": "ADDR_2"
+              "name": "i_will_be_attending_gis_day_202",
+              "alias": "I will be attending GIS Day 2025"
             },
             {
-              "name": "AG_EMPLOY_2025",
-              "alias": "AG_EMPLOY_2025"
+              "name": "let_us_know_about_any_dietary_r",
+              "alias": "Let us know about any dietary restrictions :)"
             },
             {
-              "name": "ASD_VAL",
-              "alias": "ASD_VAL"
+              "name": "objectid",
+              "alias": "ObjectID"
             },
             {
-              "name": "BASE",
-              "alias": "BASE"
-            },
-            {
-              "name": "BEBR_POP_2025",
-              "alias": "BEBR_POP_2025"
-            },
-            {
-              "name": "BLDG",
-              "alias": "BLDG"
-            },
-            {
-              "name": "BLDG_TO_LAND_VALUE",
-              "alias": "BLDG_TO_LAND_VALUE"
-            },
-            {
-              "name": "BLKGRPCE10_GEOID10",
-              "alias": "BLKGRPCE10_GEOID10"
-            },
-            {
-              "name": "BLKGRPCE10_NAME",
-              "alias": "BLKGRPCE10_NAME"
-            },
-            {
-              "name": "BLKGRPCE20_GEOID20",
-              "alias": "BLKGRPCE20_GEOID20"
-            },
-            {
-              "name": "BLKGRPCE20_NAME",
-              "alias": "BLKGRPCE20_NAME"
-            },
-            {
-              "name": "BLOCKCE10",
-              "alias": "BLOCKCE10"
-            },
-            {
-              "name": "BLOCKCE20",
-              "alias": "BLOCKCE20"
-            },
-            {
-              "name": "BO_AG_EMPLOY",
-              "alias": "BO_AG_EMPLOY"
-            },
-            {
-              "name": "BO_COMMERCIAL_EMPLOY",
-              "alias": "BO_COMMERCIAL_EMPLOY"
-            },
-            {
-              "name": "BO_ED_EMPLOY",
-              "alias": "BO_ED_EMPLOY"
-            },
-            {
-              "name": "BO_EMPLOY",
-              "alias": "BO_EMPLOY"
-            },
-            {
-              "name": "BO_GQ_POP",
-              "alias": "BO_GQ_POP"
-            },
-            {
-              "name": "BO_H_COMM_EMPLOY",
-              "alias": "BO_H_COMM_EMPLOY"
-            },
-            {
-              "name": "BO_H_IND_EMPLOY",
-              "alias": "BO_H_IND_EMPLOY"
-            },
-            {
-              "name": "BO_HEAT_AR",
-              "alias": "BO_HEAT_AR"
-            },
-            {
-              "name": "BO_HH_POP",
-              "alias": "BO_HH_POP"
-            },
-            {
-              "name": "BO_INDUSTRIAL_EMPLOY",
-              "alias": "BO_INDUSTRIAL_EMPLOY"
-            },
-            {
-              "name": "BO_L_COMM_EMPLOY",
-              "alias": "BO_L_COMM_EMPLOY"
-            },
-            {
-              "name": "BO_L_IND_EMPLOY",
-              "alias": "BO_L_IND_EMPLOY"
-            },
-            {
-              "name": "BO_MILITARY_EMPLOY",
-              "alias": "BO_MILITARY_EMPLOY"
-            },
-            {
-              "name": "BO_MINING_EMPLOY",
-              "alias": "BO_MINING_EMPLOY"
-            },
-            {
-              "name": "BO_OCCUPIED_tUNITS",
-              "alias": "BO_OCCUPIED_tUNITS"
-            },
-            {
-              "name": "BO_POP",
-              "alias": "BO_POP"
-            },
-            {
-              "name": "BO_POP_HIGHER_ED_ENROLL",
-              "alias": "BO_POP_HIGHER_ED_ENROLL"
-            },
-            {
-              "name": "BO_POP_K12_ENROLL",
-              "alias": "BO_POP_K12_ENROLL"
-            },
-            {
-              "name": "BO_PUB_EMPLOY",
-              "alias": "BO_PUB_EMPLOY"
-            },
-            {
-              "name": "BO_RETIRED_HH_0_VEHICLE",
-              "alias": "BO_RETIRED_HH_0_VEHICLE"
-            },
-            {
-              "name": "BO_RETIRED_HH_1_VEHICLE",
-              "alias": "BO_RETIRED_HH_1_VEHICLE"
-            },
-            {
-              "name": "BO_RETIRED_HH_2_VEHICLES",
-              "alias": "BO_RETIRED_HH_2_VEHICLES"
-            },
-            {
-              "name": "BO_RETIRED_HH_3_VEHICLES",
-              "alias": "BO_RETIRED_HH_3_VEHICLES"
-            },
-            {
-              "name": "BO_SERVICE_EMPLOY",
-              "alias": "BO_SERVICE_EMPLOY"
-            },
-            {
-              "name": "BO_TOURIST_POP",
-              "alias": "BO_TOURIST_POP"
-            },
-            {
-              "name": "BO_TOURIST_ROOMS",
-              "alias": "BO_TOURIST_ROOMS"
-            },
-            {
-              "name": "BO_tUNITS",
-              "alias": "BO_tUNITS"
-            },
-            {
-              "name": "BO_UTIL_EMPLOY",
-              "alias": "BO_UTIL_EMPLOY"
-            },
-            {
-              "name": "BO_VACANT_tUNITS",
-              "alias": "BO_VACANT_tUNITS"
-            },
-            {
-              "name": "BO_WORKING_HH_CHILDREN_0_VEHICLE",
-              "alias": "BO_WORKING_HH_CHILDREN_0_VEHICLE"
-            },
-            {
-              "name": "BO_WORKING_HH_CHILDREN_1_VEHICLE",
-              "alias": "BO_WORKING_HH_CHILDREN_1_VEHICLE"
-            },
-            {
-              "name": "BO_WORKING_HH_CHILDREN_2_VEHICLES",
-              "alias": "BO_WORKING_HH_CHILDREN_2_VEHICLES"
-            },
-            {
-              "name": "BO_WORKING_HH_CHILDREN_3_VEHICLES",
-              "alias": "BO_WORKING_HH_CHILDREN_3_VEHICLES"
-            },
-            {
-              "name": "BO_WORKING_HH_NO_CHILDREN_0_VEHICLE",
-              "alias": "BO_WORKING_HH_NO_CHILDREN_0_VEHICLE"
-            },
-            {
-              "name": "BO_WORKING_HH_NO_CHILDREN_1_VEHICLE",
-              "alias": "BO_WORKING_HH_NO_CHILDREN_1_VEHICLE"
-            },
-            {
-              "name": "BO_WORKING_HH_NO_CHILDREN_2_VEHICLES",
-              "alias": "BO_WORKING_HH_NO_CHILDREN_2_VEHICLES"
-            },
-            {
-              "name": "BO_WORKING_HH_NO_CHILDREN_3_VEHICLES",
-              "alias": "BO_WORKING_HH_NO_CHILDREN_3_VEHICLES"
-            },
-            {
-              "name": "BOCC_NAME",
-              "alias": "BOCC_NAME"
-            },
-            {
-              "name": "BUS_F25_FAR",
-              "alias": "BUS_F25_FAR"
-            },
-            {
-              "name": "BUS_F75_FAR",
-              "alias": "BUS_F75_FAR"
-            },
-            {
-              "name": "BUS_MAX_FAR",
-              "alias": "BUS_MAX_FAR"
-            },
-            {
-              "name": "BUS_MEAN_FAR",
-              "alias": "BUS_MEAN_FAR"
-            },
-            {
-              "name": "BUS_MEDIAN_FAR",
-              "alias": "BUS_MEDIAN_FAR"
-            },
-            {
-              "name": "BUS_MIN_FAR",
-              "alias": "BUS_MIN_FAR"
-            },
-            {
-              "name": "BUS_STD_FAR",
-              "alias": "BUS_STD_FAR"
-            },
-            {
-              "name": "CITY",
-              "alias": "CITY"
-            },
-            {
-              "name": "COMMERCIAL_EMPLOY_2025",
-              "alias": "COMMERCIAL_EMPLOY_2025"
-            },
-            {
-              "name": "COUNTRY",
-              "alias": "COUNTRY"
-            },
-            {
-              "name": "COUNTYFP10",
-              "alias": "COUNTYFP10"
-            },
-            {
-              "name": "COUNTYFP20",
-              "alias": "COUNTYFP20"
-            },
-            {
-              "name": "DBA",
-              "alias": "DBA"
-            },
-            {
-              "name": "DBPR_LICNUM",
-              "alias": "DBPR_LICNUM"
-            },
-            {
-              "name": "DEVELOP",
-              "alias": "DEVELOP"
-            },
-            {
-              "name": "DEVELOPMENT_TYPE",
-              "alias": "DEVELOPMENT_TYPE"
-            },
-            {
-              "name": "DOR_CODE",
-              "alias": "DOR_CODE"
-            },
-            {
-              "name": "DOR_DESC",
-              "alias": "DOR_DESC"
-            },
-            {
-              "name": "DU_ACRE",
-              "alias": "DU_ACRE"
-            },
-            {
-              "name": "DU_ACRE_GT_tUNITS_ACRE",
-              "alias": "DU_ACRE_GT_tUNITS_ACRE"
-            },
-            {
-              "name": "ED_EMPLOY_2025",
-              "alias": "ED_EMPLOY_2025"
-            },
-            {
-              "name": "EFF",
-              "alias": "EFF"
-            },
-            {
-              "name": "ELU2",
-              "alias": "ELU2"
-            },
-            {
-              "name": "ELU2_DESC",
-              "alias": "ELU2_DESC"
-            },
-            {
-              "name": "EMPLOY_2025",
-              "alias": "EMPLOY_2025"
-            },
-            {
-              "name": "EXF",
-              "alias": "EXF"
-            },
-            {
-              "name": "F25_BO_HEAT_AR",
-              "alias": "F25_BO_HEAT_AR"
-            },
-            {
-              "name": "F25_BO_HH_POP",
-              "alias": "F25_BO_HH_POP"
-            },
-            {
-              "name": "F25_BO_tUNITS",
-              "alias": "F25_BO_tUNITS"
-            },
-            {
-              "name": "F25_tUNITS_ACRE",
-              "alias": "F25_tUNITS_ACRE"
-            },
-            {
-              "name": "F75_BO_HEAT_AR",
-              "alias": "F75_BO_HEAT_AR"
-            },
-            {
-              "name": "F75_BO_HH_POP",
-              "alias": "F75_BO_HH_POP"
-            },
-            {
-              "name": "F75_BO_tUNITS",
-              "alias": "F75_BO_tUNITS"
-            },
-            {
-              "name": "F75_tUNITS_ACRE",
-              "alias": "F75_tUNITS_ACRE"
-            },
-            {
-              "name": "Factor_2050_MINUS_ACT",
-              "alias": "Factor_2050_MINUS_ACT"
-            },
-            {
-              "name": "Factor_Arterials_DIST",
-              "alias": "Factor_Arterials_DIST"
-            },
-            {
-              "name": "Factor_Arterials_FID",
-              "alias": "Factor_Arterials_FID"
-            },
-            {
-              "name": "Factor_BEBR_POP_2025_ACRE",
-              "alias": "Factor_BEBR_POP_2025_ACRE"
-            },
-            {
-              "name": "Factor_BikeLanes_Density",
-              "alias": "Factor_BikeLanes_Density"
-            },
-            {
-              "name": "Factor_Bus_Centers_DIST",
-              "alias": "Factor_Bus_Centers_DIST"
-            },
-            {
-              "name": "Factor_Bus_Centers_FID",
-              "alias": "Factor_Bus_Centers_FID"
-            },
-            {
-              "name": "Factor_CHHAs_DIST",
-              "alias": "Factor_CHHAs_DIST"
-            },
-            {
-              "name": "Factor_CHHAs_FID",
-              "alias": "Factor_CHHAs_FID"
-            },
-            {
-              "name": "Factor_EMPLOY_2025_ACRE",
-              "alias": "Factor_EMPLOY_2025_ACRE"
-            },
-            {
-              "name": "Factor_Flood_100yr_DIST",
-              "alias": "Factor_Flood_100yr_DIST"
-            },
-            {
-              "name": "Factor_Flood_100yr_FID",
-              "alias": "Factor_Flood_100yr_FID"
-            },
-            {
-              "name": "Factor_HART_ParkRide_DIST",
-              "alias": "Factor_HART_ParkRide_DIST"
-            },
-            {
-              "name": "Factor_HART_ParkRide_FID",
-              "alias": "Factor_HART_ParkRide_FID"
-            },
-            {
-              "name": "Factor_HART_Routes_DIST",
-              "alias": "Factor_HART_Routes_DIST"
-            },
-            {
-              "name": "Factor_HART_Routes_FID",
-              "alias": "Factor_HART_Routes_FID"
-            },
-            {
-              "name": "Factor_HART_Stops_DIST",
-              "alias": "Factor_HART_Stops_DIST"
-            },
-            {
-              "name": "Factor_HART_Stops_FID",
-              "alias": "Factor_HART_Stops_FID"
-            },
-            {
-              "name": "Factor_HART_TECO_Street_Car_DIST",
-              "alias": "Factor_HART_TECO_Street_Car_DIST"
-            },
-            {
-              "name": "Factor_HART_TECO_Street_Car_FID",
-              "alias": "Factor_HART_TECO_Street_Car_FID"
-            },
-            {
-              "name": "Factor_HART_Transfers_DIST",
-              "alias": "Factor_HART_Transfers_DIST"
-            },
-            {
-              "name": "Factor_HART_Transfers_FID",
-              "alias": "Factor_HART_Transfers_FID"
-            },
-            {
-              "name": "Factor_Intermodal_DIST",
-              "alias": "Factor_Intermodal_DIST"
-            },
-            {
-              "name": "Factor_Intermodal_FID",
-              "alias": "Factor_Intermodal_FID"
-            },
-            {
-              "name": "Factor_Intersections_Density",
-              "alias": "Factor_Intersections_Density"
-            },
-            {
-              "name": "Factor_MAX_ACT",
-              "alias": "Factor_MAX_ACT"
-            },
-            {
-              "name": "Factor_PC_TSA_USA_DIST",
-              "alias": "Factor_PC_TSA_USA_DIST"
-            },
-            {
-              "name": "Factor_PC_TSA_USA_FID",
-              "alias": "Factor_PC_TSA_USA_FID"
-            },
-            {
-              "name": "Factor_Rails_DIST",
-              "alias": "Factor_Rails_DIST"
-            },
-            {
-              "name": "Factor_Rails_FID",
-              "alias": "Factor_Rails_FID"
-            },
-            {
-              "name": "Factor_Ramps_DIST",
-              "alias": "Factor_Ramps_DIST"
-            },
-            {
-              "name": "Factor_Ramps_FID",
-              "alias": "Factor_Ramps_FID"
-            },
-            {
-              "name": "Factor_Recreation_DIST",
-              "alias": "Factor_Recreation_DIST"
-            },
-            {
-              "name": "Factor_Recreation_FID",
-              "alias": "Factor_Recreation_FID"
-            },
-            {
-              "name": "Factor_Schools_DIST",
-              "alias": "Factor_Schools_DIST"
-            },
-            {
-              "name": "Factor_Schools_FID",
-              "alias": "Factor_Schools_FID"
-            },
-            {
-              "name": "Factor_Sidewalks_Density",
-              "alias": "Factor_Sidewalks_Density"
-            },
-            {
-              "name": "Factor_TIA_DIST",
-              "alias": "Factor_TIA_DIST"
-            },
-            {
-              "name": "Factor_TIA_FID",
-              "alias": "Factor_TIA_FID"
-            },
-            {
-              "name": "Factor_Trails_DIST",
-              "alias": "Factor_Trails_DIST"
-            },
-            {
-              "name": "Factor_Trails_FID",
-              "alias": "Factor_Trails_FID"
-            },
-            {
-              "name": "Factor_Waterfront_DIST",
-              "alias": "Factor_Waterfront_DIST"
-            },
-            {
-              "name": "Factor_Waterfront_FID",
-              "alias": "Factor_Waterfront_FID"
-            },
-            {
-              "name": "FAR",
-              "alias": "FAR"
-            },
-            {
-              "name": "FAR_1",
-              "alias": "FAR_1"
-            },
-            {
-              "name": "FAR_1_GT_GrossArea_FAR",
-              "alias": "FAR_1_GT_GrossArea_FAR"
-            },
-            {
-              "name": "FAR_2",
-              "alias": "FAR_2"
-            },
-            {
-              "name": "FLU_BO_HEAT_AR",
-              "alias": "FLU_BO_HEAT_AR"
-            },
-            {
-              "name": "FLU_BO_HH_POP",
-              "alias": "FLU_BO_HH_POP"
-            },
-            {
-              "name": "FLU_BO_tUNITS",
-              "alias": "FLU_BO_tUNITS"
-            },
-            {
-              "name": "FLU_DESC",
-              "alias": "FLU_DESC"
-            },
-            {
-              "name": "FLUE",
-              "alias": "FLUE"
-            },
-            {
-              "name": "FNETCOMM_POP_2025",
-              "alias": "FNETCOMM_POP_2025"
-            },
-            {
-              "name": "FOLIO",
-              "alias": "FOLIO"
-            },
-            {
-              "name": "FSEAS_POP_2025",
-              "alias": "FSEAS_POP_2025"
-            },
-            {
-              "name": "GEOID10",
-              "alias": "GEOID10"
-            },
-            {
-              "name": "GEOID20",
-              "alias": "GEOID20"
-            },
-            {
-              "name": "GQ_POP_2025",
-              "alias": "GQ_POP_2025"
-            },
-            {
-              "name": "GRID_ID",
-              "alias": "GRID_ID"
-            },
-            {
-              "name": "GrossAr",
-              "alias": "GrossAr"
-            },
-            {
-              "name": "GrossArea_FAR",
-              "alias": "GrossArea_FAR"
-            },
-            {
-              "name": "GrossArea_FAR_to_FAR_1",
-              "alias": "GrossArea_FAR_to_FAR_1"
-            },
-            {
-              "name": "H_COMM_EMPLOY_2025",
-              "alias": "H_COMM_EMPLOY_2025"
-            },
-            {
-              "name": "H_IND_EMPLOY_2025",
-              "alias": "H_IND_EMPLOY_2025"
-            },
-            {
-              "name": "HEAT_AR",
-              "alias": "HEAT_AR"
-            },
-            {
-              "name": "HH_POP_2025",
-              "alias": "HH_POP_2025"
-            },
-            {
-              "name": "HPA_MKTAREA_ID_NUM",
-              "alias": "HPA_MKTAREA_ID_NUM"
-            },
-            {
-              "name": "HPA_MKTAREA_ID_TEXT",
-              "alias": "HPA_MKTAREA_ID_TEXT"
-            },
-            {
-              "name": "HPA_MKTAREA_NAME",
-              "alias": "HPA_MKTAREA_NAME"
-            },
-            {
-              "name": "HPA_MKTAREA_ZONE",
-              "alias": "HPA_MKTAREA_ZONE"
-            },
-            {
-              "name": "INDUSTRIAL_EMPLOY_2025",
-              "alias": "INDUSTRIAL_EMPLOY_2025"
-            },
-            {
-              "name": "JURIS_CODE",
-              "alias": "JURIS_CODE"
-            },
-            {
-              "name": "JURISDICTION",
-              "alias": "JURISDICTION"
-            },
-            {
-              "name": "JUST",
-              "alias": "JUST"
-            },
-            {
-              "name": "L_COMM_EMPLOY_2025",
-              "alias": "L_COMM_EMPLOY_2025"
-            },
-            {
-              "name": "L_IND_EMPLOY_2025",
-              "alias": "L_IND_EMPLOY_2025"
-            },
-            {
-              "name": "LAND",
-              "alias": "LAND"
-            },
-            {
-              "name": "LEGAL1",
-              "alias": "LEGAL1"
-            },
-            {
-              "name": "LEGAL2",
-              "alias": "LEGAL2"
-            },
-            {
-              "name": "LEGAL3",
-              "alias": "LEGAL3"
-            },
-            {
-              "name": "LEGAL4",
-              "alias": "LEGAL4"
-            },
-            {
-              "name": "MARKET_VAL",
-              "alias": "MARKET_VAL"
-            },
-            {
-              "name": "MAX_ACT_EFF",
-              "alias": "MAX_ACT_EFF"
-            },
-            {
-              "name": "MAX_BO_HEAT_AR",
-              "alias": "MAX_BO_HEAT_AR"
-            },
-            {
-              "name": "MAX_BO_HH_POP",
-              "alias": "MAX_BO_HH_POP"
-            },
-            {
-              "name": "MAX_BO_tUNITS",
-              "alias": "MAX_BO_tUNITS"
-            },
-            {
-              "name": "MAX_tUNITS_ACRE",
-              "alias": "MAX_tUNITS_ACRE"
-            },
-            {
-              "name": "MEAN_BO_HEAT_AR",
-              "alias": "MEAN_BO_HEAT_AR"
-            },
-            {
-              "name": "MEAN_BO_HH_POP",
-              "alias": "MEAN_BO_HH_POP"
-            },
-            {
-              "name": "MEAN_BO_tUNITS",
-              "alias": "MEAN_BO_tUNITS"
-            },
-            {
-              "name": "MEAN_tUNITS_ACRE",
-              "alias": "MEAN_tUNITS_ACRE"
-            },
-            {
-              "name": "MEDIAN_BO_HEAT_AR",
-              "alias": "MEDIAN_BO_HEAT_AR"
-            },
-            {
-              "name": "MEDIAN_BO_HH_POP",
-              "alias": "MEDIAN_BO_HH_POP"
-            },
-            {
-              "name": "MEDIAN_BO_tUNITS",
-              "alias": "MEDIAN_BO_tUNITS"
-            },
-            {
-              "name": "MEDIAN_tUNITS_ACRE",
-              "alias": "MEDIAN_tUNITS_ACRE"
-            },
-            {
-              "name": "MERGEID",
-              "alias": "MERGEID"
-            },
-            {
-              "name": "MILITARY_EMPLOY_2025",
-              "alias": "MILITARY_EMPLOY_2025"
-            },
-            {
-              "name": "MIN_BO_HEAT_AR",
-              "alias": "MIN_BO_HEAT_AR"
-            },
-            {
-              "name": "MIN_BO_HH_POP",
-              "alias": "MIN_BO_HH_POP"
-            },
-            {
-              "name": "MIN_BO_tUNITS",
-              "alias": "MIN_BO_tUNITS"
-            },
-            {
-              "name": "MIN_tUNITS_ACRE",
-              "alias": "MIN_tUNITS_ACRE"
-            },
-            {
-              "name": "MINING_EMPLOY_2025",
-              "alias": "MINING_EMPLOY_2025"
-            },
-            {
-              "name": "MUNI",
-              "alias": "MUNI"
-            },
-            {
-              "name": "NAME10",
-              "alias": "NAME10"
-            },
-            {
-              "name": "NAME20",
-              "alias": "NAME20"
-            },
-            {
-              "name": "NBHC",
-              "alias": "NBHC"
-            },
-            {
-              "name": "NBHD_NAME",
-              "alias": "NBHD_NAME"
-            },
-            {
-              "name": "OBJECTID",
-              "alias": "OBJECTID"
-            },
-            {
-              "name": "OCCUPIED_tUNITS_ACT_LE_2025",
-              "alias": "OCCUPIED_tUNITS_ACT_LE_2025"
-            },
-            {
-              "name": "OWNER",
-              "alias": "OWNER"
-            },
-            {
-              "name": "PAR_ACREAGE",
-              "alias": "PAR_ACREAGE"
-            },
-            {
-              "name": "PERM_POP_2025",
-              "alias": "PERM_POP_2025"
-            },
-            {
-              "name": "PERMPPH10",
-              "alias": "PERMPPH10"
-            },
-            {
-              "name": "PERMPPH20",
-              "alias": "PERMPPH20"
-            },
-            {
-              "name": "PIN",
-              "alias": "PIN"
-            },
-            {
-              "name": "PLANAREA",
-              "alias": "PLANAREA"
-            },
-            {
-              "name": "POP_HIGHER_ED_ENROLL_2025",
-              "alias": "POP_HIGHER_ED_ENROLL_2025"
-            },
-            {
-              "name": "POP_K12_ENROLL_2025",
-              "alias": "POP_K12_ENROLL_2025"
-            },
-            {
-              "name": "PRECINCT",
-              "alias": "PRECINCT"
-            },
-            {
-              "name": "PUB_EMPLOY_2025",
-              "alias": "PUB_EMPLOY_2025"
-            },
-            {
-              "name": "RATIO_AG_EMPLOY_2025",
-              "alias": "RATIO_AG_EMPLOY_2025"
-            },
-            {
-              "name": "RATIO_COMMERCIAL_EMPLOY_2025",
-              "alias": "RATIO_COMMERCIAL_EMPLOY_2025"
-            },
-            {
-              "name": "RATIO_ED_EMPLOY_2025",
-              "alias": "RATIO_ED_EMPLOY_2025"
-            },
-            {
-              "name": "RATIO_H_COMM_EMPLOY_2025",
-              "alias": "RATIO_H_COMM_EMPLOY_2025"
-            },
-            {
-              "name": "RATIO_H_IND_EMPLOY_2025",
-              "alias": "RATIO_H_IND_EMPLOY_2025"
-            },
-            {
-              "name": "RATIO_INDUSTRIAL_EMPLOY_2025",
-              "alias": "RATIO_INDUSTRIAL_EMPLOY_2025"
-            },
-            {
-              "name": "RATIO_L_COMM_EMPLOY_2025",
-              "alias": "RATIO_L_COMM_EMPLOY_2025"
-            },
-            {
-              "name": "RATIO_L_IND_EMPLOY_2025",
-              "alias": "RATIO_L_IND_EMPLOY_2025"
-            },
-            {
-              "name": "RATIO_MILITARY_EMPLOY_2025",
-              "alias": "RATIO_MILITARY_EMPLOY_2025"
-            },
-            {
-              "name": "RATIO_MINING_EMPLOY_2025",
-              "alias": "RATIO_MINING_EMPLOY_2025"
-            },
-            {
-              "name": "RATIO_PUB_EMPLOY_2025",
-              "alias": "RATIO_PUB_EMPLOY_2025"
-            },
-            {
-              "name": "RATIO_SERVICE_EMPLOY_2025",
-              "alias": "RATIO_SERVICE_EMPLOY_2025"
-            },
-            {
-              "name": "RATIO_UTIL_EMPLOY_2025",
-              "alias": "RATIO_UTIL_EMPLOY_2025"
-            },
-            {
-              "name": "REDEVELOPMENT_CRITERIA_1",
-              "alias": "REDEVELOPMENT_CRITERIA_1"
-            },
-            {
-              "name": "REDEVELOPMENT_CRITERIA_2",
-              "alias": "REDEVELOPMENT_CRITERIA_2"
-            },
-            {
-              "name": "REDEVELOPMENT_CRITERIA_3",
-              "alias": "REDEVELOPMENT_CRITERIA_3"
-            },
-            {
-              "name": "REDEVELOPMENT_CRITERIA_4",
-              "alias": "REDEVELOPMENT_CRITERIA_4"
-            },
-            {
-              "name": "REDEVELOPMENT_CRITERIA_5",
-              "alias": "REDEVELOPMENT_CRITERIA_5"
-            },
-            {
-              "name": "REDEVELOPMENT_CRITERIA_6",
-              "alias": "REDEVELOPMENT_CRITERIA_6"
-            },
-            {
-              "name": "REDEVELOPMENT_CRITERIA_7",
-              "alias": "REDEVELOPMENT_CRITERIA_7"
-            },
-            {
-              "name": "REDEVELOPMENT_CRITERIA_8",
-              "alias": "REDEVELOPMENT_CRITERIA_8"
-            },
-            {
-              "name": "RES_F25_FAR",
-              "alias": "RES_F25_FAR"
-            },
-            {
-              "name": "RES_F75_FAR",
-              "alias": "RES_F75_FAR"
-            },
-            {
-              "name": "RES_MAX_FAR",
-              "alias": "RES_MAX_FAR"
-            },
-            {
-              "name": "RES_MEAN_FAR",
-              "alias": "RES_MEAN_FAR"
-            },
-            {
-              "name": "RES_MEDIAN_FAR",
-              "alias": "RES_MEDIAN_FAR"
-            },
-            {
-              "name": "RES_MIN_FAR",
-              "alias": "RES_MIN_FAR"
-            },
-            {
-              "name": "RES_STD_FAR",
-              "alias": "RES_STD_FAR"
-            },
-            {
-              "name": "RESIDENTIAL_ELU2",
-              "alias": "RESIDENTIAL_ELU2"
-            },
-            {
-              "name": "RESIDENTIAL_FLU",
-              "alias": "RESIDENTIAL_FLU"
-            },
-            {
-              "name": "RETIRED_HH_0_VEHICLE_2025",
-              "alias": "RETIRED_HH_0_VEHICLE_2025"
-            },
-            {
-              "name": "RETIRED_HH_1_VEHICLE_2025",
-              "alias": "RETIRED_HH_1_VEHICLE_2025"
-            },
-            {
-              "name": "RETIRED_HH_2_VEHICLES_2025",
-              "alias": "RETIRED_HH_2_VEHICLES_2025"
-            },
-            {
-              "name": "RETIRED_HH_3_VEHICLES_2025",
-              "alias": "RETIRED_HH_3_VEHICLES_2025"
-            },
-            {
-              "name": "RTA2015",
-              "alias": "RTA2015"
-            },
-            {
-              "name": "RTA2020",
-              "alias": "RTA2020"
-            },
-            {
-              "name": "S_AMT",
-              "alias": "S_AMT"
-            },
-            {
-              "name": "S_DATE",
-              "alias": "S_DATE"
-            },
-            {
-              "name": "SD1",
-              "alias": "SD1"
-            },
-            {
-              "name": "SD2",
-              "alias": "SD2"
-            },
-            {
-              "name": "SDHC_NAME",
-              "alias": "SDHC_NAME"
-            },
-            {
-              "name": "SERVICE_EMPLOY_2025",
-              "alias": "SERVICE_EMPLOY_2025"
-            },
-            {
-              "name": "Shape__Area",
-              "alias": "Shape__Area"
-            },
-            {
-              "name": "Shape__Length",
-              "alias": "Shape__Length"
-            },
-            {
-              "name": "SHARE_AG_EMPLOY_2025",
-              "alias": "SHARE_AG_EMPLOY_2025"
-            },
-            {
-              "name": "SHARE_CENSUS_2020_OCCUPIED_HU",
-              "alias": "SHARE_CENSUS_2020_OCCUPIED_HU"
-            },
-            {
-              "name": "SHARE_CENSUS_2020_VACANT_HU",
-              "alias": "SHARE_CENSUS_2020_VACANT_HU"
-            },
-            {
-              "name": "SHARE_COMMERCIAL_EMPLOY_2025",
-              "alias": "SHARE_COMMERCIAL_EMPLOY_2025"
-            },
-            {
-              "name": "SHARE_ED_EMPLOY_2025",
-              "alias": "SHARE_ED_EMPLOY_2025"
-            },
-            {
-              "name": "SHARE_H_COMM_EMPLOY_2025",
-              "alias": "SHARE_H_COMM_EMPLOY_2025"
-            },
-            {
-              "name": "SHARE_H_IND_EMPLOY_2025",
-              "alias": "SHARE_H_IND_EMPLOY_2025"
-            },
-            {
-              "name": "SHARE_INDUSTRIAL_EMPLOY_2025",
-              "alias": "SHARE_INDUSTRIAL_EMPLOY_2025"
-            },
-            {
-              "name": "SHARE_L_COMM_EMPLOY_2025",
-              "alias": "SHARE_L_COMM_EMPLOY_2025"
-            },
-            {
-              "name": "SHARE_L_IND_EMPLOY_2025",
-              "alias": "SHARE_L_IND_EMPLOY_2025"
-            },
-            {
-              "name": "SHARE_MILITARY_EMPLOY_2025",
-              "alias": "SHARE_MILITARY_EMPLOY_2025"
-            },
-            {
-              "name": "SHARE_MINING_EMPLOY_2025",
-              "alias": "SHARE_MINING_EMPLOY_2025"
-            },
-            {
-              "name": "SHARE_PUB_EMPLOY_2025",
-              "alias": "SHARE_PUB_EMPLOY_2025"
-            },
-            {
-              "name": "SHARE_SERVICE_EMPLOY_2025",
-              "alias": "SHARE_SERVICE_EMPLOY_2025"
-            },
-            {
-              "name": "SHARE_UTIL_EMPLOY_2025",
-              "alias": "SHARE_UTIL_EMPLOY_2025"
-            },
-            {
-              "name": "SITE_ADDR",
-              "alias": "SITE_ADDR"
-            },
-            {
-              "name": "SITE_CITY",
-              "alias": "SITE_CITY"
-            },
-            {
-              "name": "SITE_ZIP",
-              "alias": "SITE_ZIP"
-            },
-            {
-              "name": "SLOSH_CATEGORY",
-              "alias": "SLOSH_CATEGORY"
-            },
-            {
-              "name": "STATE",
-              "alias": "STATE"
-            },
-            {
-              "name": "STATEFP10",
-              "alias": "STATEFP10"
-            },
-            {
-              "name": "STATEFP20",
-              "alias": "STATEFP20"
-            },
-            {
-              "name": "STD_tUNITS_ACRE",
-              "alias": "STD_tUNITS_ACRE"
-            },
-            {
-              "name": "STRAP",
-              "alias": "STRAP"
-            },
-            {
-              "name": "SUB",
-              "alias": "SUB"
-            },
-            {
-              "name": "Sub_Area",
-              "alias": "Sub_Area"
-            },
-            {
-              "name": "SUBDIV_NAME",
-              "alias": "SUBDIV_NAME"
-            },
-            {
-              "name": "SUM_ACREAGE",
-              "alias": "SUM_ACREAGE"
-            },
-            {
-              "name": "TA_PLANDIST",
-              "alias": "TA_PLANDIST"
-            },
-            {
-              "name": "TAX_VAL",
-              "alias": "TAX_VAL"
-            },
-            {
-              "name": "TAXDIST",
-              "alias": "TAXDIST"
-            },
-            {
-              "name": "TAZ2015",
-              "alias": "TAZ2015"
-            },
-            {
-              "name": "TAZ2020",
-              "alias": "TAZ2020"
-            },
-            {
-              "name": "tBATHS",
-              "alias": "tBATHS"
-            },
-            {
-              "name": "tBEDS",
-              "alias": "tBEDS"
-            },
-            {
-              "name": "tBLDGS",
-              "alias": "tBLDGS"
-            },
-            {
-              "name": "TCC_NAME",
-              "alias": "TCC_NAME"
-            },
-            {
-              "name": "TIF",
-              "alias": "TIF"
-            },
-            {
-              "name": "TOURIST_POP_2025",
-              "alias": "TOURIST_POP_2025"
-            },
-            {
-              "name": "TOURIST_ROOMS_2025",
-              "alias": "TOURIST_ROOMS_2025"
-            },
-            {
-              "name": "TOURIST_ROOMS_2025_PER_EMPLOY",
-              "alias": "TOURIST_ROOMS_2025_PER_EMPLOY"
-            },
-            {
-              "name": "TRACTCE10",
-              "alias": "TRACTCE10"
-            },
-            {
-              "name": "TRACTCE10_GEOID10",
-              "alias": "TRACTCE10_GEOID10"
-            },
-            {
-              "name": "TRACTCE10_NAME",
-              "alias": "TRACTCE10_NAME"
-            },
-            {
-              "name": "TRACTCE20",
-              "alias": "TRACTCE20"
-            },
-            {
-              "name": "TRACTCE20_GEOID20",
-              "alias": "TRACTCE20_GEOID20"
-            },
-            {
-              "name": "TRACTCE20_NAME",
-              "alias": "TRACTCE20_NAME"
-            },
-            {
-              "name": "tSTORIES",
-              "alias": "tSTORIES"
-            },
-            {
-              "name": "tUNITS",
-              "alias": "tUNITS"
-            },
-            {
-              "name": "tUNITS_ACRE",
-              "alias": "tUNITS_ACRE"
-            },
-            {
-              "name": "tUNITS_ACT_LE_2025",
-              "alias": "tUNITS_ACT_LE_2025"
-            },
-            {
-              "name": "TYPE",
-              "alias": "TYPE"
-            },
-            {
-              "name": "UNIQ_VAL",
-              "alias": "UNIQ_VAL"
-            },
-            {
-              "name": "USADESIG",
-              "alias": "USADESIG"
-            },
-            {
-              "name": "UTIL_EMPLOY_2025",
-              "alias": "UTIL_EMPLOY_2025"
-            },
-            {
-              "name": "VACANT_tUNITS_ACT_LE_2025",
-              "alias": "VACANT_tUNITS_ACT_LE_2025"
-            },
-            {
-              "name": "VI",
-              "alias": "VI"
-            },
-            {
-              "name": "WETLANDS_ACRES",
-              "alias": "WETLANDS_ACRES"
-            },
-            {
-              "name": "WETLANDS_ACRES_SHARE",
-              "alias": "WETLANDS_ACRES_SHARE"
-            },
-            {
-              "name": "WORKING_HH_CHILDREN_0_VEHICLE_2025",
-              "alias": "WORKING_HH_CHILDREN_0_VEHICLE_2025"
-            },
-            {
-              "name": "WORKING_HH_CHILDREN_1_VEHICLE_2025",
-              "alias": "WORKING_HH_CHILDREN_1_VEHICLE_2025"
-            },
-            {
-              "name": "WORKING_HH_CHILDREN_2_VEHICLES_2025",
-              "alias": "WORKING_HH_CHILDREN_2_VEHICLES_2025"
-            },
-            {
-              "name": "WORKING_HH_CHILDREN_3_VEHICLES_2025",
-              "alias": "WORKING_HH_CHILDREN_3_VEHICLES_2025"
-            },
-            {
-              "name": "WORKING_HH_NO_CHILDREN_0_VEHICLE_2025",
-              "alias": "WORKING_HH_NO_CHILDREN_0_VEHICLE_2025"
-            },
-            {
-              "name": "WORKING_HH_NO_CHILDREN_1_VEHICLE_2025",
-              "alias": "WORKING_HH_NO_CHILDREN_1_VEHICLE_2025"
-            },
-            {
-              "name": "WORKING_HH_NO_CHILDREN_2_VEHICLES_2025",
-              "alias": "WORKING_HH_NO_CHILDREN_2_VEHICLES_2025"
-            },
-            {
-              "name": "WORKING_HH_NO_CHILDREN_3_VEHICLES_2025",
-              "alias": "WORKING_HH_NO_CHILDREN_3_VEHICLES_2025"
-            },
-            {
-              "name": "ZIP",
-              "alias": "ZIP"
-            },
-            {
-              "name": "Zip_Code",
-              "alias": "Zip_Code"
+              "name": "please_select_your_top_2_lunch",
+              "alias": "Please select your top 2 lunch options!"
             }
           ]
         },
@@ -1761,10 +309,10 @@
           "field": "parent",
           "before": null,
           "after": {
-            "description": "Residential Capacity Utilization Methodology Maximum Allowed Units are estimated by multiplying a parcel’s gross acreage by the maximum residential density indicated by its Future Land Use (FLU) category (e.g., R-10 = 10 units per acre, R-20 = 20 units per acre, and R-35 = 35 units per acre). Fractional results are rounded down to the nearest whole unit, with a minimum of one unit for parcels with a positive calculated capacity below one unit. Capacity Utilization (%) is calculated by dividing the actual number of residential units by the estimated maximum allowed units and multiplying by 100. Aggregated Bin Utilization (%) is calculated by dividing the sum of actual residential units by the sum of estimated maximum allowed units within each bin and multiplying by 100. These estimates are based on FLU density and parcel acreage. Actual development potential may differ due to zoning regulations, density bonuses, exceptions, and other applicable development standards.",
-            "summary": "Base capacity utilization of Future Land Use residential parcels. Data current as of August 2026.",
+            "description": "",
+            "summary": "",
             "tags": [
-              "FLU"
+              "Survey123"
             ]
           }
         }
