@@ -3459,13 +3459,5 @@
       ]
     }
   ],
-  "changes": [
-    {
-      "id": "arcgis:ddffbe720d664a2393840f20fc3703ad:0",
-      "title": "survey",
-      "previous": null,
-      "category": "Uncategorized",
-      "source": "uncategorized"
-    }
-  ]
+  "changes": []
 }

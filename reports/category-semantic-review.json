@@ -9443,7 +9443,7 @@
     {
       "id": "arcgis:b8ee02f1db384f18a083e1adfa04edd7:2",
       "title": "Transit-Ready Corridor Parcels",
-      "cached": false,
+      "cached": true,
       "scores": [
         {
           "category": "Planning",
@@ -10451,7 +10451,7 @@
     {
       "id": "arcgis:ddffbe720d664a2393840f20fc3703ad:0",
       "title": "survey",
-      "cached": false,
+      "cached": true,
       "scores": [
         {
           "category": "Health",
