@@ -1,10 +1,10 @@
 {
-  "requests": 819,
+  "requests": 822,
   "issues": [
     {
       "id": "arcgis:6bfdef580c024814adf6a5d437a6ebd4:0",
       "error": "Metadata request failed; prior metadata retained"
     }
   ],
-  "enriched": 524
+  "enriched": 526
 }

@@ -1,17 +1,17 @@
 {
   "version": "1.3",
-  "total": 562,
+  "total": 564,
   "sources": {
     "override": 2,
     "curated": 52,
     "publisher": 2,
-    "nlp": 352,
+    "nlp": 353,
     "semantic": 3,
-    "uncategorized": 151
+    "uncategorized": 152
   },
   "counts": {
     "Transportation": 61,
-    "Development": 57,
+    "Development": 58,
     "Planning": 43,
     "Housing": 18,
     "Environment": 17,
@@ -26,7 +26,7 @@
     "Health": 6,
     "Demographics": 8,
     "Government": 8,
-    "Uncategorized": 151
+    "Uncategorized": 152
   },
   "distributionWarnings": [],
   "review": [
@@ -2007,6 +2007,39 @@
       ]
     },
     {
+      "id": "arcgis:85dd64ea47b14655889321cb6d4d30c2:5",
+      "title": "InspectTable_V4",
+      "reason": "ambiguous",
+      "signals": [
+        "description:permit",
+        "description:right of way",
+        "fields:permit",
+        "fields:right of way",
+        "parent_context:permit",
+        "parent_context:right of way",
+        "parent_context:road",
+        "parent_context:traffic",
+        "tags:permit",
+        "tags:right of way",
+        "tags:road",
+        "tags:traffic"
+      ],
+      "candidates": [
+        {
+          "category": "Transportation",
+          "score": 6
+        },
+        {
+          "category": "Development",
+          "score": 5.5
+        },
+        {
+          "category": "Infrastructure",
+          "score": 3.5
+        }
+      ]
+    },
+    {
       "id": "arcgis:87ae76f0d7094f2a9e02651c18945748:0",
       "title": "PublicCIPData",
       "reason": "insufficient",
@@ -3459,5 +3492,20 @@
       ]
     }
   ],
-  "changes": []
+  "changes": [
+    {
+      "id": "arcgis:85dd64ea47b14655889321cb6d4d30c2:1",
+      "title": "TTCPermitsV4",
+      "previous": null,
+      "category": "Development",
+      "source": "nlp"
+    },
+    {
+      "id": "arcgis:85dd64ea47b14655889321cb6d4d30c2:5",
+      "title": "InspectTable_V4",
+      "previous": null,
+      "category": "Uncategorized",
+      "source": "uncategorized"
+    }
+  ]
 }

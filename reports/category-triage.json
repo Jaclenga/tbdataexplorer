@@ -1,5 +1,5 @@
 {
-  "total": 151,
+  "total": 152,
   "note": "Evidence queue for review, not additional automatic assignments. Inspect layer purpose before adding contextual rules or overrides; shared parent text can describe other layers.",
   "records": [
     {
@@ -6143,15 +6143,15 @@
       "semanticCandidates": [
         {
           "category": "Development",
-          "score": 0.02430293245361175
+          "score": 0.025244615623728785
         },
         {
           "category": "Boundaries",
-          "score": 0.013583561599580631
+          "score": 0.013432405306467974
         },
         {
-          "category": "Environment",
-          "score": 0.011842573588634678
+          "category": "Infrastructure",
+          "score": 0.011756963687896497
         }
       ]
     },
@@ -8469,6 +8469,165 @@
         {
           "category": "Infrastructure",
           "score": 0.3843443241500531
+        }
+      ]
+    },
+    {
+      "id": "arcgis:85dd64ea47b14655889321cb6d4d30c2:5",
+      "title": "InspectTable_V4",
+      "reason": "below-semantic-threshold",
+      "description": "This is the related table so that many inspections per permit can be completed in the field. The TTC field workers use Survey 123 or Field Maps to inspect permits. The Right of Way filed inspectors will start inspecting AGUP permits in mid-2024 using this same table and new fields.",
+      "parentSummary": "Official Road and Lane Closure permits for Hillsborough County.",
+      "layerUrl": "https://services.arcgis.com/apTfC6SUmnNfnxuF/arcgis/rest/services/TTCPermitsV4/FeatureServer/5",
+      "itemUrl": "https://hillsborough.maps.arcgis.com/sharing/rest/content/items/85dd64ea47b14655889321cb6d4d30c2",
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "alias": "OBJECTID"
+        },
+        {
+          "name": "PERMITSTATUS_OTHER",
+          "alias": "TTC Permit Number"
+        },
+        {
+          "name": "TTCPERMIT_SITEREVIEW",
+          "alias": "TTC Permit Review"
+        },
+        {
+          "name": "TTCPERMIT_SITEREVIEW_OTHER",
+          "alias": "Workers Present"
+        },
+        {
+          "name": "ROWPERMIT_SITEREVIEW",
+          "alias": "ROW Permit Review"
+        },
+        {
+          "name": "ROWPERMIT_SITEREVIEW_OTHER",
+          "alias": "ROW Review Notes"
+        },
+        {
+          "name": "ONTIME",
+          "alias": "On Time"
+        },
+        {
+          "name": "TTC_BY_PLAN",
+          "alias": "By Plan"
+        },
+        {
+          "name": "CONTACT_24_VERIFIED",
+          "alias": "Contact Verified"
+        },
+        {
+          "name": "SIGNS",
+          "alias": "Signs"
+        },
+        {
+          "name": "SIGNS_NOTE",
+          "alias": "Signs_Note"
+        },
+        {
+          "name": "BARRICADES",
+          "alias": "Barricades"
+        },
+        {
+          "name": "BARRICADES_NOTE",
+          "alias": "Barricades_Note"
+        },
+        {
+          "name": "CONES",
+          "alias": "Cones "
+        },
+        {
+          "name": "CONES_NOTE",
+          "alias": "Cones_Note"
+        },
+        {
+          "name": "ARROW_BOARDS",
+          "alias": "Arrow Boards "
+        },
+        {
+          "name": "ARROWBOARDS_NOTE",
+          "alias": "Arrowboards_Note"
+        },
+        {
+          "name": "MESSAGE_BOARDS",
+          "alias": "Message Boards"
+        },
+        {
+          "name": "MESSAGEBOARDS_NOTE",
+          "alias": "MessageBoards_Note"
+        },
+        {
+          "name": "TEMP_BARRIERS",
+          "alias": "Temp Barriers"
+        },
+        {
+          "name": "TEMPBARRIERS_NOTE",
+          "alias": "TempBarriers_Note"
+        },
+        {
+          "name": "FLAGGER",
+          "alias": "Flagger"
+        },
+        {
+          "name": "FLAGGER_NOTE",
+          "alias": "Flagger_Note"
+        },
+        {
+          "name": "INSPECTED_COMPLETED",
+          "alias": "Inspection Completed"
+        },
+        {
+          "name": "Inspector",
+          "alias": "Inspector"
+        },
+        {
+          "name": "InspectionDate",
+          "alias": "InspectionDate"
+        },
+        {
+          "name": "INSPECT_PRIORITY",
+          "alias": "Inspection Priority"
+        },
+        {
+          "name": "PriorityScale",
+          "alias": "Priority Scale"
+        },
+        {
+          "name": "INSPECTOR_NOTES",
+          "alias": "Notes"
+        },
+        {
+          "name": "CreationDate",
+          "alias": "FirstInspectDate"
+        }
+      ],
+      "keywordSignals": [
+        "description:permit",
+        "description:right of way",
+        "fields:permit",
+        "fields:right of way",
+        "parent_context:permit",
+        "parent_context:right of way",
+        "parent_context:road",
+        "parent_context:traffic",
+        "tags:permit",
+        "tags:right of way",
+        "tags:road",
+        "tags:traffic"
+      ],
+      "semanticCandidates": [
+        {
+          "category": "Boundaries",
+          "score": 0.07646749351211025
+        },
+        {
+          "category": "Demographics",
+          "score": 0.07646749351211025
+        },
+        {
+          "category": "Development",
+          "score": 0.07646749351211025
         }
       ]
     },
