@@ -3492,20 +3492,5 @@
       ]
     }
   ],
-  "changes": [
-    {
-      "id": "arcgis:85dd64ea47b14655889321cb6d4d30c2:1",
-      "title": "TTCPermitsV4",
-      "previous": null,
-      "category": "Development",
-      "source": "nlp"
-    },
-    {
-      "id": "arcgis:85dd64ea47b14655889321cb6d4d30c2:5",
-      "title": "InspectTable_V4",
-      "previous": null,
-      "category": "Uncategorized",
-      "source": "uncategorized"
-    }
-  ]
+  "changes": []
 }

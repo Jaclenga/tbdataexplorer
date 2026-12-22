@@ -4475,7 +4475,7 @@
     {
       "id": "arcgis:6cf0afa9cd8349be80eec721a28afb7f:0",
       "title": "survey",
-      "cached": false,
+      "cached": true,
       "scores": [
         {
           "category": "Development",
@@ -6419,7 +6419,7 @@
     {
       "id": "arcgis:85dd64ea47b14655889321cb6d4d30c2:5",
       "title": "InspectTable_V4",
-      "cached": false,
+      "cached": true,
       "scores": [
         {
           "category": "Boundaries",
