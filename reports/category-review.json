@@ -3492,27 +3492,5 @@
       ]
     }
   ],
-  "changes": [
-    {
-      "id": "arcgis:33ef62edcc2a455e9fa4528ef130e3d2:58",
-      "title": "CurrentFireStations2027",
-      "previous": null,
-      "category": "Public safety",
-      "source": "nlp"
-    },
-    {
-      "id": "arcgis:d9b6ce9419414d01aee308b1d51825cb:0",
-      "title": "Building Status ",
-      "previous": null,
-      "category": "Development",
-      "source": "nlp"
-    },
-    {
-      "id": "arcgis:e03f7c8f757b4de48d8f94e8e624b146:82",
-      "title": "GIS.FireResponseAreas",
-      "previous": null,
-      "category": "Public safety",
-      "source": "nlp"
-    }
-  ]
+  "changes": []
 }

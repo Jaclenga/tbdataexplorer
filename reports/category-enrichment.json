@@ -4,10 +4,6 @@
     {
       "id": "arcgis:6bfdef580c024814adf6a5d437a6ebd4:0",
       "error": "Metadata request failed; prior metadata retained"
-    },
-    {
-      "id": "arcgis:88e62975c2dd405fa1bc4f5ceb8a69c2:41",
-      "error": "Metadata request failed; prior metadata retained"
     }
   ],
   "enriched": 529
