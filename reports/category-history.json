@@ -28783,6 +28783,314 @@
           }
         }
       ]
+    },
+    {
+      "eventId": "68515c30d753a0158662734ba8c58766d8f9328f3398641d5e7f78730a0c4dcf",
+      "at": "2026-12-28T20:03:11.891Z",
+      "datasetId": "arcgis:defc1b7f054a4bb4bf3aa1c20d705e15:0",
+      "title": "Current Coastal High Hazard Areas",
+      "oldCategory": null,
+      "newCategory": "Hazards",
+      "oldSource": null,
+      "newSource": "nlp",
+      "oldVersion": null,
+      "newVersion": "1.3",
+      "reason": "new_dataset",
+      "oldInputHash": null,
+      "newInputHash": "efc8e622cfb9967dbc45264d3df64d1f62b6454296fa0fbb985da3f29926dc7b",
+      "metadataChanges": [
+        {
+          "field": "title",
+          "before": null,
+          "after": "Current Coastal High Hazard Areas"
+        },
+        {
+          "field": "description",
+          "before": null,
+          "after": "New basin with high resolution and updated algorithms in SLOSH came online and new surge modeling needed to be run. This is the output from the new basin. The water feature layer was also updated to further incorporate canals and streams connecting inland areas to contiguous surge profile."
+        },
+        {
+          "field": "tags",
+          "before": null,
+          "after": [
+            "CHHA"
+          ]
+        },
+        {
+          "field": "fields",
+          "before": null,
+          "after": [
+            {
+              "name": "CATEGORY",
+              "alias": "Category"
+            },
+            {
+              "name": "CREATED_DATE",
+              "alias": "CREATED_DATE"
+            },
+            {
+              "name": "CREATED_USER",
+              "alias": "CREATED_USER"
+            },
+            {
+              "name": "GLOBALID",
+              "alias": "GLOBALID"
+            },
+            {
+              "name": "LASTEDITOR",
+              "alias": "Last Editor"
+            },
+            {
+              "name": "LASTUPDATE",
+              "alias": "Last Date Updated"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "Object ID"
+            },
+            {
+              "name": "Shape__Area",
+              "alias": "Shape__Area"
+            },
+            {
+              "name": "Shape__Length",
+              "alias": "Shape__Length"
+            }
+          ]
+        },
+        {
+          "field": "source_category",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "parent",
+          "before": null,
+          "after": {
+            "description": "",
+            "summary": "CHHA Map Current, 2016 and Pre-2016 Layers",
+            "tags": [
+              "CHHA"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "1060c7ad841ace5ca2831e12adfa536aca8f022109561201d78046f1a929fd07",
+      "at": "2026-12-28T20:03:11.891Z",
+      "datasetId": "arcgis:defc1b7f054a4bb4bf3aa1c20d705e15:1",
+      "title": "2016  Coastal High Hazard Areas",
+      "oldCategory": null,
+      "newCategory": "Hazards",
+      "oldSource": null,
+      "newSource": "nlp",
+      "oldVersion": null,
+      "newVersion": "1.3",
+      "reason": "new_dataset",
+      "oldInputHash": null,
+      "newInputHash": "6fc01dfd21f95d667218dee3cdf5472f473253744854d6e49348477074f5853b",
+      "metadataChanges": [
+        {
+          "field": "title",
+          "before": null,
+          "after": "2016  Coastal High Hazard Areas"
+        },
+        {
+          "field": "description",
+          "before": null,
+          "after": "New basin with high resolution and updated algorithms in SLOSH came online and new surge modeling needed to be run. This is the output from the new basin. The water feature layer was also updated to further incorporate canals and streams connecting inland areas to contiguous surge profile."
+        },
+        {
+          "field": "tags",
+          "before": null,
+          "after": [
+            "CHHA"
+          ]
+        },
+        {
+          "field": "fields",
+          "before": null,
+          "after": [
+            {
+              "name": "CAT",
+              "alias": "CAT"
+            },
+            {
+              "name": "created_da",
+              "alias": "created_da"
+            },
+            {
+              "name": "created_us",
+              "alias": "created_us"
+            },
+            {
+              "name": "CreationDate",
+              "alias": "CreationDate"
+            },
+            {
+              "name": "Creator",
+              "alias": "Creator"
+            },
+            {
+              "name": "EditDate",
+              "alias": "EditDate"
+            },
+            {
+              "name": "Editor",
+              "alias": "Editor"
+            },
+            {
+              "name": "FID",
+              "alias": "FID"
+            },
+            {
+              "name": "last_edi_1",
+              "alias": "last_edi_1"
+            },
+            {
+              "name": "last_edite",
+              "alias": "last_edite"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "Shape__Area",
+              "alias": "Shape__Area"
+            },
+            {
+              "name": "Shape__Length",
+              "alias": "Shape__Length"
+            },
+            {
+              "name": "Shape_Le_1",
+              "alias": "Shape_Le_1"
+            },
+            {
+              "name": "Shape_Leng",
+              "alias": "Shape_Leng"
+            }
+          ]
+        },
+        {
+          "field": "source_category",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "parent",
+          "before": null,
+          "after": {
+            "description": "",
+            "summary": "CHHA Map Current, 2016 and Pre-2016 Layers",
+            "tags": [
+              "CHHA"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "6c8da1ddf23c534cf657a728fb2c31876112353d8f4bfb887e7f9d323ad16f5c",
+      "at": "2026-12-28T20:03:11.891Z",
+      "datasetId": "arcgis:defc1b7f054a4bb4bf3aa1c20d705e15:2",
+      "title": "Pre-2016 Coastal High Hazard Areas",
+      "oldCategory": null,
+      "newCategory": "Hazards",
+      "oldSource": null,
+      "newSource": "nlp",
+      "oldVersion": null,
+      "newVersion": "1.3",
+      "reason": "new_dataset",
+      "oldInputHash": null,
+      "newInputHash": "4f47c9ac16d7aae03ccd287f18f8a259f715fdbeb671aa713385bff6a698f8e8",
+      "metadataChanges": [
+        {
+          "field": "title",
+          "before": null,
+          "after": "Pre-2016 Coastal High Hazard Areas"
+        },
+        {
+          "field": "description",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "tags",
+          "before": null,
+          "after": [
+            "CHHA"
+          ]
+        },
+        {
+          "field": "fields",
+          "before": null,
+          "after": [
+            {
+              "name": "Acres",
+              "alias": "Acres"
+            },
+            {
+              "name": "AREA",
+              "alias": "AREA"
+            },
+            {
+              "name": "CATEGORY",
+              "alias": "CATEGORY"
+            },
+            {
+              "name": "CreationDate",
+              "alias": "CreationDate"
+            },
+            {
+              "name": "Creator",
+              "alias": "Creator"
+            },
+            {
+              "name": "EditDate",
+              "alias": "EditDate"
+            },
+            {
+              "name": "Editor",
+              "alias": "Editor"
+            },
+            {
+              "name": "FID",
+              "alias": "FID"
+            },
+            {
+              "name": "Shape__Area",
+              "alias": "Shape__Area"
+            },
+            {
+              "name": "Shape__Length",
+              "alias": "Shape__Length"
+            },
+            {
+              "name": "THEID",
+              "alias": "THEID"
+            }
+          ]
+        },
+        {
+          "field": "source_category",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "parent",
+          "before": null,
+          "after": {
+            "description": "",
+            "summary": "CHHA Map Current, 2016 and Pre-2016 Layers",
+            "tags": [
+              "CHHA"
+            ]
+          }
+        }
+      ]
     }
   ]
 }
