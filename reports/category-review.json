@@ -3492,27 +3492,5 @@
       ]
     }
   ],
-  "changes": [
-    {
-      "id": "arcgis:defc1b7f054a4bb4bf3aa1c20d705e15:0",
-      "title": "Current Coastal High Hazard Areas",
-      "previous": null,
-      "category": "Hazards",
-      "source": "nlp"
-    },
-    {
-      "id": "arcgis:defc1b7f054a4bb4bf3aa1c20d705e15:1",
-      "title": "2016  Coastal High Hazard Areas",
-      "previous": null,
-      "category": "Hazards",
-      "source": "nlp"
-    },
-    {
-      "id": "arcgis:defc1b7f054a4bb4bf3aa1c20d705e15:2",
-      "title": "Pre-2016 Coastal High Hazard Areas",
-      "previous": null,
-      "category": "Hazards",
-      "source": "nlp"
-    }
-  ]
+  "changes": []
 }
