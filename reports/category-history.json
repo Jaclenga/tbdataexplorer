@@ -29091,6 +29091,590 @@
           }
         }
       ]
+    },
+    {
+      "eventId": "5285b92bb9b8a4ea2719b4e34e2c8c404bbe318f1cdc6ef4b6e7265714a991a7",
+      "at": "2026-12-30T17:01:58.009Z",
+      "datasetId": "tampa/street-speed-reductions",
+      "title": "Street speed limit reductions",
+      "oldCategory": "Transportation",
+      "newCategory": "Transportation",
+      "oldSource": "curated",
+      "newSource": "curated",
+      "oldVersion": "1.3",
+      "newVersion": "1.3",
+      "reason": "metadata_changed",
+      "oldInputHash": "9d459bd676d0225b7ec544f5eacabb98a68b8d3920e2c3ce6a6ef60eee69b31f",
+      "newInputHash": "c001030bc1b476145ecaefc5f248562b3463ca6d1fa0d8814d1f17ce78c28c06",
+      "metadataChanges": [
+        {
+          "field": "fields",
+          "before": [
+            {
+              "name": "COMMENTS",
+              "alias": "Comments"
+            },
+            {
+              "name": "CREATED",
+              "alias": "Created By"
+            },
+            {
+              "name": "CREATEDDATE",
+              "alias": "Created Date"
+            },
+            {
+              "name": "DATEREDUCED",
+              "alias": "Date Reduced"
+            },
+            {
+              "name": "FULLNAME",
+              "alias": "Street Name"
+            },
+            {
+              "name": "GlobalID",
+              "alias": "GlobalID"
+            },
+            {
+              "name": "LASTEDITOR",
+              "alias": "Last Editor"
+            },
+            {
+              "name": "LASTUPDATE",
+              "alias": "Last Update"
+            },
+            {
+              "name": "LENGTH",
+              "alias": "Length"
+            },
+            {
+              "name": "MAINTBY",
+              "alias": "Maintained By"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "OWNEDBY",
+              "alias": "Owned By"
+            },
+            {
+              "name": "PROPSPEED",
+              "alias": "Proposed Speed"
+            },
+            {
+              "name": "REDUCEDSPEED",
+              "alias": "Reduced From Speed"
+            },
+            {
+              "name": "SHAPE",
+              "alias": "SHAPE"
+            },
+            {
+              "name": "SHAPE.STLength()",
+              "alias": "SHAPE.STLength()"
+            },
+            {
+              "name": "SPEEDLIMIT",
+              "alias": "Speed Limit"
+            },
+            {
+              "name": "SPEEDLIMITSTATUS",
+              "alias": "Status"
+            }
+          ],
+          "after": [
+            {
+              "name": "COMMENTS",
+              "alias": "Comments"
+            },
+            {
+              "name": "CREATED",
+              "alias": "Created By"
+            },
+            {
+              "name": "CREATEDDATE",
+              "alias": "Created Date"
+            },
+            {
+              "name": "DATEREDUCED",
+              "alias": "Date Reduced"
+            },
+            {
+              "name": "FULLNAME",
+              "alias": "FULLNAME"
+            },
+            {
+              "name": "GlobalID",
+              "alias": "GlobalID"
+            },
+            {
+              "name": "LASTEDITOR",
+              "alias": "Last Editor"
+            },
+            {
+              "name": "LASTUPDATE",
+              "alias": "Last Update"
+            },
+            {
+              "name": "LENGTH",
+              "alias": "Length"
+            },
+            {
+              "name": "MAINTBY",
+              "alias": "Maintained By"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "OWNEDBY",
+              "alias": "Owned By"
+            },
+            {
+              "name": "PROPSPEED",
+              "alias": "Proposed Speed"
+            },
+            {
+              "name": "REDUCEDSPEED",
+              "alias": "Reduced From Speed"
+            },
+            {
+              "name": "SHAPE",
+              "alias": "SHAPE"
+            },
+            {
+              "name": "SHAPE.STLength()",
+              "alias": "SHAPE.STLength()"
+            },
+            {
+              "name": "SPEEDLIMIT",
+              "alias": "Speed Limit"
+            },
+            {
+              "name": "SPEEDLIMITSTATUS",
+              "alias": "Status"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "bb0714e8f7e4b19e18414ef6f07a6a6ef5ac8e8bf60f68299f968adecdc1bf87",
+      "at": "2026-12-30T17:01:58.009Z",
+      "datasetId": "arcgis:917f511ae4134be39cd3743b410124ed:3",
+      "title": "Traffic Calming",
+      "oldCategory": "Transportation",
+      "newCategory": "Transportation",
+      "oldSource": "nlp",
+      "newSource": "nlp",
+      "oldVersion": "1.3",
+      "newVersion": "1.3",
+      "reason": "metadata_changed",
+      "oldInputHash": "3a027de56d907723e837162fcd1436fa1fdd2e6861663a332196ac88c6a58c10",
+      "newInputHash": "c893a3d1fd182b01e82955bf886662c7f5b6aeb7bb2a2b3ac7feb1aa5d3e6cdf",
+      "metadataChanges": [
+        {
+          "field": "fields",
+          "before": [
+            {
+              "name": "AQUISITIONCOST",
+              "alias": "Aquisition Cost"
+            },
+            {
+              "name": "COMMENTS",
+              "alias": "Comments"
+            },
+            {
+              "name": "CONDITIONDATE",
+              "alias": "Condition Date"
+            },
+            {
+              "name": "CONDITIONSCORE",
+              "alias": "Condition Score"
+            },
+            {
+              "name": "CREATED",
+              "alias": "Created By"
+            },
+            {
+              "name": "CREATEDDATE",
+              "alias": "Created Date"
+            },
+            {
+              "name": "DECOMDATE",
+              "alias": "Decom Date"
+            },
+            {
+              "name": "DEPRECIATEDMETHOD",
+              "alias": "Deprecated Method"
+            },
+            {
+              "name": "EXPECTEDLIFE",
+              "alias": "Expected Life"
+            },
+            {
+              "name": "FACILITYID",
+              "alias": "Facility ID"
+            },
+            {
+              "name": "FYCONSTRUCT",
+              "alias": "Year Constructed"
+            },
+            {
+              "name": "GlobalID",
+              "alias": "GlobalID"
+            },
+            {
+              "name": "INSERVICEDATE",
+              "alias": "Inservice Date"
+            },
+            {
+              "name": "INSTALLDATE",
+              "alias": "Install Date"
+            },
+            {
+              "name": "LASTUPDATE",
+              "alias": "Last Update"
+            },
+            {
+              "name": "LEGACYID",
+              "alias": "Legacy ID"
+            },
+            {
+              "name": "LOCATION",
+              "alias": "Location"
+            },
+            {
+              "name": "NAME",
+              "alias": "Name"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "REPLACEMENTCOST",
+              "alias": "Replacement Cost"
+            },
+            {
+              "name": "SHAPE",
+              "alias": "SHAPE"
+            },
+            {
+              "name": "STATUS",
+              "alias": "Status"
+            },
+            {
+              "name": "STREETNAME",
+              "alias": "Street Name"
+            },
+            {
+              "name": "STREETSPAN",
+              "alias": "Street Span"
+            },
+            {
+              "name": "TRAFFICCALMTYPE",
+              "alias": "Traffic Calming Type"
+            },
+            {
+              "name": "WARRANTYDATE",
+              "alias": "Warranty Date"
+            }
+          ],
+          "after": [
+            {
+              "name": "AQUISITIONCOST",
+              "alias": "Aquisition Cost"
+            },
+            {
+              "name": "COMMENTS",
+              "alias": "Comments"
+            },
+            {
+              "name": "CONDITIONDATE",
+              "alias": "Condition Date"
+            },
+            {
+              "name": "CONDITIONSCORE",
+              "alias": "Condition Score"
+            },
+            {
+              "name": "CREATED",
+              "alias": "Created By"
+            },
+            {
+              "name": "CREATEDDATE",
+              "alias": "Created Date"
+            },
+            {
+              "name": "DECOMDATE",
+              "alias": "Decom Date"
+            },
+            {
+              "name": "DEPRECIATEDMETHOD",
+              "alias": "Deprecated method"
+            },
+            {
+              "name": "EXPECTEDLIFE",
+              "alias": "Expected Life"
+            },
+            {
+              "name": "FACILITYID",
+              "alias": "Facility ID"
+            },
+            {
+              "name": "FYCONSTRUCT",
+              "alias": "Year Constructed"
+            },
+            {
+              "name": "GlobalID",
+              "alias": "GlobalID"
+            },
+            {
+              "name": "INSERVICEDATE",
+              "alias": "Inservice Date"
+            },
+            {
+              "name": "INSTALLDATE",
+              "alias": "Install Date"
+            },
+            {
+              "name": "LASTUPDATE",
+              "alias": "Last Update"
+            },
+            {
+              "name": "LEGACYID",
+              "alias": "Legacy ID"
+            },
+            {
+              "name": "LOCATION",
+              "alias": "Location"
+            },
+            {
+              "name": "NAME",
+              "alias": "Name"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "SHAPE",
+              "alias": "SHAPE"
+            },
+            {
+              "name": "STATUS",
+              "alias": "Status"
+            },
+            {
+              "name": "STREETNAME",
+              "alias": "Street Name"
+            },
+            {
+              "name": "STREETSPAN",
+              "alias": "Street Span"
+            },
+            {
+              "name": "TRAFFICCALMTYPE",
+              "alias": "Traffic Calming Type"
+            },
+            {
+              "name": "WARRANTYDATE",
+              "alias": "Warranty Date"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "4ed520d0f141a7db579eef45e3db6574a1e7598375c2842965f48d5f627cd780",
+      "at": "2026-12-30T17:01:58.009Z",
+      "datasetId": "arcgis:922b26dd3dfa4de79e9c212f2cebbd5f:12",
+      "title": "Road Impacts",
+      "oldCategory": "Transportation",
+      "newCategory": "Transportation",
+      "oldSource": "nlp",
+      "newSource": "nlp",
+      "oldVersion": "1.3",
+      "newVersion": "1.3",
+      "reason": "metadata_changed",
+      "oldInputHash": "690aa850a5bb0afff114409bb877f4e35914be9b61e04f8166e0bd3a2c68ed4d",
+      "newInputHash": "ea4a34b3f46342db61c776e504024a10d5ee101306f8d32501b1486192aae844",
+      "metadataChanges": [
+        {
+          "field": "fields",
+          "before": [
+            {
+              "name": "county_name",
+              "alias": "County"
+            },
+            {
+              "name": "duration_hours",
+              "alias": "Duration (hr)"
+            },
+            {
+              "name": "elevation_basis",
+              "alias": "Elevation Method"
+            },
+            {
+              "name": "end_time_utc",
+              "alias": "Flood End (UTC)"
+            },
+            {
+              "name": "flooded_length_ft",
+              "alias": "Flooded Length (ft)"
+            },
+            {
+              "name": "impact_level",
+              "alias": "Impact Level"
+            },
+            {
+              "name": "max_depth_ft",
+              "alias": "Maximum Depth (ft)"
+            },
+            {
+              "name": "name",
+              "alias": "Name"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "reference_source",
+              "alias": "Coastal Reference Source"
+            },
+            {
+              "name": "reference_station_id",
+              "alias": "Coastal Reference Station"
+            },
+            {
+              "name": "road_class",
+              "alias": "Road Classification"
+            },
+            {
+              "name": "road_elevation_ft",
+              "alias": "Terrain Elevation (ft NAVD88)"
+            },
+            {
+              "name": "road_id",
+              "alias": "Road ID"
+            },
+            {
+              "name": "run_id",
+              "alias": "Run ID"
+            },
+            {
+              "name": "run_time_utc",
+              "alias": "Run Time (UTC)"
+            },
+            {
+              "name": "segment_id",
+              "alias": "Road Segment ID"
+            },
+            {
+              "name": "SHAPE__Length",
+              "alias": "SHAPE__Length"
+            },
+            {
+              "name": "start_time_utc",
+              "alias": "Flood Start (UTC)"
+            },
+            {
+              "name": "type",
+              "alias": "Type"
+            }
+          ],
+          "after": [
+            {
+              "name": "county_name",
+              "alias": "County"
+            },
+            {
+              "name": "duration_hours",
+              "alias": "Duration (hr)"
+            },
+            {
+              "name": "elevation_basis",
+              "alias": "Elevation Method"
+            },
+            {
+              "name": "end_time_utc",
+              "alias": "Flood End (UTC)"
+            },
+            {
+              "name": "flooded_length_ft",
+              "alias": "Flooded Length (ft)"
+            },
+            {
+              "name": "impact_level",
+              "alias": "Impact Level"
+            },
+            {
+              "name": "max_depth_ft",
+              "alias": "Maximum Depth (ft)"
+            },
+            {
+              "name": "name",
+              "alias": "Name"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "reference_source",
+              "alias": "Coastal Reference Source"
+            },
+            {
+              "name": "reference_station_id",
+              "alias": "Coastal Reference Station"
+            },
+            {
+              "name": "road_class",
+              "alias": "Road Classification"
+            },
+            {
+              "name": "road_elevation_ft",
+              "alias": "Terrain Elevation (ft NAVD88)"
+            },
+            {
+              "name": "road_id",
+              "alias": "Road ID"
+            },
+            {
+              "name": "run_id",
+              "alias": "Run ID"
+            },
+            {
+              "name": "run_time_utc",
+              "alias": "Run Time (UTC)"
+            },
+            {
+              "name": "segment_id",
+              "alias": "Road Segment ID"
+            },
+            {
+              "name": "SHAPE__Length",
+              "alias": "SHAPE__Length"
+            },
+            {
+              "name": "start_time_utc",
+              "alias": "Flood Start (UTC)"
+            },
+            {
+              "name": "type",
+              "alias": "Type"
+            },
+            {
+              "name": "WAMID",
+              "alias": "WAM ID"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
