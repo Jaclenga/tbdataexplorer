@@ -5,7 +5,7 @@
   "minimumScore": 0.85,
   "minimumMargin": 0.2,
   "note": "Uncalibrated model scores; acceptance thresholds are heuristics, not accuracy guarantees.",
-  "attempted": 155,
+  "attempted": 157,
   "accepted": 3,
   "attempts": [
     {
@@ -2092,6 +2092,78 @@
         {
           "category": "Public facilities",
           "score": 0.0041539552907700035
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "id": "arcgis:3a1f9768bf954e0298318f3d6311368d:0",
+      "title": "Pinellas_Pasco_Centerlines",
+      "cached": false,
+      "scores": [
+        {
+          "category": "Infrastructure",
+          "score": 0.09223217904767268
+        },
+        {
+          "category": "Development",
+          "score": 0.08764033126912439
+        },
+        {
+          "category": "Health",
+          "score": 0.06848529182339018
+        },
+        {
+          "category": "Recreation",
+          "score": 0.06194258117676151
+        },
+        {
+          "category": "Utilities",
+          "score": 0.05798340977469644
+        },
+        {
+          "category": "Environment",
+          "score": 0.04510163769314316
+        },
+        {
+          "category": "Planning",
+          "score": 0.04059642726344221
+        },
+        {
+          "category": "Public safety",
+          "score": 0.030908798223661493
+        },
+        {
+          "category": "Boundaries",
+          "score": 0.028952242882558956
+        },
+        {
+          "category": "Housing",
+          "score": 0.02225778829842329
+        },
+        {
+          "category": "Transportation",
+          "score": 0.019506375034613523
+        },
+        {
+          "category": "Solid waste",
+          "score": 0.014734430952206432
+        },
+        {
+          "category": "Demographics",
+          "score": 0.010388062993439015
+        },
+        {
+          "category": "Government",
+          "score": 0.009374463908660643
+        },
+        {
+          "category": "Public facilities",
+          "score": 0.0069517165805484515
+        },
+        {
+          "category": "Hazards",
+          "score": 0.003435923567000262
         }
       ],
       "accepted": false
@@ -8001,6 +8073,78 @@
       "accepted": false
     },
     {
+      "id": "arcgis:985fce505dc749ecbf8e244c93c56a48:0",
+      "title": "SutherlandBayou_FP_100YR_Dissolve",
+      "cached": false,
+      "scores": [
+        {
+          "category": "Environment",
+          "score": 0.6871093245945095
+        },
+        {
+          "category": "Development",
+          "score": 0.28633908963432186
+        },
+        {
+          "category": "Infrastructure",
+          "score": 0.2038147754559663
+        },
+        {
+          "category": "Health",
+          "score": 0.17877609374617437
+        },
+        {
+          "category": "Utilities",
+          "score": 0.1668233078302712
+        },
+        {
+          "category": "Recreation",
+          "score": 0.1621604170465172
+        },
+        {
+          "category": "Planning",
+          "score": 0.09418764612753668
+        },
+        {
+          "category": "Boundaries",
+          "score": 0.08828858732749408
+        },
+        {
+          "category": "Housing",
+          "score": 0.06672504047893767
+        },
+        {
+          "category": "Public safety",
+          "score": 0.05771950098586124
+        },
+        {
+          "category": "Solid waste",
+          "score": 0.056360048694759156
+        },
+        {
+          "category": "Demographics",
+          "score": 0.03412469934044939
+        },
+        {
+          "category": "Transportation",
+          "score": 0.02887427752124055
+        },
+        {
+          "category": "Hazards",
+          "score": 0.015648741722920953
+        },
+        {
+          "category": "Government",
+          "score": 0.014187345782180269
+        },
+        {
+          "category": "Public facilities",
+          "score": 0.014121382229081596
+        }
+      ],
+      "accepted": false
+    },
+    {
       "id": "arcgis:986ed789a12e43f8b1ab6099509edded:0",
       "title": "AMI_ACS_5yr_18_to_22",
       "cached": true,
@@ -10955,71 +11099,71 @@
     {
       "id": "arcgis:fdb6204a0f3c4acebba868ccf4a21c08:0",
       "title": "PWACitywideProjectTracking",
-      "cached": true,
+      "cached": false,
       "scores": [
         {
-          "category": "Boundaries",
-          "score": 0.5309620570708482
-        },
-        {
-          "category": "Government",
-          "score": 0.2699918001919941
-        },
-        {
           "category": "Planning",
-          "score": 0.23579592507845296
+          "score": 0.717233563105864
         },
         {
-          "category": "Health",
-          "score": 0.2155233461773754
+          "category": "Boundaries",
+          "score": 0.6468124323452111
         },
         {
           "category": "Development",
-          "score": 0.20522780876892438
+          "score": 0.5055722870837336
         },
         {
           "category": "Environment",
-          "score": 0.08208915841812403
+          "score": 0.28827815157992437
         },
         {
-          "category": "Infrastructure",
-          "score": 0.06510398110159699
+          "category": "Health",
+          "score": 0.2647241169113974
+        },
+        {
+          "category": "Government",
+          "score": 0.2459140195951614
         },
         {
           "category": "Housing",
-          "score": 0.0636681037812918
+          "score": 0.13264521985593303
+        },
+        {
+          "category": "Infrastructure",
+          "score": 0.1236320855871138
         },
         {
           "category": "Utilities",
-          "score": 0.054867979405164205
-        },
-        {
-          "category": "Demographics",
-          "score": 0.05168479375548742
+          "score": 0.08620074128278693
         },
         {
           "category": "Recreation",
-          "score": 0.045588010317263894
+          "score": 0.06681179486005065
         },
         {
-          "category": "Public safety",
-          "score": 0.03155886580005155
+          "category": "Demographics",
+          "score": 0.023105163876132213
         },
         {
           "category": "Public facilities",
-          "score": 0.00885646126385699
-        },
-        {
-          "category": "Transportation",
-          "score": 0.00552995403159544
+          "score": 0.021547857171917144
         },
         {
           "category": "Solid waste",
-          "score": 0.003679300217795444
+          "score": 0.015408689796506376
+        },
+        {
+          "category": "Transportation",
+          "score": 0.01375245460702632
+        },
+        {
+          "category": "Public safety",
+          "score": 0.012891433454409709
         },
         {
           "category": "Hazards",
-          "score": 0.00047398989918482135
+          "score": 0.0004739394380401967
         }
       ],
       "accepted": false

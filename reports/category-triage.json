@@ -1,5 +1,5 @@
 {
-  "total": 152,
+  "total": 154,
   "note": "Evidence queue for review, not additional automatic assignments. Inspect layer purpose before adding contextual rules or overrides; shared parent text can describe other layers.",
   "records": [
     {
@@ -2837,6 +2837,80 @@
         {
           "category": "Environment",
           "score": 0.08719816158196919
+        }
+      ]
+    },
+    {
+      "id": "arcgis:3a1f9768bf954e0298318f3d6311368d:0",
+      "title": "Pinellas_Pasco_Centerlines",
+      "reason": "missing-layer-description",
+      "description": null,
+      "parentSummary": "This layer is for labeling the Pinellas and Pasco centerlines dynamically in the Gas UN viewer.",
+      "layerUrl": "https://services1.arcgis.com/3GsNorcb0Mn5rMt8/arcgis/rest/services/Pinellas_Pasco_Centerlines/FeatureServer/0",
+      "itemUrl": "https://cityofclearwater.maps.arcgis.com/sharing/rest/content/items/3a1f9768bf954e0298318f3d6311368d",
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "alias": "OBJECTID"
+        },
+        {
+          "name": "FROMLEFT",
+          "alias": "FROMLEFT"
+        },
+        {
+          "name": "TOLEFT",
+          "alias": "TOLEFT"
+        },
+        {
+          "name": "FROMRIGHT",
+          "alias": "FROMRIGHT"
+        },
+        {
+          "name": "TORIGHT",
+          "alias": "TORIGHT"
+        },
+        {
+          "name": "FULLNAME",
+          "alias": "FULLNAME"
+        },
+        {
+          "name": "COUNTYLEFT",
+          "alias": "COUNTYLEFT"
+        },
+        {
+          "name": "COUNTYRIGH",
+          "alias": "COUNTYRIGH"
+        },
+        {
+          "name": "COMMENTS",
+          "alias": "COMMENTS"
+        },
+        {
+          "name": "SHAPE__Len",
+          "alias": "SHAPE__Len"
+        },
+        {
+          "name": "FULLSTNAME",
+          "alias": "FULLSTNAME"
+        },
+        {
+          "name": "Shape__Length",
+          "alias": "Shape__Length"
+        }
+      ],
+      "keywordSignals": [],
+      "semanticCandidates": [
+        {
+          "category": "Infrastructure",
+          "score": 0.09223217904767268
+        },
+        {
+          "category": "Development",
+          "score": 0.08764033126912439
+        },
+        {
+          "category": "Health",
+          "score": 0.06848529182339018
         }
       ]
     },
@@ -10729,6 +10803,62 @@
       ]
     },
     {
+      "id": "arcgis:985fce505dc749ecbf8e244c93c56a48:0",
+      "title": "SutherlandBayou_FP_100YR_Dissolve",
+      "reason": "missing-layer-description",
+      "description": null,
+      "parentSummary": "GWIS_FLOOD",
+      "layerUrl": "https://services.arcgis.com/f5HgUpxURgEzTccH/arcgis/rest/services/SutherlandBayou_FP_100YR_Dissolve/FeatureServer/0",
+      "itemUrl": "https://pinellas-egis.maps.arcgis.com/sharing/rest/content/items/985fce505dc749ecbf8e244c93c56a48",
+      "fields": [
+        {
+          "name": "FID",
+          "alias": "FID"
+        },
+        {
+          "name": "OBJECTID",
+          "alias": "OBJECTID"
+        },
+        {
+          "name": "HYDROID",
+          "alias": "HYDROID"
+        },
+        {
+          "name": "Shape_Leng",
+          "alias": "Shape_Leng"
+        },
+        {
+          "name": "Shape_Area",
+          "alias": "Shape_Area"
+        },
+        {
+          "name": "Shape__Area",
+          "alias": "Shape__Area"
+        },
+        {
+          "name": "Shape__Length",
+          "alias": "Shape__Length"
+        }
+      ],
+      "keywordSignals": [
+        "parent_context:flood"
+      ],
+      "semanticCandidates": [
+        {
+          "category": "Environment",
+          "score": 0.6871093245945095
+        },
+        {
+          "category": "Development",
+          "score": 0.28633908963432186
+        },
+        {
+          "category": "Infrastructure",
+          "score": 0.2038147754559663
+        }
+      ]
+    },
+    {
       "id": "arcgis:986ed789a12e43f8b1ab6099509edded:0",
       "title": "AMI_ACS_5yr_18_to_22",
       "reason": "missing-layer-description",
@@ -14289,6 +14419,26 @@
         {
           "name": "Budget",
           "alias": "Budget"
+        },
+        {
+          "name": "BudgetEstimate",
+          "alias": "BudgetEstimate"
+        },
+        {
+          "name": "ExpenditureAmount",
+          "alias": "ExpenditureAmount"
+        },
+        {
+          "name": "AmountOrdered",
+          "alias": "AmountOrdered"
+        },
+        {
+          "name": "CommitmentBalance",
+          "alias": "CommitmentBalance"
+        },
+        {
+          "name": "AvailableBalance",
+          "alias": "AvailableBalance"
         }
       ],
       "keywordSignals": [
@@ -14297,16 +14447,16 @@
       ],
       "semanticCandidates": [
         {
-          "category": "Boundaries",
-          "score": 0.5309620570708482
-        },
-        {
-          "category": "Government",
-          "score": 0.2699918001919941
-        },
-        {
           "category": "Planning",
-          "score": 0.23579592507845296
+          "score": 0.717233563105864
+        },
+        {
+          "category": "Boundaries",
+          "score": 0.6468124323452111
+        },
+        {
+          "category": "Development",
+          "score": 0.5055722870837336
         }
       ]
     },

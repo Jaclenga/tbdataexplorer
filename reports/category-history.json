@@ -29675,6 +29675,946 @@
           ]
         }
       ]
+    },
+    {
+      "eventId": "4d0878f33cf70e04a863b4f9674860713b2ef1fd82c4a4984e6e44a87b57888a",
+      "at": "2026-12-31T17:13:47.925Z",
+      "datasetId": "stpete/stpete-public-works-projects",
+      "title": "St. Petersburg mapped public works projects",
+      "oldCategory": "Infrastructure",
+      "newCategory": "Infrastructure",
+      "oldSource": "curated",
+      "newSource": "curated",
+      "oldVersion": "1.3",
+      "newVersion": "1.3",
+      "reason": "metadata_changed",
+      "oldInputHash": "5b6eb5bb35abf1bd19fadc7a735f22849e3c941c69428f1aa8dc1558a1588a8c",
+      "newInputHash": "1693b7fcf38f544d66f9edbb48ac7f4b3317c3edfed7da6585ccf74d7ced120b",
+      "metadataChanges": [
+        {
+          "field": "fields",
+          "before": [
+            {
+              "name": "Budget",
+              "alias": "Budget"
+            },
+            {
+              "name": "CouncilDistrict",
+              "alias": "Council District"
+            },
+            {
+              "name": "DateCreated",
+              "alias": "DateCreated"
+            },
+            {
+              "name": "Department",
+              "alias": "Department"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "ProjectManager",
+              "alias": "ProjectManager"
+            },
+            {
+              "name": "ProjectName",
+              "alias": "Project Name"
+            },
+            {
+              "name": "ProjectNumber",
+              "alias": "Project Number"
+            },
+            {
+              "name": "ProjectScope",
+              "alias": "Project Scope"
+            },
+            {
+              "name": "ProjectType",
+              "alias": "Project Type"
+            },
+            {
+              "name": "Shape__Area",
+              "alias": "Shape__Area"
+            },
+            {
+              "name": "Shape__Length",
+              "alias": "Shape__Length"
+            },
+            {
+              "name": "Status",
+              "alias": "Status"
+            }
+          ],
+          "after": [
+            {
+              "name": "AmountOrdered",
+              "alias": "AmountOrdered"
+            },
+            {
+              "name": "AvailableBalance",
+              "alias": "AvailableBalance"
+            },
+            {
+              "name": "BudgetEstimate",
+              "alias": "BudgetEstimate"
+            },
+            {
+              "name": "CommitmentBalance",
+              "alias": "CommitmentBalance"
+            },
+            {
+              "name": "CouncilDistrict",
+              "alias": "Council District"
+            },
+            {
+              "name": "DateCreated",
+              "alias": "DateCreated"
+            },
+            {
+              "name": "Department",
+              "alias": "Department"
+            },
+            {
+              "name": "ExpenditureAmount",
+              "alias": "ExpenditureAmount"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "ProjectManager",
+              "alias": "ProjectManager"
+            },
+            {
+              "name": "ProjectName",
+              "alias": "Project Name"
+            },
+            {
+              "name": "ProjectNumber",
+              "alias": "Project Number"
+            },
+            {
+              "name": "ProjectScope",
+              "alias": "Project Scope"
+            },
+            {
+              "name": "ProjectType",
+              "alias": "Project Type"
+            },
+            {
+              "name": "Shape__Area",
+              "alias": "Shape__Area"
+            },
+            {
+              "name": "Shape__Length",
+              "alias": "Shape__Length"
+            },
+            {
+              "name": "Status",
+              "alias": "Status"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "6d8f3512af34cd538252f35361676147e5989304ae0d80f8e0e2bec665963446",
+      "at": "2026-12-31T17:13:47.925Z",
+      "datasetId": "tampa/street-speed-reductions",
+      "title": "Street speed limit reductions",
+      "oldCategory": "Transportation",
+      "newCategory": "Transportation",
+      "oldSource": "curated",
+      "newSource": "curated",
+      "oldVersion": "1.3",
+      "newVersion": "1.3",
+      "reason": "metadata_changed",
+      "oldInputHash": "c001030bc1b476145ecaefc5f248562b3463ca6d1fa0d8814d1f17ce78c28c06",
+      "newInputHash": "9d459bd676d0225b7ec544f5eacabb98a68b8d3920e2c3ce6a6ef60eee69b31f",
+      "metadataChanges": [
+        {
+          "field": "fields",
+          "before": [
+            {
+              "name": "COMMENTS",
+              "alias": "Comments"
+            },
+            {
+              "name": "CREATED",
+              "alias": "Created By"
+            },
+            {
+              "name": "CREATEDDATE",
+              "alias": "Created Date"
+            },
+            {
+              "name": "DATEREDUCED",
+              "alias": "Date Reduced"
+            },
+            {
+              "name": "FULLNAME",
+              "alias": "FULLNAME"
+            },
+            {
+              "name": "GlobalID",
+              "alias": "GlobalID"
+            },
+            {
+              "name": "LASTEDITOR",
+              "alias": "Last Editor"
+            },
+            {
+              "name": "LASTUPDATE",
+              "alias": "Last Update"
+            },
+            {
+              "name": "LENGTH",
+              "alias": "Length"
+            },
+            {
+              "name": "MAINTBY",
+              "alias": "Maintained By"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "OWNEDBY",
+              "alias": "Owned By"
+            },
+            {
+              "name": "PROPSPEED",
+              "alias": "Proposed Speed"
+            },
+            {
+              "name": "REDUCEDSPEED",
+              "alias": "Reduced From Speed"
+            },
+            {
+              "name": "SHAPE",
+              "alias": "SHAPE"
+            },
+            {
+              "name": "SHAPE.STLength()",
+              "alias": "SHAPE.STLength()"
+            },
+            {
+              "name": "SPEEDLIMIT",
+              "alias": "Speed Limit"
+            },
+            {
+              "name": "SPEEDLIMITSTATUS",
+              "alias": "Status"
+            }
+          ],
+          "after": [
+            {
+              "name": "COMMENTS",
+              "alias": "Comments"
+            },
+            {
+              "name": "CREATED",
+              "alias": "Created By"
+            },
+            {
+              "name": "CREATEDDATE",
+              "alias": "Created Date"
+            },
+            {
+              "name": "DATEREDUCED",
+              "alias": "Date Reduced"
+            },
+            {
+              "name": "FULLNAME",
+              "alias": "Street Name"
+            },
+            {
+              "name": "GlobalID",
+              "alias": "GlobalID"
+            },
+            {
+              "name": "LASTEDITOR",
+              "alias": "Last Editor"
+            },
+            {
+              "name": "LASTUPDATE",
+              "alias": "Last Update"
+            },
+            {
+              "name": "LENGTH",
+              "alias": "Length"
+            },
+            {
+              "name": "MAINTBY",
+              "alias": "Maintained By"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "OWNEDBY",
+              "alias": "Owned By"
+            },
+            {
+              "name": "PROPSPEED",
+              "alias": "Proposed Speed"
+            },
+            {
+              "name": "REDUCEDSPEED",
+              "alias": "Reduced From Speed"
+            },
+            {
+              "name": "SHAPE",
+              "alias": "SHAPE"
+            },
+            {
+              "name": "SHAPE.STLength()",
+              "alias": "SHAPE.STLength()"
+            },
+            {
+              "name": "SPEEDLIMIT",
+              "alias": "Speed Limit"
+            },
+            {
+              "name": "SPEEDLIMITSTATUS",
+              "alias": "Status"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "dd2efdc61728eabce0c0f8e42e88c62b9fd918b9175626d3f2a48f1b718b8e5d",
+      "at": "2026-12-31T17:13:47.925Z",
+      "datasetId": "arcgis:3a1f9768bf954e0298318f3d6311368d:0",
+      "title": "Pinellas_Pasco_Centerlines",
+      "oldCategory": null,
+      "newCategory": "Uncategorized",
+      "oldSource": null,
+      "newSource": "uncategorized",
+      "oldVersion": null,
+      "newVersion": "1.3",
+      "reason": "new_dataset",
+      "oldInputHash": null,
+      "newInputHash": "0d45e3da427533e4e59ab4c3fe53d6c39874ac5818670b782a5d26566d337a3e",
+      "metadataChanges": [
+        {
+          "field": "title",
+          "before": null,
+          "after": "Pinellas_Pasco_Centerlines"
+        },
+        {
+          "field": "description",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "tags",
+          "before": null,
+          "after": [
+            "Centerlines",
+            "PascoCo",
+            "PinellasCo"
+          ]
+        },
+        {
+          "field": "fields",
+          "before": null,
+          "after": [
+            {
+              "name": "COMMENTS",
+              "alias": "COMMENTS"
+            },
+            {
+              "name": "COUNTYLEFT",
+              "alias": "COUNTYLEFT"
+            },
+            {
+              "name": "COUNTYRIGH",
+              "alias": "COUNTYRIGH"
+            },
+            {
+              "name": "FROMLEFT",
+              "alias": "FROMLEFT"
+            },
+            {
+              "name": "FROMRIGHT",
+              "alias": "FROMRIGHT"
+            },
+            {
+              "name": "FULLNAME",
+              "alias": "FULLNAME"
+            },
+            {
+              "name": "FULLSTNAME",
+              "alias": "FULLSTNAME"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "SHAPE__Len",
+              "alias": "SHAPE__Len"
+            },
+            {
+              "name": "Shape__Length",
+              "alias": "Shape__Length"
+            },
+            {
+              "name": "TOLEFT",
+              "alias": "TOLEFT"
+            },
+            {
+              "name": "TORIGHT",
+              "alias": "TORIGHT"
+            }
+          ]
+        },
+        {
+          "field": "source_category",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "parent",
+          "before": null,
+          "after": {
+            "description": "",
+            "summary": "This layer is for labeling the Pinellas and Pasco centerlines dynamically in the Gas UN viewer.",
+            "tags": [
+              "Centerlines",
+              "PascoCo",
+              "PinellasCo"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "d736684702eda685ef3c4a5ce36f4c979fc422443de788308bfbe4cd78c29ef7",
+      "at": "2026-12-31T17:13:47.925Z",
+      "datasetId": "arcgis:48b946697a214ae4ad352f30419e1f6e:0",
+      "title": "Sutherland_Watershed_boundary",
+      "oldCategory": null,
+      "newCategory": "Boundaries",
+      "oldSource": null,
+      "newSource": "nlp",
+      "oldVersion": null,
+      "newVersion": "1.3",
+      "reason": "new_dataset",
+      "oldInputHash": null,
+      "newInputHash": "8203a7fda7ab9c155b7f292eda047d772ff540c0a852c7c99ed138bbd86d4840",
+      "metadataChanges": [
+        {
+          "field": "title",
+          "before": null,
+          "after": "Sutherland_Watershed_boundary"
+        },
+        {
+          "field": "description",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "tags",
+          "before": null,
+          "after": []
+        },
+        {
+          "field": "fields",
+          "before": null,
+          "after": [
+            {
+              "name": "FID",
+              "alias": "FID"
+            },
+            {
+              "name": "ICPR_BASIN",
+              "alias": "ICPR_BASIN"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "Shape__Area",
+              "alias": "Shape__Area"
+            },
+            {
+              "name": "Shape__Length",
+              "alias": "Shape__Length"
+            },
+            {
+              "name": "SHAPE_Area",
+              "alias": "SHAPE_Area"
+            },
+            {
+              "name": "SHAPE_Leng",
+              "alias": "SHAPE_Leng"
+            }
+          ]
+        },
+        {
+          "field": "source_category",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "parent",
+          "before": null,
+          "after": {
+            "description": "",
+            "summary": "",
+            "tags": []
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "1a62373ca05a078f75eeeb34fb8cbcbbe697af4d2cf182a26aac892be13e7984",
+      "at": "2026-12-31T17:13:47.925Z",
+      "datasetId": "arcgis:917f511ae4134be39cd3743b410124ed:3",
+      "title": "Traffic Calming",
+      "oldCategory": "Transportation",
+      "newCategory": "Transportation",
+      "oldSource": "nlp",
+      "newSource": "nlp",
+      "oldVersion": "1.3",
+      "newVersion": "1.3",
+      "reason": "metadata_changed",
+      "oldInputHash": "c893a3d1fd182b01e82955bf886662c7f5b6aeb7bb2a2b3ac7feb1aa5d3e6cdf",
+      "newInputHash": "3a027de56d907723e837162fcd1436fa1fdd2e6861663a332196ac88c6a58c10",
+      "metadataChanges": [
+        {
+          "field": "fields",
+          "before": [
+            {
+              "name": "AQUISITIONCOST",
+              "alias": "Aquisition Cost"
+            },
+            {
+              "name": "COMMENTS",
+              "alias": "Comments"
+            },
+            {
+              "name": "CONDITIONDATE",
+              "alias": "Condition Date"
+            },
+            {
+              "name": "CONDITIONSCORE",
+              "alias": "Condition Score"
+            },
+            {
+              "name": "CREATED",
+              "alias": "Created By"
+            },
+            {
+              "name": "CREATEDDATE",
+              "alias": "Created Date"
+            },
+            {
+              "name": "DECOMDATE",
+              "alias": "Decom Date"
+            },
+            {
+              "name": "DEPRECIATEDMETHOD",
+              "alias": "Deprecated method"
+            },
+            {
+              "name": "EXPECTEDLIFE",
+              "alias": "Expected Life"
+            },
+            {
+              "name": "FACILITYID",
+              "alias": "Facility ID"
+            },
+            {
+              "name": "FYCONSTRUCT",
+              "alias": "Year Constructed"
+            },
+            {
+              "name": "GlobalID",
+              "alias": "GlobalID"
+            },
+            {
+              "name": "INSERVICEDATE",
+              "alias": "Inservice Date"
+            },
+            {
+              "name": "INSTALLDATE",
+              "alias": "Install Date"
+            },
+            {
+              "name": "LASTUPDATE",
+              "alias": "Last Update"
+            },
+            {
+              "name": "LEGACYID",
+              "alias": "Legacy ID"
+            },
+            {
+              "name": "LOCATION",
+              "alias": "Location"
+            },
+            {
+              "name": "NAME",
+              "alias": "Name"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "SHAPE",
+              "alias": "SHAPE"
+            },
+            {
+              "name": "STATUS",
+              "alias": "Status"
+            },
+            {
+              "name": "STREETNAME",
+              "alias": "Street Name"
+            },
+            {
+              "name": "STREETSPAN",
+              "alias": "Street Span"
+            },
+            {
+              "name": "TRAFFICCALMTYPE",
+              "alias": "Traffic Calming Type"
+            },
+            {
+              "name": "WARRANTYDATE",
+              "alias": "Warranty Date"
+            }
+          ],
+          "after": [
+            {
+              "name": "AQUISITIONCOST",
+              "alias": "Aquisition Cost"
+            },
+            {
+              "name": "COMMENTS",
+              "alias": "Comments"
+            },
+            {
+              "name": "CONDITIONDATE",
+              "alias": "Condition Date"
+            },
+            {
+              "name": "CONDITIONSCORE",
+              "alias": "Condition Score"
+            },
+            {
+              "name": "CREATED",
+              "alias": "Created By"
+            },
+            {
+              "name": "CREATEDDATE",
+              "alias": "Created Date"
+            },
+            {
+              "name": "DECOMDATE",
+              "alias": "Decom Date"
+            },
+            {
+              "name": "DEPRECIATEDMETHOD",
+              "alias": "Deprecated Method"
+            },
+            {
+              "name": "EXPECTEDLIFE",
+              "alias": "Expected Life"
+            },
+            {
+              "name": "FACILITYID",
+              "alias": "Facility ID"
+            },
+            {
+              "name": "FYCONSTRUCT",
+              "alias": "Year Constructed"
+            },
+            {
+              "name": "GlobalID",
+              "alias": "GlobalID"
+            },
+            {
+              "name": "INSERVICEDATE",
+              "alias": "Inservice Date"
+            },
+            {
+              "name": "INSTALLDATE",
+              "alias": "Install Date"
+            },
+            {
+              "name": "LASTUPDATE",
+              "alias": "Last Update"
+            },
+            {
+              "name": "LEGACYID",
+              "alias": "Legacy ID"
+            },
+            {
+              "name": "LOCATION",
+              "alias": "Location"
+            },
+            {
+              "name": "NAME",
+              "alias": "Name"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "REPLACEMENTCOST",
+              "alias": "Replacement Cost"
+            },
+            {
+              "name": "SHAPE",
+              "alias": "SHAPE"
+            },
+            {
+              "name": "STATUS",
+              "alias": "Status"
+            },
+            {
+              "name": "STREETNAME",
+              "alias": "Street Name"
+            },
+            {
+              "name": "STREETSPAN",
+              "alias": "Street Span"
+            },
+            {
+              "name": "TRAFFICCALMTYPE",
+              "alias": "Traffic Calming Type"
+            },
+            {
+              "name": "WARRANTYDATE",
+              "alias": "Warranty Date"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "38c3c287cc943237bd1f6db7d1cb54b79b7013111bd4a4ae50984f1c77cab86c",
+      "at": "2026-12-31T17:13:47.925Z",
+      "datasetId": "arcgis:985fce505dc749ecbf8e244c93c56a48:0",
+      "title": "SutherlandBayou_FP_100YR_Dissolve",
+      "oldCategory": null,
+      "newCategory": "Uncategorized",
+      "oldSource": null,
+      "newSource": "uncategorized",
+      "oldVersion": null,
+      "newVersion": "1.3",
+      "reason": "new_dataset",
+      "oldInputHash": null,
+      "newInputHash": "a96269c31fef1ae74d08109a1eecdfbc61e89e6c7f62588d63ec04c0304937d1",
+      "metadataChanges": [
+        {
+          "field": "title",
+          "before": null,
+          "after": "SutherlandBayou_FP_100YR_Dissolve"
+        },
+        {
+          "field": "description",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "tags",
+          "before": null,
+          "after": []
+        },
+        {
+          "field": "fields",
+          "before": null,
+          "after": [
+            {
+              "name": "FID",
+              "alias": "FID"
+            },
+            {
+              "name": "HYDROID",
+              "alias": "HYDROID"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "OBJECTID"
+            },
+            {
+              "name": "Shape__Area",
+              "alias": "Shape__Area"
+            },
+            {
+              "name": "Shape__Length",
+              "alias": "Shape__Length"
+            },
+            {
+              "name": "Shape_Area",
+              "alias": "Shape_Area"
+            },
+            {
+              "name": "Shape_Leng",
+              "alias": "Shape_Leng"
+            }
+          ]
+        },
+        {
+          "field": "source_category",
+          "before": null,
+          "after": null
+        },
+        {
+          "field": "parent",
+          "before": null,
+          "after": {
+            "description": "GWIS_FLOOD",
+            "summary": "GWIS_FLOOD",
+            "tags": []
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "e3260f9f715b3dacbf0551b10541765cdaf1099bcda1f29bb80d98930a070dc1",
+      "at": "2026-12-31T17:13:47.925Z",
+      "datasetId": "arcgis:fdb6204a0f3c4acebba868ccf4a21c08:0",
+      "title": "PWACitywideProjectTracking",
+      "oldCategory": "Uncategorized",
+      "newCategory": "Uncategorized",
+      "oldSource": "uncategorized",
+      "newSource": "uncategorized",
+      "oldVersion": "1.3",
+      "newVersion": "1.3",
+      "reason": "metadata_changed",
+      "oldInputHash": "99f09e6e372d178d70e09f6897deb68013b575c75f08606a8a581a434591380b",
+      "newInputHash": "9f45ae26f1a94957e8ed233a95d5d5b373f62f759906cf251866a5828f824aa6",
+      "metadataChanges": [
+        {
+          "field": "fields",
+          "before": [
+            {
+              "name": "Budget",
+              "alias": "Budget"
+            },
+            {
+              "name": "CouncilDistrict",
+              "alias": "CouncilDistrict"
+            },
+            {
+              "name": "Department",
+              "alias": "Department"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "ATTACHMENTID"
+            },
+            {
+              "name": "ProjectManager",
+              "alias": "ProjectManager"
+            },
+            {
+              "name": "ProjectName",
+              "alias": "ProjectName"
+            },
+            {
+              "name": "ProjectNumber",
+              "alias": "ProjectNumber"
+            },
+            {
+              "name": "ProjectScope",
+              "alias": "ProjectScope"
+            },
+            {
+              "name": "ProjectType",
+              "alias": "ProjectType"
+            },
+            {
+              "name": "REL_OBJECTID",
+              "alias": "REL_OBJECTID"
+            },
+            {
+              "name": "Status",
+              "alias": "Status"
+            }
+          ],
+          "after": [
+            {
+              "name": "AmountOrdered",
+              "alias": "AmountOrdered"
+            },
+            {
+              "name": "AvailableBalance",
+              "alias": "AvailableBalance"
+            },
+            {
+              "name": "Budget",
+              "alias": "Budget"
+            },
+            {
+              "name": "BudgetEstimate",
+              "alias": "BudgetEstimate"
+            },
+            {
+              "name": "CommitmentBalance",
+              "alias": "CommitmentBalance"
+            },
+            {
+              "name": "CouncilDistrict",
+              "alias": "CouncilDistrict"
+            },
+            {
+              "name": "Department",
+              "alias": "Department"
+            },
+            {
+              "name": "ExpenditureAmount",
+              "alias": "ExpenditureAmount"
+            },
+            {
+              "name": "OBJECTID",
+              "alias": "ATTACHMENTID"
+            },
+            {
+              "name": "ProjectManager",
+              "alias": "ProjectManager"
+            },
+            {
+              "name": "ProjectName",
+              "alias": "ProjectName"
+            },
+            {
+              "name": "ProjectNumber",
+              "alias": "ProjectNumber"
+            },
+            {
+              "name": "ProjectScope",
+              "alias": "ProjectScope"
+            },
+            {
+              "name": "ProjectType",
+              "alias": "ProjectType"
+            },
+            {
+              "name": "REL_OBJECTID",
+              "alias": "REL_OBJECTID"
+            },
+            {
+              "name": "Status",
+              "alias": "Status"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

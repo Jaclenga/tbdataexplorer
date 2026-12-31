@@ -725,6 +725,72 @@
       "score": 0.004239871915024067
     }
   ],
+  "0cb5e14fb882c5df5f61f8b4a59313a294863787acbbe197f8e0c0e12a822b75": [
+    {
+      "category": "Infrastructure",
+      "score": 0.09223217904767268
+    },
+    {
+      "category": "Development",
+      "score": 0.08764033126912439
+    },
+    {
+      "category": "Health",
+      "score": 0.06848529182339018
+    },
+    {
+      "category": "Recreation",
+      "score": 0.06194258117676151
+    },
+    {
+      "category": "Utilities",
+      "score": 0.05798340977469644
+    },
+    {
+      "category": "Environment",
+      "score": 0.04510163769314316
+    },
+    {
+      "category": "Planning",
+      "score": 0.04059642726344221
+    },
+    {
+      "category": "Public safety",
+      "score": 0.030908798223661493
+    },
+    {
+      "category": "Boundaries",
+      "score": 0.028952242882558956
+    },
+    {
+      "category": "Housing",
+      "score": 0.02225778829842329
+    },
+    {
+      "category": "Transportation",
+      "score": 0.019506375034613523
+    },
+    {
+      "category": "Solid waste",
+      "score": 0.014734430952206432
+    },
+    {
+      "category": "Demographics",
+      "score": 0.010388062993439015
+    },
+    {
+      "category": "Government",
+      "score": 0.009374463908660643
+    },
+    {
+      "category": "Public facilities",
+      "score": 0.0069517165805484515
+    },
+    {
+      "category": "Hazards",
+      "score": 0.003435923567000262
+    }
+  ],
   "0cfc92cb2e40c022be5c5ba893a8ac20466370e95d78ec99a0a48d545921c36f": [
     {
       "category": "Environment",
@@ -2175,72 +2241,6 @@
     {
       "category": "Hazards",
       "score": 0.0007803295377445956
-    }
-  ],
-  "30777b6dd7615b1bb04ce36396fd6fee9df25300cc06682a0bf7a842f9ff05a4": [
-    {
-      "category": "Boundaries",
-      "score": 0.5309620570708482
-    },
-    {
-      "category": "Government",
-      "score": 0.2699918001919941
-    },
-    {
-      "category": "Planning",
-      "score": 0.23579592507845296
-    },
-    {
-      "category": "Health",
-      "score": 0.2155233461773754
-    },
-    {
-      "category": "Development",
-      "score": 0.20522780876892438
-    },
-    {
-      "category": "Environment",
-      "score": 0.08208915841812403
-    },
-    {
-      "category": "Infrastructure",
-      "score": 0.06510398110159699
-    },
-    {
-      "category": "Housing",
-      "score": 0.0636681037812918
-    },
-    {
-      "category": "Utilities",
-      "score": 0.054867979405164205
-    },
-    {
-      "category": "Demographics",
-      "score": 0.05168479375548742
-    },
-    {
-      "category": "Recreation",
-      "score": 0.045588010317263894
-    },
-    {
-      "category": "Public safety",
-      "score": 0.03155886580005155
-    },
-    {
-      "category": "Public facilities",
-      "score": 0.00885646126385699
-    },
-    {
-      "category": "Transportation",
-      "score": 0.00552995403159544
-    },
-    {
-      "category": "Solid waste",
-      "score": 0.003679300217795444
-    },
-    {
-      "category": "Hazards",
-      "score": 0.00047398989918482135
     }
   ],
   "322ce047e6d69b026ceda5444a4711603d89bd06bc62e176618d9f364df6d327": [
@@ -4551,6 +4551,72 @@
     {
       "category": "Hazards",
       "score": 0.0006653420665392263
+    }
+  ],
+  "7686575b881a791884486864002302088229740c0cb07cc32cfa404f48dbb184": [
+    {
+      "category": "Environment",
+      "score": 0.6871093245945095
+    },
+    {
+      "category": "Development",
+      "score": 0.28633908963432186
+    },
+    {
+      "category": "Infrastructure",
+      "score": 0.2038147754559663
+    },
+    {
+      "category": "Health",
+      "score": 0.17877609374617437
+    },
+    {
+      "category": "Utilities",
+      "score": 0.1668233078302712
+    },
+    {
+      "category": "Recreation",
+      "score": 0.1621604170465172
+    },
+    {
+      "category": "Planning",
+      "score": 0.09418764612753668
+    },
+    {
+      "category": "Boundaries",
+      "score": 0.08828858732749408
+    },
+    {
+      "category": "Housing",
+      "score": 0.06672504047893767
+    },
+    {
+      "category": "Public safety",
+      "score": 0.05771950098586124
+    },
+    {
+      "category": "Solid waste",
+      "score": 0.056360048694759156
+    },
+    {
+      "category": "Demographics",
+      "score": 0.03412469934044939
+    },
+    {
+      "category": "Transportation",
+      "score": 0.02887427752124055
+    },
+    {
+      "category": "Hazards",
+      "score": 0.015648741722920953
+    },
+    {
+      "category": "Government",
+      "score": 0.014187345782180269
+    },
+    {
+      "category": "Public facilities",
+      "score": 0.014121382229081596
     }
   ],
   "7854f69fe70cf7ab74f29dc31b2fd82f498390e1eb213789b9a5124bb3f7f31c": [
@@ -6927,6 +6993,72 @@
     {
       "category": "Hazards",
       "score": 0.018582278036366733
+    }
+  ],
+  "b0b668178560366fe41a4c1df3b61a2495cc39794cc82c91a5814f02cd117e5e": [
+    {
+      "category": "Planning",
+      "score": 0.717233563105864
+    },
+    {
+      "category": "Boundaries",
+      "score": 0.6468124323452111
+    },
+    {
+      "category": "Development",
+      "score": 0.5055722870837336
+    },
+    {
+      "category": "Environment",
+      "score": 0.28827815157992437
+    },
+    {
+      "category": "Health",
+      "score": 0.2647241169113974
+    },
+    {
+      "category": "Government",
+      "score": 0.2459140195951614
+    },
+    {
+      "category": "Housing",
+      "score": 0.13264521985593303
+    },
+    {
+      "category": "Infrastructure",
+      "score": 0.1236320855871138
+    },
+    {
+      "category": "Utilities",
+      "score": 0.08620074128278693
+    },
+    {
+      "category": "Recreation",
+      "score": 0.06681179486005065
+    },
+    {
+      "category": "Demographics",
+      "score": 0.023105163876132213
+    },
+    {
+      "category": "Public facilities",
+      "score": 0.021547857171917144
+    },
+    {
+      "category": "Solid waste",
+      "score": 0.015408689796506376
+    },
+    {
+      "category": "Transportation",
+      "score": 0.01375245460702632
+    },
+    {
+      "category": "Public safety",
+      "score": 0.012891433454409709
+    },
+    {
+      "category": "Hazards",
+      "score": 0.0004739394380401967
     }
   ],
   "b1ccf86845b8611140e09697eb5874ab0eb85d6e3a433d8c4a2348b873d6c87e": [
