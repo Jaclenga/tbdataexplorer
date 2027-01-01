@@ -3534,27 +3534,5 @@
       ]
     }
   ],
-  "changes": [
-    {
-      "id": "arcgis:3a1f9768bf954e0298318f3d6311368d:0",
-      "title": "Pinellas_Pasco_Centerlines",
-      "previous": null,
-      "category": "Uncategorized",
-      "source": "uncategorized"
-    },
-    {
-      "id": "arcgis:48b946697a214ae4ad352f30419e1f6e:0",
-      "title": "Sutherland_Watershed_boundary",
-      "previous": null,
-      "category": "Boundaries",
-      "source": "nlp"
-    },
-    {
-      "id": "arcgis:985fce505dc749ecbf8e244c93c56a48:0",
-      "title": "SutherlandBayou_FP_100YR_Dissolve",
-      "previous": null,
-      "category": "Uncategorized",
-      "source": "uncategorized"
-    }
-  ]
+  "changes": []
 }

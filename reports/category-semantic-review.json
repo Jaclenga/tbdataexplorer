@@ -2099,7 +2099,7 @@
     {
       "id": "arcgis:3a1f9768bf954e0298318f3d6311368d:0",
       "title": "Pinellas_Pasco_Centerlines",
-      "cached": false,
+      "cached": true,
       "scores": [
         {
           "category": "Infrastructure",
@@ -8075,7 +8075,7 @@
     {
       "id": "arcgis:985fce505dc749ecbf8e244c93c56a48:0",
       "title": "SutherlandBayou_FP_100YR_Dissolve",
-      "cached": false,
+      "cached": true,
       "scores": [
         {
           "category": "Environment",
@@ -11099,7 +11099,7 @@
     {
       "id": "arcgis:fdb6204a0f3c4acebba868ccf4a21c08:0",
       "title": "PWACitywideProjectTracking",
-      "cached": false,
+      "cached": true,
       "scores": [
         {
           "category": "Planning",
